@@ -1,0 +1,82 @@
+{
+  "slug": "bygg-vision",
+  "trade": "Byggföretag",
+  "schemaType": "GeneralContractor",
+  "name": "Bygg Vision Göteborg",
+  "tagline": "Totalentreprenör för nybygge, renovering och tillbyggnad",
+  "intro": "Vi hjälper privatpersoner och företag att förverkliga sina byggprojekt – från planering till färdigt resultat. 14 egna snickare och ett nätverk av hantverkare inom alla yrken.",
+  "phone": "070-456 69 67",
+  "email": "kontakt@byggvisiongbg.se",
+  "orgNr": "556723-2268",
+  "founded": 2007,
+  "address": {
+    "street": "Hildedalsgatan 200",
+    "postcode": "417 05",
+    "city": "Göteborg"
+  },
+  "serviceArea": [
+    "Göteborg",
+    "Mölndal",
+    "Kungälv",
+    "Partille",
+    "Kungsbacka"
+  ],
+  "services": [
+    {
+      "title": "Nyproduktion",
+      "text": "Vi bygger ditt nya hem i nära samarbete med dig – från planering till inflyttning.",
+      "icon": "house"
+    },
+    {
+      "title": "Renovering & kök",
+      "text": "Allt inom renovering: köksrenovering, takrenovering, badrum och ytskikt.",
+      "icon": "hammer"
+    },
+    {
+      "title": "Tillbyggnad, altan & balkong",
+      "text": "Utbyggnader, altaner och balkonger som matchar dina behov och din budget.",
+      "icon": "roof"
+    },
+    {
+      "title": "Finsnickeri",
+      "text": "Trappor, inredning och finsnickerier med gediget hantverk.",
+      "icon": "tile"
+    }
+  ],
+  "usps": [
+    "14 egna snickare",
+    "Totalentreprenad – en kontakt för hela projektet",
+    "Vuxit genom rekommendationer sedan 2007"
+  ],
+  "about": {
+    "heading": "Med i hela byggprocessen",
+    "text": [
+      "Bygg Vision Göteborg AB ägs av snickaren och entreprenören Tommy Orderud, som startade verksamheten 2007. Företaget har vuxit sakta och stadigt – endast genom rekommendationer och förnyat förtroende från våra kunder.",
+      "I dag har vi 14 anställda snickare och samarbetar med el, VVS, måleri, plattsättning, plåt, betong, mark, konstruktör och arkitekt, så att du har en kontakt för hela projektet."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. typ av projekt (nybygge, kök, tak, altan...), ungefärlig storlek, önskad start och om ritningar finns...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ5bvvtpqOT0YR5lm137Km_6s",
+  "theme": "terracotta",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "assumed": [
+    "Texterna bygger på byggvisiongbg.se – omformulerade, bekräfta",
+    "Upptagningsområde (Göteborg, Mölndal, Kungälv, Partille, Kungsbacka)",
+    "Badrum och ytskikt under 'Renovering'",
+    "ROT-avdrag för privatkunder",
+    "Projektbilder kan läggas till"
+  ],
+  "audit": {
+    "website": "outdated",
+    "note": "Er nuvarande sajt är byggd 2017, delar av texten (meny och formulär) är på engelska och layouten blir rörig i mobilen."
+  },
+  "searchTerm": "byggfirma"
+}

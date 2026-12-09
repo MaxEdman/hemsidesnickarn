@@ -1,0 +1,82 @@
+{
+  "slug": "vgtak",
+  "trade": "Takläggare",
+  "schemaType": "RoofingContractor",
+  "name": "VG Tak",
+  "tagline": "Tak som håller – takläggning och reparationer i Göteborg",
+  "intro": "Vi lägger om, reparerar och underhåller tak på villor, radhus och flerbostadshus. Läcker det? Hör av dig så kommer vi och tittar.",
+  "phone": "073-416 14 89",
+  "address": {
+    "street": "S:t Sigfridsgatan 4",
+    "postcode": "412 66",
+    "city": "Göteborg"
+  },
+  "serviceArea": [
+    "Göteborg",
+    "Mölndal",
+    "Partille",
+    "Kungälv",
+    "Lerum"
+  ],
+  "services": [
+    {
+      "title": "Takomläggning",
+      "text": "Byte av takpannor, plåt eller papp – inklusive nytt underlag och läkt när det behövs.",
+      "icon": "roof"
+    },
+    {
+      "title": "Reparation & läckage",
+      "text": "Vi hittar och åtgärdar läckor, trasiga pannor och skadade genomföringar.",
+      "icon": "drop"
+    },
+    {
+      "title": "Hängrännor & stuprör",
+      "text": "Montering och byte av takavvattning så att vattnet leds bort rätt.",
+      "icon": "pipe"
+    },
+    {
+      "title": "Taksäkerhet",
+      "text": "Snörasskydd, takstegar och glidskydd enligt gällande krav.",
+      "icon": "shield"
+    }
+  ],
+  "usps": [
+    "ROT-avdrag på arbetet",
+    "Kostnadsfri besiktning och offert",
+    "Snabb hjälp vid takläckage"
+  ],
+  "about": {
+    "heading": "Takläggare med fokus på hållbara tak",
+    "text": [
+      "VG Tak utför takarbeten åt villaägare, bostadsrättsföreningar och fastighetsägare i Göteborgsområdet.",
+      "Ett tak ska skydda huset i många år. Därför går vi igenom underlag, genomföringar och avvattning ordentligt – inte bara ytan."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. typ av tak (tegel, betong, plåt, papp), ungefärlig storlek, om det läcker och var...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJaxUVp5vzT0YRBDIL8to9WHY",
+  "theme": "slate",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "assumed": [
+    "Namnet skrivs 'VG Tak' (på Google heter de 'vgtak')",
+    "Exakta tjänster (omläggning, reparation, hängrännor, taksäkerhet)",
+    "Upptagningsområde (Göteborg, Mölndal, Partille, Kungälv, Lerum)",
+    "Kostnadsfri besiktning och snabb hjälp vid läckage",
+    "Kunder: villor, BRF, fastighetsägare",
+    "Om oss-texten",
+    "E-post, org.nr och öppettider saknas",
+    "De äger vgtak.se (aktiv t.o.m. 2027-05-16) men domänen pekar ingenstans – live-sajten kan ligga på deras egen domän"
+  ],
+  "audit": {
+    "website": "dead",
+    "note": "Ni äger domänen vgtak.se, men den visar ingenting – kunder som klickar på länken i Google möts av en felsida."
+  },
+  "searchTerm": "takläggare"
+}

@@ -1,0 +1,78 @@
+---
+import '../styles/global.css';
+import { client, telHref } from '../lib/client';
+import Icon from '../components/Icon.astro';
+import { url } from '../lib/client';
+import { jsonLd } from '../lib/seo';
+
+interface Props { title: string; description: string }
+const { title, description } = Astro.props;
+const c = client;
+const isPreview = !!c.preview?.enabled;
+const initials = c.name.split(/\s+/).map((w) => w[0]).slice(0, 2).join('').toUpperCase();
+
+const canonical = c.siteUrl ? c.siteUrl.replace(/\/$/, '') + Astro.url.pathname : undefined;
+const ld = jsonLd(c, canonical);
+---
+<!doctype html>
+<html lang="sv" data-theme={c.theme}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  {isPreview && <meta name="robots" content="noindex, nofollow" />}
+  <link rel="icon" href={`data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='#1d3557'/><text x='16' y='21' font-family='Arial' font-weight='700' font-size='14' fill='white' text-anchor='middle'>${initials}</text></svg>`)}`} />
+  {canonical && <link rel="canonical" href={canonical} />}
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="sv_SE" />
+  <meta property="og:site_name" content={c.name} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  {canonical && <meta property="og:url" content={canonical} />}
+  {!isPreview && <script type="application/ld+json" set:html={JSON.stringify(ld)} />}
+</head>
+<body>
+  {isPreview && (
+    <div class="preview-bar">
+      {c.preview!.demo
+        ? <>Exempelsida för ett påhittat företag, skapad av {c.preview!.madeBy}. Vill du ha en egen? <a href="https://hemsidesnickarn.se/">hemsidesnickarn.se</a></>
+        : <>Konceptförslag skapat av {c.preview!.madeBy} – detta är inte {c.name}s officiella webbplats. Intresserad? Kontakta {c.preview!.contact}.</>}
+    </div>
+  )}
+  <header class="site-header">
+    <div class="wrap">
+      <a href={url()} class="logo"><span class="logo-mark">{initials}</span>{c.name}</a>
+      <nav class="nav">
+        <a href={url("#tjanster")}>Tjänster</a>
+        {c.rot && <a href={url("#rot")}>ROT-avdrag</a>}
+        <a href={url("#om-oss")}>Om oss</a>
+        <a href={url("#offert")}>Kontakt</a>
+      </nav>
+      <a class="header-phone" href={telHref(c.phone)}><Icon name="phone" size={20} /><span>{c.phone}</span></a>
+    </div>
+  </header>
+
+  <main><slot /></main>
+
+  <footer>
+    <div class="wrap">
+      <div>
+        <strong>{c.name}</strong><br />
+        {c.trade} i {c.serviceArea[0]}{c.address && <>{' · '}{c.address.street}, {c.address.postcode} {c.address.city}</>}<br />
+        {c.orgNr && <>Org.nr {c.orgNr}<br /></>}
+      </div>
+      <div>
+        Telefon: <a href={telHref(c.phone)}>{c.phone}</a><br />
+        {c.email && <>E-post: <a href={`mailto:${c.email}`}>{c.email}</a><br /></>}
+        <a href={url("integritetspolicy/")}>Integritetspolicy</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="callbar">
+    <a class="btn btn-brand" href={telHref(c.phone)}><Icon name="phone" size={18} /> Ring</a>
+    <a class="btn btn-accent" href={url("#offert")}>Begär offert</a>
+  </div>
+</body>
+</html>

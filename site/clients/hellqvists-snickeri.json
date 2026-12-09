@@ -1,0 +1,77 @@
+{
+  "slug": "hellqvists-snickeri",
+  "trade": "Snickeri",
+  "schemaType": "GeneralContractor",
+  "name": "Hellqvists Snickeri",
+  "tagline": "Specialsnickerier och inredningar – från idé till montage",
+  "intro": "Vi tar fram och monterar inredningar för hotell, kontor, butiker, restauranger och fastigheter. Erfarna hantverkare, nytänkande lösningar och ett helhetsansvar från ritning till färdigt resultat.",
+  "phone": "031-47 41 70",
+  "address": {
+    "street": "Amalia Jönssons Gata 21",
+    "postcode": "421 31",
+    "city": "Västra Frölunda"
+  },
+  "serviceArea": [
+    "Göteborg",
+    "Västsverige"
+  ],
+  "services": [
+    {
+      "title": "Specialsnickerier",
+      "text": "Enskilda snickerier i trä och plåt, tillverkade efter era mått och önskemål.",
+      "icon": "hammer"
+    },
+    {
+      "title": "Kompletta inredningar",
+      "text": "Hela inredningar för hotell, kontor, butiker och restauranger – från idé och ritningsunderlag till montage.",
+      "icon": "tile"
+    },
+    {
+      "title": "Hissinredning",
+      "text": "Vår specialkompetens: hissinredningar i plåt och trä, för både nya och befintliga hissar.",
+      "icon": "shield"
+    },
+    {
+      "title": "Fastighet & offshore",
+      "text": "Inredningsuppdrag åt fastighetsägare och offshoreindustrin, där kraven på kvalitet och hållbarhet är höga.",
+      "icon": "house"
+    }
+  ],
+  "usps": [
+    "Från idé och ritning till montage",
+    "Specialister på hissinredning",
+    "Nära samarbete med glasmästare, målare och rörmokare"
+  ],
+  "about": {
+    "heading": "Ett familjeföretag med hantverket i fokus",
+    "text": [
+      "Hellqvists Snickeri är ett företag med stor erfarenhet och kunnande – men också med ett stort mått av nytänkande och kreativitet. Vi är stolta över våra yrkesskickliga medarbetare.",
+      "Genom ett nära samarbete med glasmästare, målare och rörmokare kan vi ta helhetsansvar för hela inredningsprojektet."
+    ]
+  },
+  "rot": false,
+  "formHint": "T.ex. typ av projekt (hotell, kontor, butik, hiss...), ungefärlig omfattning, ritningar finns/finns inte, önskad tidplan...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ5dirie7yT0YRt-gkBByR-UA",
+  "theme": "terracotta",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "assumed": [
+    "Texterna bygger på deras nuvarande hemsida (hellqvistssnickeri.se) – omformulerade, bekräfta",
+    "Upptagningsområde (Göteborg, Västsverige)",
+    "'Familjeföretag' – antaget utifrån bolagsnamnet 'Axel Hellqvist & Son'",
+    "E-post (dold på nuvarande sajt), org.nr och öppettider saknas",
+    "Referensprojekt med bilder från nuvarande sajt kan läggas till",
+    "Säljargument: nuvarande sajt visar å/ä/ö som skräptecken och fungerar dåligt i mobilen"
+  ],
+  "audit": {
+    "website": "outdated",
+    "note": "Er nuvarande sajt visar å, ä och ö som skräptecken och är svår att använda i mobilen."
+  },
+  "searchTerm": "snickeri"
+}

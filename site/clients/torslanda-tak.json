@@ -1,0 +1,82 @@
+{
+  "slug": "torslanda-tak",
+  "trade": "Takläggare",
+  "schemaType": "RoofingContractor",
+  "name": "Torslanda Tak",
+  "tagline": "Papptak, duktak och plåtarbeten – tak som håller tätt",
+  "intro": "Vi lägger papp- och duktak, utför plåtarbeten och tätskikt åt både privatpersoner och företag i Göteborg. Läcker taket? Ring oss så kommer vi och tittar.",
+  "phone": "031-788 59 59",
+  "email": "info@torslandatak.se",
+  "orgNr": "556735-2561",
+  "address": {
+    "street": "Tagenevägen 12",
+    "postcode": "422 59",
+    "city": "Hisings Backa"
+  },
+  "serviceArea": [
+    "Göteborg",
+    "Hisingen",
+    "Torslanda",
+    "Säve",
+    "Kungälv"
+  ],
+  "services": [
+    {
+      "title": "Papptak",
+      "text": "Vi lägger papptak med Mataki – för villor, garage, industribyggnader och flerbostadshus.",
+      "icon": "roof"
+    },
+    {
+      "title": "Duktak",
+      "text": "Takduk från Sika för platta och låglutande tak, med lång livslängd och få skarvar.",
+      "icon": "shield"
+    },
+    {
+      "title": "Plåtslageri",
+      "text": "Mindre plåtarbeten som kantplåtar, vindskiveplåtar och fotplåtar från Lindab.",
+      "icon": "hammer"
+    },
+    {
+      "title": "Tätskikt & isolering",
+      "text": "Tätskikt och brandsäker isolering för tak och bjälklag.",
+      "icon": "drop"
+    }
+  ],
+  "usps": [
+    "Papp- och duktak sedan många år",
+    "Hjälp vid läckande tak",
+    "Både privatpersoner och företag"
+  ],
+  "about": {
+    "heading": "Takläggare på Hisingen",
+    "text": [
+      "Torslanda Tak AB lägger och reparerar papp- och duktak åt villaägare, bostadsrättsföreningar, fastighetsägare och företag i Göteborgsområdet.",
+      "Vi arbetar med beprövade material från Mataki, Sika och Lindab och tar hand om allt från tätskikt till plåtdetaljer."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. typ av tak (papp, duk, plåt), ungefärlig yta, om det läcker och var...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJlWkxoBn1T0YRXO27nNmzH0Q",
+  "theme": "charcoal",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "assumed": [
+    "Texterna bygger på torslandatak.se – omformulerade, bekräfta",
+    "Upptagningsområde (Göteborg, Hisingen, Torslanda, Säve, Kungälv)",
+    "Två adresser finns (Tagenevägen 12 och Flatåkern 2, Säve) – vilken är aktuell?",
+    "'Sedan många år' – grundandeår saknas",
+    "ROT-avdrag för privatkunder",
+    "Referensobjekt med bilder kan läggas till"
+  ],
+  "audit": {
+    "website": "outdated",
+    "note": "Er nuvarande sajt saknar HTTPS (webbläsare varnar för 'Inte säker'), kartan fungerar inte och sidan går knappt att använda i mobilen."
+  },
+  "searchTerm": "takläggare"
+}

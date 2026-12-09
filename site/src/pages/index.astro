@@ -1,0 +1,183 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import { client as c, telHref, url } from '../lib/client';
+import { faqs } from '../lib/seo';
+
+const title = `${c.trade} i ${c.serviceArea[0]} – ${c.name}`;
+const description = `${c.tagline}. Ring ${c.phone} eller begär en kostnadsfri offert.`;
+const formLive = c.form.provider === 'web3forms' && !!c.form.accessKey;
+---
+<Base title={title} description={description}>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <div class="eyebrow">{c.trade} i {c.serviceArea.slice(0, 2).join(' & ')}</div>
+        <h1>{c.tagline}</h1>
+        <p>{c.intro}</p>
+        <div class="hero-ctas">
+          <a class="btn btn-accent" href="#offert">Begär offert <Icon name="arrow" size={18} /></a>
+          <a class="btn btn-ghost" href={telHref(c.phone)}><Icon name="phone" size={18} /> {c.phone}</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3>Därför väljer kunder oss</h3>
+        <ul>
+          {c.usps.map((u) => <li><Icon name="check" size={20} />{u}</li>)}
+        </ul>
+        {c.googleMapsUrl && (
+          <a class="reviews-link" href={c.googleMapsUrl} target="_blank" rel="noopener">
+            <Icon name="star" size={18} /> Läs våra omdömen på Google
+          </a>
+        )}
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="tjanster">
+    <div class="wrap">
+      <div class="eyebrow">Tjänster</div>
+      <h2>Det här hjälper vi dig med</h2>
+      <p class="lead">Inget jobb är för litet. Berätta vad du behöver så återkommer vi med ett tydligt pris.</p>
+      <div class="grid">
+        {c.services.map((s) => (
+          <div class="card">
+            <div class="ico"><Icon name={s.icon ?? 'check'} /></div>
+            <h3>{s.title}</h3>
+            <p>{s.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- ROT -->
+  {c.rot && (
+    <section id="rot" class="alt">
+      <div class="wrap rot">
+        <div>
+          <div class="eyebrow">ROT-avdrag</div>
+          <h2>Betala mindre för arbetet</h2>
+          <p class="lead">Som privatperson kan du få skattereduktion för arbetskostnaden när du anlitar oss i din bostad. Vi drar av ROT direkt på fakturan och sköter ansökan till Skatteverket.</p>
+        </div>
+        <div class="rot-box">
+          <div class="big">30 %</div>
+          <p>av arbetskostnaden dras av direkt på fakturan – upp till 50 000 kr per person och år.</p>
+        </div>
+      </div>
+    </section>
+  )}
+
+  <!-- HOW IT WORKS -->
+  <section>
+    <div class="wrap">
+      <div class="eyebrow">Så går det till</div>
+      <h2>Enkelt från första kontakt till färdigt jobb</h2>
+      <div class="steps">
+        <div class="step"><h3>Kontakta oss</h3><p>Ring eller fyll i formuläret och beskriv vad du vill ha gjort.</p></div>
+        <div class="step"><h3>Offert</h3><p>Vi tittar på jobbet och ger dig ett tydligt pris – utan överraskningar.</p></div>
+        <div class="step"><h3>Utförande</h3><p>Vi gör jobbet noggrant och håller tiden vi lovat.</p></div>
+        <div class="step"><h3>Klart</h3><p>Vi städar efter oss och går igenom resultatet tillsammans med dig.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT + AREA -->
+  <section id="om-oss" class="alt">
+    <div class="wrap two-col">
+      <div>
+        <div class="eyebrow">Om oss</div>
+        <h2>{c.about.heading}</h2>
+        {c.about.text.map((t) => <p>{t}</p>)}
+      </div>
+      <div class="card">
+        <div class="ico"><Icon name="pin" /></div>
+        <h3>Här jobbar vi</h3>
+        <p>Vi tar uppdrag i hela Göteborgsområdet, bland annat:</p>
+        <ul class="area-list">{c.serviceArea.map((a) => <li>{a}</li>)}</ul>
+        {c.hours && <p style="margin-top:16px"><strong>Öppettider:</strong> {c.hours}</p>}
+        {c.founded && <p style="margin-top:16px"><strong>Grundat:</strong> {c.founded}</p>}
+        {c.certifications?.length && (<><p style="margin-top:16px"><strong>Behörigheter & certifieringar</strong></p><ul class="area-list">{c.certifications.map((x) => <li>{x}</li>)}</ul></>)}
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ (visible + FAQPage schema) -->
+  <section id="fragor">
+    <div class="wrap">
+      <div class="eyebrow">Vanliga frågor</div>
+      <h2>Frågor & svar om {c.name}</h2>
+      <div class="faq">
+        {faqs(c).map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE FORM -->
+  <section id="offert">
+    <div class="wrap quote">
+      <div>
+        <div class="eyebrow">Begär offert</div>
+        <h2>Berätta om ditt projekt</h2>
+        <p class="lead">Fyll i formuläret så hör vi av oss, oftast inom en arbetsdag. Har du bråttom – ring direkt.</p>
+        <ul class="contact-list">
+          <li><Icon name="phone" /><a href={telHref(c.phone)}>{c.phone}</a></li>
+          {c.email && <li><Icon name="mail" /><a href={`mailto:${c.email}`}>{c.email}</a></li>}
+          {c.address && <li><Icon name="pin" />{c.address.street}, {c.address.postcode} {c.address.city}</li>}
+        </ul>
+      </div>
+
+      <form class="quote-form" id="quote-form" method="POST" action="https://api.web3forms.com/submit" data-live={formLive ? '1' : '0'}>
+        {formLive && <input type="hidden" name="access_key" value={c.form.accessKey} />}
+        <input type="hidden" name="subject" value={`Ny offertförfrågan via ${c.name}s webbplats`} />
+        <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" />
+
+        <div class="field-row">
+          <div class="field"><label for="f-name">Namn *</label><input id="f-name" name="name" required autocomplete="name" /></div>
+          <div class="field"><label for="f-phone">Telefon *</label><input id="f-phone" name="phone" type="tel" required autocomplete="tel" /></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="f-email">E-post</label><input id="f-email" name="email" type="email" autocomplete="email" /></div>
+          <div class="field"><label for="f-area">Ort / adress för jobbet</label><input id="f-area" name="area" autocomplete="street-address" /></div>
+        </div>
+        <div class="field">
+          <label for="f-type">Vad gäller det?</label>
+          <select id="f-type" name="type">
+            {c.services.map((s) => <option>{s.title}</option>)}
+            <option>Annat</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-msg">Beskriv jobbet *</label>
+          <textarea id="f-msg" name="message" required placeholder={c.formHint ?? "Beskriv kort vad som ska göras och när du vill att jobbet görs..."}></textarea>
+        </div>
+        {c.rot && <label class="check"><input type="checkbox" name="rot" value="Ja" /> Jag vill använda ROT-avdrag</label>}
+        <label class="check"><input type="checkbox" required name="consent" value="Ja" /> <span>Jag godkänner att mina uppgifter används för att besvara förfrågan enligt <a href={url("integritetspolicy/")}>integritetspolicyn</a>. *</span></label>
+        <button class="btn btn-accent" type="submit">Skicka förfrågan <Icon name="arrow" size={18} /></button>
+        <div class="form-status" id="form-status" role="status"></div>
+      </form>
+    </div>
+  </section>
+
+  <script>
+    const form = document.getElementById('quote-form') as HTMLFormElement;
+    const status = document.getElementById('form-status')!;
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (form.dataset.live !== '1') {
+        status.textContent = 'Detta är en förhandsvisning – formuläret skickas inte ännu. När sidan går live kommer förfrågningar direkt till er e-post.';
+        return;
+      }
+      status.textContent = 'Skickar...';
+      try {
+        const res = await fetch(form.action, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) });
+        const json = await res.json();
+        if (json.success) { form.reset(); status.textContent = 'Tack! Vi hör av oss så snart vi kan.'; }
+        else status.textContent = 'Något gick fel. Ring oss gärna istället.';
+      } catch { status.textContent = 'Något gick fel. Ring oss gärna istället.'; }
+    });
+  </script>
+</Base>

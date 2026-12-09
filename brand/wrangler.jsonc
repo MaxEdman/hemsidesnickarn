@@ -1,0 +1,12 @@
+// Static-assets-only Worker for the Hemsidesnickarn company site.
+// Deploy: npx wrangler deploy   (from /brand, using ../site/node_modules/.bin/wrangler)
+// LAUNCH: remove the noindex meta tags + X-Robots-Tag in public/_headers.
+{
+  "name": "hemsidesnickarn",
+  "compatibility_date": "2026-12-01",
+  "routes": [
+    { "pattern": "hemsidesnickarn.se", "custom_domain": true },
+    { "pattern": "www.hemsidesnickarn.se", "custom_domain": true }
+  ],
+  "assets": { "directory": "./public", "html_handling": "auto-trailing-slash" }
+}

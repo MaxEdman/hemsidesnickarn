@@ -1,0 +1,83 @@
+{
+  "slug": "skanstorgets-plat",
+  "trade": "Plåtslagare",
+  "schemaType": "RoofingContractor",
+  "name": "Skanstorgets Bleck & Plåt",
+  "tagline": "Tak- och byggnadsplåt i koppar, zink och stål – med fokus på både funktion och utseende",
+  "intro": "Vi utför alla slags arbeten inom tak och byggnadsplåt: nybyggen, reparationer och underhåll, takmålning, taksäkerhet och fasadplåt. Kostnadsfri offert för privatpersoner, företag och bostadsrättsföreningar.",
+  "phone": "070-958 33 77",
+  "email": "info@skanstorgetsbleckoplat.se",
+  "orgNr": "556883-6265",
+  "address": {
+    "street": "Aröds industriväg 40",
+    "postcode": "422 43",
+    "city": "Hisings Backa"
+  },
+  "serviceArea": [
+    "Göteborg",
+    "Hisingen",
+    "Kungälv",
+    "Mölndal",
+    "Partille"
+  ],
+  "services": [
+    {
+      "title": "Takplåt",
+      "text": "Nya plåttak, omläggning och reparationer – i koppar, rheinzink, aluminium eller lackerad stålplåt.",
+      "icon": "roof"
+    },
+    {
+      "title": "Byggnads- & fasadplåt",
+      "text": "Fasadplåt, fönsterbleck, hängrännor och detaljer som håller tätt.",
+      "icon": "hammer"
+    },
+    {
+      "title": "Taksäkerhet",
+      "text": "Takstegar, gångbryggor och snörasskydd enligt gällande krav.",
+      "icon": "shield"
+    },
+    {
+      "title": "Underhåll & takmålning",
+      "text": "Takmålning, service och snöskottning för fastighetsägare och BRF.",
+      "icon": "roller"
+    }
+  ],
+  "usps": [
+    "Plåtslagare sedan 1980-talet",
+    "F-skatt och ansvarsförsäkring",
+    "Kostnadsfri offert"
+  ],
+  "about": {
+    "heading": "Plåtslageri med lång erfarenhet",
+    "text": [
+      "Skanstorgets Bleck & Plåt ägs och drivs av Mats Eriksson, som gått från lärling till kvalitetsansvarig för stora plåtprojekt i Storbritannien, Norge, Tyskland och Ryssland – bland annat Glasgow Transport Museum.",
+      "I Göteborg har Mats bland annat arbetat med koppararbeten på Tyska kyrkans tak. I dag tar vi både små servicejobb och större bygg- och restaureringsarbeten, och erbjuder totalentreprenad åt företag och bostadsrättsföreningar."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. vad som ska göras (tak, fasad, rännor, taksäkerhet), typ av byggnad och ungefärlig yta...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ40FB4GvzT0YRyUI1XAzlZZM",
+  "theme": "terracotta",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "assumed": [
+    "Texterna bygger på skanstorgetsbleckoplat.se – omformulerade, bekräfta",
+    "Namn: sajten skriver 'Bleck o Plåt', bolaget heter 'Bleck & Plåt' – vilket ska visas?",
+    "Tjänsterna Taksäkerhet och Underhåll är utbyggda från sajtens uppräkning – bekräfta",
+    "Adress: verkstaden på Aröds industriväg visas (fakturaadressen på Husargatan utelämnad)",
+    "Upptagningsområde (Göteborg, Hisingen, Kungälv, Mölndal, Partille)",
+    "Referensprojekt (Tyska kyrkan, Glasgow Transport Museum) – ok att nämna?",
+    "Grundandeår saknas"
+  ],
+  "audit": {
+    "website": "outdated",
+    "note": "Er nuvarande sajt har inte uppdaterats sedan 2021, Instagram-flödet på startsidan visar 'No posts yet' och er långa erfarenhet ligger gömd på en undersida."
+  },
+  "searchTerm": "plåtslagare"
+}

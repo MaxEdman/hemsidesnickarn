@@ -1,0 +1,10 @@
+.env
+leads/screens/
+__pycache__/
+.venv/
+node_modules/
+dist/
+.astro/
+dist-previews/
+.DS_Store
+.wrangler/

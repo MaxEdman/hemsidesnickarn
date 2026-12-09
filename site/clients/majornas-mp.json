@@ -1,0 +1,88 @@
+{
+  "slug": "majornas-mp",
+  "trade": "Plattsättare",
+  "schemaType": "GeneralContractor",
+  "name": "Majornas Mur & Plattsättning",
+  "tagline": "Kakel, klinker, mur och puts – från WC till storkök och flerbostadshus",
+  "intro": "Vi utför allt inom plattsättning och mindre mur- och putsarbeten, åt både privatpersoner och företag. Behöriga enligt Byggkeramikrådets branschregler för våtrum och medlemmar i PER.",
+  "phone": "073-501 66 38",
+  "email": "kontakt@majornasmp.se",
+  "orgNr": "556905-2862",
+  "founded": 2012,
+  "address": {
+    "street": "Bangatan 29",
+    "postcode": "414 64",
+    "city": "Göteborg"
+  },
+  "serviceArea": [
+    "Göteborg",
+    "Mölndal",
+    "Partille",
+    "Kungälv",
+    "Kungsbacka"
+  ],
+  "services": [
+    {
+      "title": "Badrum & våtrum",
+      "text": "Tätskikt och plattsättning i badrum och WC enligt BBV:s branschregler.",
+      "icon": "drop"
+    },
+    {
+      "title": "Kök & hallar",
+      "text": "Stänkskydd, golv och väggar i kök, hallar och trapphus.",
+      "icon": "tile"
+    },
+    {
+      "title": "Restauranger & storkök",
+      "text": "Golv och väggar i restauranger, storkök och hotell – även handgjort kakel.",
+      "icon": "house"
+    },
+    {
+      "title": "Mur & puts",
+      "text": "Mindre mur- och putsarbeten samt flytspackling.",
+      "icon": "hammer"
+    }
+  ],
+  "usps": [
+    "BBV-behöriga för våtrum",
+    "Medlem i PER",
+    "Kollektivavtal med Byggnads"
+  ],
+  "about": {
+    "heading": "Plattsättare från Majorna sedan 2012",
+    "text": [
+      "Majornas Mur & Plattsättning startade i september 2012. Vi arbetar mest med plattsättning, men gör även mindre mur- och putsarbeten – allt från små WC och badrum till industrilokaler och storkök.",
+      "Bland våra referenser finns nyproduktion av flera hundra lägenheter i Göteborg, stamrenoveringar och restauranger som Brasserie Voyage och Elite Park Avenue. Vi är försäkrade genom Folksam, har kollektivavtal med Byggnads och är ID06-anslutna."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. vilket rum (badrum, kök, hall...), ungefärlig yta och om tätskiktet också ska göras om...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ_e6u-0fzT0YRMW6RQbDOW90",
+  "theme": "slate",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "certifications": [
+    "Behörig enligt Byggkeramikrådets Branschregler för Våtrum (BBV)",
+    "Medlem i PER – PlattsättningsEntreprenörers Riksförening",
+    "ID06-ansluten"
+  ],
+  "assumed": [
+    "Texterna bygger på majornasmp.se – omformulerade, bekräfta",
+    "Adress: sajten anger Bangatan 29, Google anger Djurgårdsgatan 38 – vilken gäller?",
+    "Referensprojekt (Askegården, Kallebäcks Terrasser, Brasserie Voyage, Elite Park Avenue m.fl.) – ok att nämna?",
+    "Upptagningsområde (Göteborg, Mölndal, Partille, Kungälv, Kungsbacka)",
+    "ROT-avdrag för privatkunder",
+    "Projektbilder från referenssidan kan läggas till"
+  ],
+  "audit": {
+    "website": "outdated",
+    "note": "Er nuvarande sajt har mycket liten text på startsidan, inget offertformulär för privatkunder och har inte uppdaterats sedan 2020 – trots imponerande referenser som knappt syns."
+  },
+  "searchTerm": "plattsättare"
+}

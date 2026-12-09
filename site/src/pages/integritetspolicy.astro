@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import { client as c } from '../lib/client';
+---
+<Base title={`Integritetspolicy – ${c.name}`} description={`Hur ${c.name} behandlar personuppgifter.`}>
+  <div class="prose">
+    <h1>Integritetspolicy</h1>
+    <p>{c.name} värnar om din personliga integritet. Här beskriver vi hur vi behandlar de personuppgifter du lämnar till oss.</p>
+
+    <h2>Vilka uppgifter vi samlar in</h2>
+    <p>När du skickar en förfrågan via formuläret behandlar vi de uppgifter du själv anger: namn, telefonnummer, e-post, adress/ort och beskrivningen av ditt ärende.</p>
+
+    <h2>Varför vi behandlar uppgifterna</h2>
+    <p>Uppgifterna används enbart för att besvara din förfrågan, lämna offert och utföra eventuellt uppdrag. Den rättsliga grunden är vårt berättigade intresse av att besvara förfrågan, samt avtal om du anlitar oss.</p>
+
+    <h2>Hur länge vi sparar uppgifterna</h2>
+    <p>Förfrågningar som inte leder till uppdrag raderas senast tolv månader efter senaste kontakt. Vid uppdrag sparas uppgifterna så länge det krävs enligt bokföringslagen.</p>
+
+    <h2>Delning med andra</h2>
+    <p>Formuläret skickas via en formulärtjänst som levererar meddelandet till vår e-post. Vi säljer aldrig dina uppgifter vidare.</p>
+
+    <h2>Cookies</h2>
+    <p>Webbplatsen använder inga spårnings- eller marknadsföringscookies.</p>
+
+    <h2>Dina rättigheter</h2>
+    <p>Du har rätt att begära utdrag, rättelse eller radering av dina uppgifter. Kontakta oss på {c.email ?? c.phone}. Du kan även lämna klagomål till Integritetsskyddsmyndigheten (IMY).</p>
+  </div>
+</Base>

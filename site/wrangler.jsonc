@@ -1,0 +1,13 @@
+// Static-assets-only Worker serving all prospect previews (no server code).
+// Deploy: npm run deploy:previews
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "hemsidesnickarn-forslag",
+  "compatibility_date": "2026-12-01",
+  "routes": [{ "pattern": "forslag.hemsidesnickarn.se", "custom_domain": true }],
+  "assets": {
+    "directory": "./dist-previews",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "sando-tak",
+  "trade": "Takläggare",
+  "schemaType": "RoofingContractor",
+  "name": "Sandö Tak & Entreprenad",
+  "tagline": "Papptak, PVC-duk och sedumtak i Göteborg – med 10 + 5 års garanti",
+  "intro": "Vi utför små som stora takarbeten på yttertak åt privatpersoner, fastighetsägare, byggföretag och kommuner. Anslutna till Tätskiktsgarantier i Norden och certifierade av Taksäkerhetskommittén. Kostnadsfri besiktning och offert.",
+  "phone": "031-22 80 50",
+  "email": "robert.lilke@sandotak.se",
+  "orgNr": "556699-2656",
+  "founded": 2006,
+  "address": {
+    "street": "Ingela Gathenhielms gata 7",
+    "postcode": "421 30",
+    "city": "Västra Frölunda"
+  },
+  "serviceArea": [
+    "Göteborg",
+    "Kungsbacka",
+    "Mölndal",
+    "Partille",
+    "Kungälv"
+  ],
+  "services": [
+    {
+      "title": "Papptak",
+      "text": "Tätskiktsmatta – ett prisvärt tak med lång livslängd, för villor, flerbostadshus och lokaler.",
+      "icon": "roof"
+    },
+    {
+      "title": "PVC-duk",
+      "text": "Takduk för platta och låglutande tak med få skarvar.",
+      "icon": "shield"
+    },
+    {
+      "title": "Sedumtak",
+      "text": "Gröna tak med sedumvegetation från Veg-Tech – längre livslängd för tätskiktet.",
+      "icon": "house"
+    },
+    {
+      "title": "Service & besiktning",
+      "text": "Serviceavtal, underhåll, tilläggsisolering och kostnadsfri besiktning.",
+      "icon": "wrench"
+    }
+  ],
+  "usps": [
+    "10 + 5 års garanti via Tätskiktsgarantier",
+    "8 erfarna takläggare",
+    "Sedan 2006"
+  ],
+  "about": {
+    "heading": "Takläggare i Göteborg sedan 2006",
+    "text": [
+      "Sandö Tak grundades 2006 och drivs av Robert Lilke, byggnadsingenjör med bakgrund som platschef och teknisk konsult på Icopal, och Markus Stenberg, takmontör som även utbildar nya takmontörer åt våra leverantörer.",
+      "I dag är vi tio anställda, varav åtta takläggare – flera med tak som yrke sedan slutet av 1980-talet. Kontor och lager finns i Högsbo."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. typ av tak (papp, duk, plåt), ungefärlig yta, om det läcker och när du vill att jobbet görs...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJK5jfge_yT0YRZ_-871UhFVE",
+  "theme": "navy",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "certifications": [
+    "Ansluten till Tätskiktsgarantier i Norden AB",
+    "Certifierad av Taksäkerhetskommittén (TSK)"
+  ],
+  "assumed": [
+    "Texterna bygger på sandotak.se – omformulerade, bekräfta",
+    "Upptagningsområde (Göteborg, Kungsbacka, Mölndal, Partille, Kungälv)",
+    "Adress: Google anger Ingela Gathenhielms gata 7, sajten nämner kontor och lager i Högsbo – vilken ska visas?",
+    "E-post: robert.lilke@ visas – finns en gemensam adress (info@)?",
+    "Bilder på egna tak kan läggas till (bildsidan är tom i dag)"
+  ],
+  "audit": {
+    "website": "outdated",
+    "note": "Er nuvarande sajt har inte uppdaterats sedan 2019, i mobilen fyller en tecknad bild hela första skärmen och bildsidan är tom."
+  },
+  "searchTerm": "takläggare"
+}

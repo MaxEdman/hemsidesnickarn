@@ -1,0 +1,86 @@
+{
+  "slug": "byggzentrum",
+  "trade": "Byggföretag",
+  "schemaType": "GeneralContractor",
+  "name": "ByggZentrum Göteborg",
+  "tagline": "Tak, fasad, plattsättning, stensättning och snickeri – från planering till uppföljning",
+  "intro": "Vi tar hand om byggjobb stora som små i Stor-Göteborg: tak och fasad, kakel och klinker, stensättning, snickeri, målning och golv. Berätta vad du vill göra, så planerar vi jobbet efter dina önskemål.",
+  "phone": "070-755 72 41",
+  "email": "info@byggzentrum.se",
+  "orgNr": "559261-7814",
+  "address": {
+    "street": "Klangfärgsgatan 8",
+    "postcode": "426 52",
+    "city": "Västra Frölunda"
+  },
+  "serviceArea": [
+    "Göteborg",
+    "Västra Frölunda",
+    "Mölndal",
+    "Kungsbacka",
+    "Partille"
+  ],
+  "services": [
+    {
+      "title": "Tak & fasad",
+      "text": "Takrenovering, fasadarbeten och underhåll av tak och fasader.",
+      "icon": "roof"
+    },
+    {
+      "title": "Plattsättning",
+      "text": "Kakel och klinker i badrum, kök, hallar och tvättstugor.",
+      "icon": "tile"
+    },
+    {
+      "title": "Stensättning",
+      "text": "Uteplatser, gångar och uppfarter med marksten och plattor.",
+      "icon": "house"
+    },
+    {
+      "title": "Snickeri, golv & målning",
+      "text": "Snickeriarbeten, golvläggning och målning – inne och ute.",
+      "icon": "hammer"
+    }
+  ],
+  "usps": [
+    "Ett företag för hela bygget",
+    "Planering, utförande och uppföljning",
+    "Stora som små jobb"
+  ],
+  "about": {
+    "heading": "Ditt byggföretag i Göteborg",
+    "text": [
+      "ByggZentrum utför det mesta inom bygg med utbildad personal och bred kunskap. Vi tar oss an allt från ett enskilt badrum till större tak- och fasadjobb.",
+      "Har du speciella önskemål? Berätta, så bygger vi in dem i planeringen från början."
+    ]
+  },
+  "rot": true,
+  "hours": "Mån–fre 08–17",
+  "formHint": "T.ex. vad som ska göras (tak, badrum, uteplats...), ungefärlig storlek och när du vill att jobbet görs...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJKcuwjPv1T0YRjw2zvgprkEY",
+  "theme": "charcoal",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "openingHours": [
+    "Mo-Fr 08:00-17:00"
+  ],
+  "assumed": [
+    "Texterna bygger på byggzentrum.se – omformulerade och utbyggda, bekräfta",
+    "Tjänstebeskrivningarna är våra formuleringar (sajten har bara rubriker)",
+    "Upptagningsområde (Göteborg, Västra Frölunda, Mölndal, Kungsbacka, Partille)",
+    "ROT-avdrag för privatkunder",
+    "Grundandeår saknas",
+    "Bilder på egna jobb kan läggas till"
+  ],
+  "audit": {
+    "website": "outdated",
+    "note": "Er nuvarande sajt saknar HTTPS (webbläsare varnar för 'Inte säker'), tjänsterna beskrivs bara med 'Allt jobb inom ...' och sidfoten visar reklam för sidbyggarverktyget."
+  },
+  "searchTerm": "byggfirma"
+}

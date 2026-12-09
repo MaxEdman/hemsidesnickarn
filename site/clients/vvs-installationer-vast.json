@@ -1,0 +1,86 @@
+{
+  "slug": "vvs-installationer-vast",
+  "trade": "VVS",
+  "schemaType": "Plumber",
+  "name": "VVS Installationer Väst",
+  "tagline": "VVS-entreprenader för bygg- och fastighetsföretag i Göteborg",
+  "intro": "Auktoriserade VVS-installatörer med certifikat för Säker Vatten. Vi utför VVS-entreprenader, bergvärme- och kylanläggningar åt företag i Göteborg med omnejd.",
+  "phone": "070-311 68 48",
+  "email": "anders.olofsson@vvsinstallationervast.se",
+  "orgNr": "559255-6103",
+  "address": {
+    "street": "Ringögatan 12A",
+    "postcode": "417 07",
+    "city": "Göteborg"
+  },
+  "serviceArea": [
+    "Göteborg",
+    "Mölndal",
+    "Kungälv",
+    "Partille",
+    "Västsverige"
+  ],
+  "certifications": [
+    "Auktoriserade VVS-installatörer",
+    "Säker Vatten-certifierade",
+    "Medlem i Installatörsföretagen"
+  ],
+  "services": [
+    {
+      "title": "VVS-entreprenader",
+      "text": "Kompletta VVS-installationer i nyproduktion och ombyggnad, åt byggföretag och fastighetsägare.",
+      "icon": "pipe"
+    },
+    {
+      "title": "Bergvärme",
+      "text": "Installation av bergvärmeanläggningar för flerbostadshus och lokaler.",
+      "icon": "drop"
+    },
+    {
+      "title": "Kylanläggningar",
+      "text": "Installation av kylanläggningar för kontor, butiker och industri.",
+      "icon": "wrench"
+    },
+    {
+      "title": "Säker Vatten",
+      "text": "Alla installationer enligt branschreglerna Säker Vattensinstallation.",
+      "icon": "shield"
+    }
+  ],
+  "usps": [
+    "Auktoriserade VVS-installatörer",
+    "Certifikat för Säker Vatten",
+    "Uppdrag åt Skanska, PEAB och Tornstaden"
+  ],
+  "about": {
+    "heading": "Erfarna montörer – väl utförda jobb",
+    "text": [
+      "VVS Installationer Väst AB har gedigen kunskap inom VVS-området. Vi vänder oss till företag i Göteborg med omnejd och har många nöjda kunder som referenser, bland andra Skanska, PEAB och Tornstaden.",
+      "Företaget tillhör branschorganisationen Installatörsföretagen, och våra montörer är kunniga och erfarna."
+    ]
+  },
+  "rot": false,
+  "formHint": "T.ex. typ av projekt (nyproduktion, ombyggnad, bergvärme, kyl...), omfattning, tidplan och om förfrågningsunderlag finns...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJjXuPxLD0T0YR02PmciDDevo",
+  "theme": "slate",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "assumed": [
+    "Texterna bygger på vvsinstallationervast.se – omformulerade, bekräfta",
+    "Upptagningsområde (Göteborg, Mölndal, Kungälv, Partille, Västsverige)",
+    "Kontaktperson/e-post på sajten: Anders Olofsson – ska en gemensam adress (info@) användas?",
+    "Om även privatpersoner tas emot (då kan ROT-avdrag visas)",
+    "Referensobjekt med bilder och personalsida kan läggas till"
+  ],
+  "audit": {
+    "website": "outdated",
+    "note": "Er nuvarande sajt visar å, ä och ö som skräptecken (t.ex. 'Väst' blir 'V?st') och är inte anpassad för mobilen."
+  },
+  "searchTerm": "vvs-firma"
+}

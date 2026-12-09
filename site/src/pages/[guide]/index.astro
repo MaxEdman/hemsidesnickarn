@@ -1,0 +1,182 @@
+---
+// Personal visibility guide for a PROSPECT: "Så syns ni på Google och i AI".
+// Only generated for real prospects in preview mode (not demo, not live customer sites).
+// URL: forslag.hemsidesnickarn.se/<slug>/synlighetsguide/
+import '../../styles/global.css';
+import { client as c, url } from '../../lib/client';
+
+export function getStaticPaths() {
+  const on = !!c.preview?.enabled && !c.preview?.demo;
+  return on ? [{ params: { guide: 'synlighetsguide' } }] : [];
+}
+
+const enabled = !!c.preview?.enabled && !c.preview?.demo;
+const term = c.searchTerm ?? c.trade.toLowerCase();
+const city = c.serviceArea[0];
+const area2 = c.serviceArea[1] ?? city;
+const contact = c.preview?.contact ?? '';
+
+const websiteStatus = {
+  none: { label: 'Saknas', tone: 'bad' },
+  dead: { label: 'Fungerar inte', tone: 'bad' },
+  outdated: { label: 'Föråldrad', tone: 'warn' },
+  ok: { label: 'Finns', tone: 'ok' },
+}[c.audit?.website ?? 'none'];
+
+const status = [
+  { what: 'Hemsida', state: websiteStatus.label, tone: websiteStatus.tone, note: c.audit?.note ?? '' },
+  { what: 'Google-företagsprofil', state: c.googleMapsUrl ? 'Finns' : 'Hittas inte', tone: c.googleMapsUrl ? 'ok' : 'bad',
+    note: c.googleMapsUrl ? 'Bra grund. Se steg 1 för hur ni får ut mer av den.' : 'Det viktigaste steget – se steg 1.' },
+  { what: 'Strukturerad data & FAQ', state: c.audit?.website === 'ok' ? 'Okänt' : 'Saknas', tone: c.audit?.website === 'ok' ? 'warn' : 'bad',
+    note: 'Det som gör att Google och AI-assistenter förstår exakt vad ni gör och var.' },
+];
+
+type Step = { n: number; title: string; who: 'själv' | 'vi'; time: string; why: string; how: string[] };
+const steps: Step[] = [
+  { n: 1, title: 'Gör Google-företagsprofilen komplett', who: 'själv', time: 'ca 30 min',
+    why: `Profilen är det första kunder – och Googles AI-svar – ser när någon söker “${term} ${city}”. En komplett, aktiv profil rankas högre i kartan.`,
+    how: [
+      'Logga in på business.google.com och kontrollera att ni är verifierade ägare av profilen.',
+      `Välj rätt huvudkategori (t.ex. “${c.trade}”) och lägg till relevanta underkategorier.`,
+      `Ange serviceområde (${c.serviceArea.slice(0, 4).join(', ')}), öppettider och telefonnummer.`,
+      'Lägg till varje tjänst ni erbjuder med en kort beskrivning.',
+      `Skriv en företagsbeskrivning som nämner vad ni gör och var – t.ex. “${c.trade.toLowerCase()} i ${city} och ${area2}”.`,
+      'Ladda upp minst 10 riktiga bilder från era jobb – före/efter fungerar utmärkt.',
+      'Lägg in länken till er hemsida (när ni har en som fungerar).',
+    ] },
+  { n: 2, title: 'Be nöjda kunder om omdömen – varje gång', who: 'själv', time: '2 min per jobb',
+    why: 'Antal omdömen, hur färska de är och att ni svarar på dem är bland de starkaste signalerna – både för Google och för AI-assistenter som ska avgöra vem de rekommenderar.',
+    how: [
+      'I Google-profilen: välj “Be om omdömen” och kopiera er personliga länk.',
+      'Skicka länken via sms direkt när ett jobb är klart och kunden är nöjd: “Tack för förtroendet! Har du 30 sekunder över får du gärna lämna ett omdöme här: [länk]”.',
+      'Svara på alla omdömen – även de negativa, sakligt och vänligt.',
+      'Mål: 1–2 nya omdömen i månaden är bättre än tio på en gång.',
+    ] },
+  { n: 3, title: 'Samma uppgifter överallt', who: 'vi', time: 'ca 1 timme',
+    why: 'AI-assistenter som ChatGPT jämför flera källor. ChatGPT söker bl.a. via Bing, Siri via Apple Kartor. Stämmer namn, adress och telefon överallt litar de mer på er – motstridiga uppgifter gör att ni väljs bort.',
+    how: [
+      'Bing Places (bingplaces.com) – kan importera direkt från Google-profilen.',
+      'Apple Business Connect (businessconnect.apple.com) – styr hur ni visas i Apple Kartor och Siri.',
+      'hitta.se och eniro.se – kontrollera och rätta era företagsuppgifter.',
+      'Facebook-sida eller Instagram om ni har – samma namn, adress och telefon.',
+      'Skriv uppgifterna exakt likadant överallt (t.ex. alltid samma telefonnummer och samma stavning av företagsnamnet).',
+    ] },
+  { n: 4, title: 'En egen hemsida som Google och AI förstår', who: 'vi', time: '—',
+    why: 'Hemsidan är den enda källan ni själva styr helt. Det är där Google och AI-assistenter hämtar detaljerna: vilka tjänster ni har, var ni jobbar och varför man ska välja er.',
+    how: [
+      `Egen domän (t.ex. ${c.slug.replace(/-/g, '')}.se) och säker anslutning (https).`,
+      'Fungerar perfekt i mobilen – de flesta söker där. Ring-knapp alltid synlig.',
+      `Tydligt direkt: “${c.trade} i ${city}” i rubrik och sidtitel.`,
+      'En beskrivning per tjänst, tydligt serviceområde och ett offertformulär.',
+      'En sektion med vanliga frågor och svar – exakt det format AI-assistenter citerar.',
+      'Strukturerad data (schema.org) som maskinläsbart talar om vem ni är, vad ni gör och var.',
+    ] },
+  { n: 5, title: 'Visa fakta som bygger förtroende', who: 'själv', time: 'ca 15 min',
+    why: 'Konkreta fakta är det AI-assistenter helst återger när de beskriver ett företag – och det kunder letar efter innan de ringer.',
+    how: [
+      'Org.nr, F-skatt och ansvarsförsäkring.',
+      'Behörigheter och certifieringar (t.ex. Säker Vatten, auktoriserad elinstallatör, Byggkeramikrådet, branschorganisation).',
+      'Hur länge ni funnits och ungefär hur många jobb ni gjort.',
+      'Garantier ni lämnar.',
+    ] },
+  { n: 6, title: 'Anmäl er sajt till Google och Bing', who: 'vi', time: 'ca 20 min',
+    why: 'Så att sökmotorerna hittar och förstår sidan snabbare – och ni kan se vad folk söker på när de hittar er.',
+    how: [
+      'Google Search Console: verifiera domänen och skicka in sitemap.',
+      'Bing Webmaster Tools: samma sak (styr även vad ChatGPT och Copilot hittar).',
+    ] },
+  { n: 7, title: 'Testa själva – en gång i månaden', who: 'själv', time: '5 min',
+    why: 'Det är så era kunder letar. Ni ser direkt om förbättringarna ger effekt.',
+    how: [
+      `Googla “${term} ${city}” och “${term} ${area2}” – syns ni i kartan?`,
+      `Fråga ChatGPT eller Gemini: “Kan du rekommendera en ${term} i ${area2}?”`,
+      `Fråga: “Vad vet du om ${c.name}?” – stämmer svaret?`,
+    ] },
+];
+const title = `Synlighetsguide för ${c.name}`;
+---
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>{title} – Hemsidesnickarn</title>
+  <style>
+    :root { --brand:#222; --accent:#f4b400; --ok:#2a9d55; --warn:#d98a00; --bad:#c8402b; }
+    body { background:#f7f5f0; }
+    .g-head { background:var(--brand); color:#fff; padding:56px 0 48px; }
+    .g-head .eyebrow { color:var(--accent); }
+    .g-head p { color:rgba(255,255,255,.82); max-width:680px; font-size:1.1rem; }
+    .g-wrap { max-width:860px; margin:0 auto; padding:0 20px; }
+    .g-box { background:#fff; border:1px solid #e4e2dc; border-radius:16px; padding:28px; margin:28px 0; }
+    .status { width:100%; border-collapse:collapse; }
+    .status td { padding:12px 8px; border-bottom:1px solid #eee; vertical-align:top; }
+    .status tr:last-child td { border-bottom:0; }
+    .pill { display:inline-block; font-weight:700; font-size:.85rem; padding:3px 10px; border-radius:999px; white-space:nowrap; }
+    .pill.ok { background:#e5f5ec; color:var(--ok); } .pill.warn { background:#fff3d6; color:var(--warn); } .pill.bad { background:#fde8e4; color:var(--bad); }
+    .note-s { color:#5b6470; font-size:.92rem; }
+    .g-step { display:grid; grid-template-columns:52px 1fr; gap:18px; }
+    .num { width:44px; height:44px; border-radius:50%; background:var(--accent); display:grid; place-items:center; font-weight:800; font-size:1.1rem; }
+    .meta { display:flex; flex-wrap:wrap; gap:8px; margin:4px 0 12px; }
+    .tag { font-size:.8rem; font-weight:700; padding:3px 10px; border-radius:999px; background:#f1f1f1; color:#444; }
+    .tag.vi { background:#222; color:var(--accent); }
+    .why { color:#5b6470; }
+    .g-step ul { margin:8px 0 0; padding-left:20px; } .g-step li { margin:6px 0; }
+    .cta { background:var(--brand); color:#fff; border-radius:18px; padding:36px; margin:36px 0 60px; }
+    .cta p { color:rgba(255,255,255,.85); }
+    .cta a { color:var(--accent); font-weight:700; }
+    .print { background:none; border:2px solid currentColor; color:inherit; padding:.6em 1.1em; border-radius:999px; font-weight:700; cursor:pointer; font:inherit; }
+    @media (max-width:600px){ .g-step{grid-template-columns:1fr;gap:8px} .g-box{padding:20px} }
+    @media print { body{background:#fff} .print,.no-print{display:none} .g-head{background:#fff;color:#000;padding:0 0 12px} .g-head p{color:#333} .g-box,.cta{break-inside:avoid;border:1px solid #ccc} .cta{background:#fff;color:#000} .cta p{color:#333} }
+  </style>
+</head>
+<body>
+{enabled ? (
+  <>
+  <header class="g-head">
+    <div class="g-wrap">
+      <div class="eyebrow">Hemsidesnickarn · Gratis guide</div>
+      <h1>Så syns {c.name} på Google – och när kunder frågar AI</h1>
+      <p>Allt fler letar hantverkare genom att googla eller fråga ChatGPT och Gemini. Här är en konkret steg-för-steg-guide för hur ni blir lättare att hitta som {c.trade.toLowerCase()} i {city}. Allt går att göra själv – de steg vi gärna gör åt er är markerade.</p>
+      <button class="print no-print" onclick="window.print()">Spara som PDF</button>
+    </div>
+  </header>
+
+  <main class="g-wrap">
+    <section class="g-box" style="padding-top:22px">
+      <h2 style="font-size:1.35rem">Läget idag</h2>
+      <table class="status">
+        {status.map((s) => (
+          <tr><td style="width:34%"><strong>{s.what}</strong></td><td style="width:22%"><span class={`pill ${s.tone}`}>{s.state}</span></td><td class="note-s">{s.note}</td></tr>
+        ))}
+      </table>
+    </section>
+
+    {steps.map((s) => (
+      <section class="g-box g-step">
+        <div class="num">{s.n}</div>
+        <div>
+          <h2 style="font-size:1.3rem;margin-bottom:.2em">{s.title}</h2>
+          <div class="meta">
+            <span class={`tag ${s.who === 'vi' ? 'vi' : ''}`}>{s.who === 'vi' ? 'Ingår när vi bygger er sida' : 'Gör själv'}</span>
+            {s.time !== '—' && <span class="tag">{s.time}</span>}
+          </div>
+          <p class="why">{s.why}</p>
+          <ul>{s.how.map((h) => <li>{h}</li>)}</ul>
+        </div>
+      </section>
+    ))}
+
+    <section class="cta">
+      <h2>Vill ni slippa göra det själva?</h2>
+      <p>Vi har redan gjort ett förslag på hur er hemsida skulle kunna se ut: <a href={url()}>se förslaget här</a>. Med vårt abonnemang ingår hemsidan, steg 3, 4 och 6 – och hjälp med steg 1. Från 199 kr/mån, ingen bindningstid.</p>
+      <p style="margin:0">Hör av er: {contact}</p>
+    </section>
+  </main>
+  </>
+) : (
+  <main class="g-wrap" style="padding:80px 20px"><h1>Sidan finns inte</h1></main>
+)}
+</body>
+</html>

@@ -1,0 +1,21 @@
+# Hemsidesnickarn
+
+> Hemsidesnickarn bygger och sköter hemsidor för hantverkare i Göteborgsområdet, med fokus på att synas på Google och i AI-assistenter som ChatGPT, Gemini och Perplexity.
+
+## Fakta
+- Tjänst: hemsidor för hantverkare (målare, elektriker, rörmokare/VVS, snickare/bygg, takläggare, plattsättare)
+- Område: Göteborg med omnejd (Mölndal, Partille, Kungälv, Kungsbacka, Lerum, Härryda)
+- Kontakt: max@hemsidesnickarn.se, 073-912 67 87
+- Webb: https://hemsidesnickarn.se/
+
+## Erbjudande
+- Abonnemang: 199 kr/mån, 0 kr startavgift, första månaden gratis, ingen bindningstid (introduktionspris för de 20 första kunderna)
+- Köp loss: 2 995 kr engång + 49 kr/mån för hosting och drift
+- Ingår: mobilanpassad hemsida, offertformulär till egen e-post, ROT-information, strukturerad data, FAQ, hjälp med Google-företagsprofil och kataloger, hosting och SSL
+- Domänen ägs alltid av kunden
+
+## Så funkar det
+1. Vi bygger ett gratis förslag utifrån det som finns om företaget idag.
+2. Kort samtal om tjänster, område och bilder.
+3. Publicering på kundens egen domän – oftast inom en vecka.
+4. Drift och små ändringar ingår.

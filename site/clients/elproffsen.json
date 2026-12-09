@@ -1,0 +1,82 @@
+{
+  "slug": "elproffsen",
+  "trade": "Elektriker",
+  "schemaType": "Electrician",
+  "name": "Elproffsen i Göteborg",
+  "tagline": "Elektriker för hem, fastighet och industri",
+  "intro": "Vi gör det mesta inom el, tele och larm åt privatpersoner och företag – från byte av elcentral till industriinstallationer. Erfarna, engagerade och prisvärda.",
+  "phone": "031-300 00 00",
+  "email": "info@elproffsen.se",
+  "orgNr": "556748-3606",
+  "address": {
+    "street": "Nedre Linnarhultsvägen 32",
+    "postcode": "424 55",
+    "city": "Angered"
+  },
+  "serviceArea": [
+    "Göteborg",
+    "Kungsbacka",
+    "Kungälv",
+    "Alingsås",
+    "Mölnlycke"
+  ],
+  "services": [
+    {
+      "title": "Elcentral & elsäkerhet",
+      "text": "Byte av gamla proppskåp mot nya elcentraler med automatsäkringar och jordfelsbrytare.",
+      "icon": "shield"
+    },
+    {
+      "title": "Elinstallation",
+      "text": "Nyinstallation och ombyggnad i villor, lägenheter och fritidshus – även LED-belysning och golvvärme.",
+      "icon": "bolt"
+    },
+    {
+      "title": "Industri & fastighet",
+      "text": "Mindre och medelstora industriarbeten samt löpande elservice för fastigheter.",
+      "icon": "wrench"
+    },
+    {
+      "title": "Tele & larm",
+      "text": "Installation av tele, data och larm för hem och företag.",
+      "icon": "house"
+    }
+  ],
+  "usps": [
+    "Erfarna och kvalitetsmedvetna elektriker",
+    "Privatpersoner och företag",
+    "ROT-avdrag på arbetet"
+  ],
+  "about": {
+    "heading": "Vi jobbar som om det gällde vårt eget hus",
+    "text": [
+      "Elproffsen i Göteborg AB hjälper privatpersoner, fastighetsägare och företag med el, tele och larm i hela Göteborgsregionen.",
+      "Vi vill att du ska känna att vi lägger samma engagemang på ditt uppdrag som om det gällde vårt eget hem – med bra tekniska lösningar till ett rimligt pris."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. vad som ska göras (byte av elcentral, nya uttag, belysning...), typ av bostad och önskad tidpunkt...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJy_HkT5P1T0YR4INnf0y0Xds",
+  "theme": "navy",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "assumed": [
+    "Texterna bygger på elproffsen.se – omformulerade, bekräfta",
+    "Telefonnummer 031-300 00 00 är hämtat från Google – bekräfta",
+    "Upptagningsområde (Göteborg, Kungsbacka, Kungälv, Alingsås, Mölnlycke)",
+    "Tjänsteutbudet idag (sajtens senaste nyhet är från 2013)",
+    "ROT-avdrag",
+    "Behörighet/certifieringar saknas"
+  ],
+  "audit": {
+    "website": "outdated",
+    "note": "Er nuvarande sajts senaste nyhet är från 2013 och sidan är inte anpassad för mobilen, där de flesta kunder letar idag."
+  },
+  "searchTerm": "elektriker"
+}

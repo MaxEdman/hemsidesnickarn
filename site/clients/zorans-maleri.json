@@ -1,0 +1,80 @@
+{
+  "slug": "zorans-maleri",
+  "trade": "Målare",
+  "schemaType": "HousePainter",
+  "name": "Zorans Måleri",
+  "tagline": "Noggrant måleri för hem och företag i Göteborg",
+  "intro": "Vi målar om rum, lägenheter och hus – invändigt och utvändigt. Rena ytor, raka linjer och ett ordentligt städat arbetsställe när vi går hem.",
+  "phone": "073-631 01 64",
+  "address": {
+    "street": "Gundefjällsgatan 365",
+    "postcode": "431 51",
+    "city": "Mölndal"
+  },
+  "serviceArea": [
+    "Göteborg",
+    "Mölndal",
+    "Partille",
+    "Kungsbacka",
+    "Härryda"
+  ],
+  "services": [
+    {
+      "title": "Invändig målning",
+      "text": "Väggar, tak och snickerier i lägenheter, villor och lokaler.",
+      "icon": "roller"
+    },
+    {
+      "title": "Tapetsering",
+      "text": "Uppsättning av tapet, fondväggar och borttagning av gammal tapet.",
+      "icon": "wallpaper"
+    },
+    {
+      "title": "Spackling & underarbete",
+      "text": "Lagning av hål och sprickor, slipning och grundning för ett hållbart resultat.",
+      "icon": "brush"
+    },
+    {
+      "title": "Utvändig målning",
+      "text": "Fasader, fönster, staket och altaner – med rätt färg för väder och vind.",
+      "icon": "house"
+    }
+  ],
+  "usps": [
+    "ROT-avdrag på arbetet",
+    "Kostnadsfritt hembesök",
+    "Vi skyddar och städar efter oss"
+  ],
+  "about": {
+    "heading": "Ett måleri med fokus på kvalitet",
+    "text": [
+      "Zorans Måleri utför måleriarbeten åt privatpersoner, bostadsrättsföreningar och företag i Göteborgsområdet.",
+      "Nöjda kunder är vår bästa reklam. Vi tar oss tid att förbereda ordentligt, för det är underarbetet som avgör hur länge resultatet håller."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. ungefärlig yta, antal rum, när du vill att jobbet görs...",
+  "googleMapsUrl": "https://maps.google.com/?cid=2620539383418348523",
+  "theme": "navy",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "assumed": [
+    "Exakta tjänster (invändigt, tapetsering, spackling, utvändigt)",
+    "Upptagningsområde (Göteborg, Mölndal, Partille, Kungsbacka, Härryda)",
+    "Kostnadsfritt hembesök",
+    "Kunder: privat, BRF och företag",
+    "Om oss-texten",
+    "E-post, org.nr och öppettider saknas"
+  ],
+  "audit": {
+    "website": "none",
+    "note": "Vi hittar ingen hemsida för Zorans Måleri – Google-profilen länkar inte till någon webbplats."
+  },
+  "searchTerm": "målare"
+}

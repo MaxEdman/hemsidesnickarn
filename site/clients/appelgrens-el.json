@@ -1,0 +1,83 @@
+{
+  "slug": "appelgrens-el",
+  "trade": "Elektriker",
+  "schemaType": "Electrician",
+  "name": "Appelgrens Elektriska",
+  "tagline": "Trygga elinstallationer i Partille sedan 1960",
+  "intro": "Tolv elektriker som hjälper privatpersoner, företag, industri och kommunala verksamheter med installation, service och reparation – i hela Stor-Göteborg.",
+  "phone": "031-26 21 45",
+  "email": "info@appelgrensel.se",
+  "founded": 1960,
+  "address": {
+    "street": "Ögärdesvägen 19B",
+    "postcode": "433 30",
+    "city": "Partille"
+  },
+  "serviceArea": [
+    "Partille",
+    "Göteborg",
+    "Alingsås",
+    "Lerum",
+    "Kungsbacka",
+    "Varberg"
+  ],
+  "services": [
+    {
+      "title": "Installation & ombyggnad",
+      "text": "Nyinstallation och ombyggnad i villor, kontor, butiker, restauranger och industri.",
+      "icon": "bolt"
+    },
+    {
+      "title": "Service & reparation",
+      "text": "Felsökning och reparation – även service och installation av industri- och verkstadsmaskiner.",
+      "icon": "wrench"
+    },
+    {
+      "title": "Elbesiktning & värmekabel",
+      "text": "EIO-eltest och elbesiktning av villor, samt installation av värmekabel.",
+      "icon": "shield"
+    },
+    {
+      "title": "Larm, data & styr",
+      "text": "Brand- och utrymningslarm, larm, data- och teleinstallationer samt styr- och reglerteknik.",
+      "icon": "house"
+    }
+  ],
+  "usps": [
+    "Sedan 1960",
+    "12 kompetenta elektriker",
+    "ROT-avdrag på arbetet"
+  ],
+  "about": {
+    "heading": "Ett lokalt elföretag med lång erfarenhet",
+    "text": [
+      "Appelgrens Elektriska har levererat trygga elinstallationer i Partille med omnejd sedan starten 1960. I dag är vi 12 elektriker som tar uppdrag åt industri, byggföretag, kommunala verksamheter och privatpersoner.",
+      "Bland våra kunder finns Partillebo, NCC och Skanska – men lika gärna hjälper vi dig som behöver ett nytt uttag hemma."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. vad som ska göras, typ av fastighet (villa, lägenhet, lokal) och önskad tidpunkt...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJXR3rFZ_2T0YRquqrxiQmcbM",
+  "theme": "forest",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "assumed": [
+    "Texterna bygger på appelgrensel.se – omformulerade, bekräfta",
+    "Bolagsnamn: registrerat som Appelgrens Elektriska Service Partille AB – vilket namn ska visas?",
+    "Upptagningsområde (Partille, Göteborg, Alingsås, Lerum, Kungsbacka, Varberg)",
+    "Kundreferenser (Partillebo, NCC, Skanska) – ok att visa?",
+    "Org.nr och öppettider saknas",
+    "Auktorisation (Elsäkerhetsverket) – kan visas som certifiering"
+  ],
+  "audit": {
+    "website": "outdated",
+    "note": "Er nuvarande sajt saknar HTTPS (webbläsare varnar för 'Inte säker') och har inte uppdaterats sedan 2016."
+  },
+  "searchTerm": "elektriker partille"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "gbg-sites-template",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "build:previews": "node scripts/build-previews.mjs",
+    "deploy:previews": "node scripts/build-previews.mjs && wrangler deploy"
+  },
+  "dependencies": {
+    "astro": "^7.4.14"
+  },
+  "devDependencies": {
+    "wrangler": "^4.172.0"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "exempel-maleri",
+  "trade": "Målare",
+  "schemaType": "HousePainter",
+  "name": "Exempel Måleri",
+  "tagline": "Så här kan din hemsida se ut",
+  "intro": "Detta är en exempelsida för ett påhittat måleri. Din sida får dina tjänster, ditt område, dina färger och ditt telefonnummer – och ett offertformulär som skickar förfrågningar direkt till din e-post.",
+  "phone": "031-390 06 00",
+  "address": {
+    "street": "Exempelgatan 1",
+    "postcode": "411 00",
+    "city": "Göteborg"
+  },
+  "serviceArea": [
+    "Göteborg",
+    "Mölndal",
+    "Partille",
+    "Kungälv"
+  ],
+  "services": [
+    {
+      "title": "Invändig målning",
+      "text": "Väggar, tak och snickerier i lägenheter, villor och lokaler.",
+      "icon": "roller"
+    },
+    {
+      "title": "Tapetsering",
+      "text": "Uppsättning av tapet, fondväggar och borttagning av gammal tapet.",
+      "icon": "wallpaper"
+    },
+    {
+      "title": "Spackling & underarbete",
+      "text": "Lagning av hål och sprickor, slipning och grundning.",
+      "icon": "brush"
+    },
+    {
+      "title": "Utvändig målning",
+      "text": "Fasader, fönster, staket och altaner.",
+      "icon": "house"
+    }
+  ],
+  "usps": [
+    "ROT-avdrag på arbetet",
+    "Kostnadsfritt hembesök",
+    "Fast pris efter besiktning"
+  ],
+  "about": {
+    "heading": "Här berättar du om ditt företag",
+    "text": [
+      "Vem ni är, hur länge ni har funnits och vad som gör er bra. Vi hjälper dig formulera texten."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. ungefärlig yta, antal rum, när du vill att jobbet görs...",
+  "theme": "forest",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "demo": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": ""
+  }
+}
