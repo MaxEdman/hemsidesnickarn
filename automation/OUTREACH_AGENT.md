@@ -47,6 +47,14 @@ https://forslag.hemsidesnickarn.se/<slug>/ (Cloudflare Worker `hemsidesnickarn-f
    `searchTerm`, `googleMapsUrl: "https://www.google.com/maps/place/?q=place_id:<place_id>"`,
    a theme not identical to the last client of the same trade, and an `assumed` list.
    Slug: short, lowercase, ascii, hyphens.
+   **SEO/AI content (required):** `updated: "<today YYYY-MM-DD>"`, and a `details` object on
+   EVERY service (generates /tjanster/<slug>/ pages – see `site/clients/sando-tak.json`):
+   `summary` (2 sentences, answer-first, starts with the company name, mentions serviceArea[0]),
+   `includes` (4–6 items), optional `good` (2–3 practical facts) and `faq` (1–2 Q&A, answers
+   use the company name). Write only GENERAL, TRUE trade knowledge + what the company itself
+   says on its site – never invent guarantees, certifications, years or prices. Set
+   `details.rot: false` on B2B-only services and new builds. Append to `assumed`:
+   "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er".
 4. Build and deploy:
    ```bash
    cd site && npm ci --no-audit --no-fund

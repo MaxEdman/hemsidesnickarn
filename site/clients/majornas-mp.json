@@ -25,22 +25,71 @@
     {
       "title": "Badrum & våtrum",
       "text": "Tätskikt och plattsättning i badrum och WC enligt BBV:s branschregler.",
-      "icon": "drop"
+      "icon": "drop",
+      "details": {
+        "summary": "Majornas Mur & Plattsättning renoverar badrum och våtrum i Göteborg med omnejd – från rivning och tätskikt till kakel, klinker och fog. Tätskiktet är det viktigaste momentet och ska göras enligt branschregler.",
+        "includes": [
+          "Rivning av gammalt badrum",
+          "Fall mot golvbrunn",
+          "Tätskikt på golv och väggar",
+          "Kakel och klinker",
+          "Fogning och silikon",
+          "Samordning med rörmokare och elektriker"
+        ],
+        "good": [
+          "Spara dokumentationen över tätskiktet – försäkringsbolaget kan fråga efter den vid en vattenskada.",
+          "En badrumsrenovering tar ofta 3–5 veckor inklusive torktider."
+        ],
+        "faq": [
+          {
+            "q": "Varför är tätskiktet så viktigt?",
+            "a": "Det är tätskiktet, inte kaklet, som hindrar vatten från att tränga in i väggar och golv. Ett felaktigt tätskikt kan ge fuktskador som syns först efter flera år."
+          }
+        ]
+      }
     },
     {
       "title": "Kök & hallar",
       "text": "Stänkskydd, golv och väggar i kök, hallar och trapphus.",
-      "icon": "tile"
+      "icon": "tile",
+      "details": {
+        "summary": "Majornas Mur & Plattsättning lägger kakel och klinker i kök, hallar och entréer i Göteborg med omnejd – kakel ovanför bänken, klinkergolv och stentäckning.",
+        "includes": [
+          "Underarbete och avjämning",
+          "Kakel mellan bänk och skåp",
+          "Klinkergolv",
+          "Fogning"
+        ]
+      }
     },
     {
       "title": "Restauranger & storkök",
       "text": "Golv och väggar i restauranger, storkök och hotell – även handgjort kakel.",
-      "icon": "house"
+      "icon": "house",
+      "details": {
+        "rot": false,
+        "summary": "Majornas Mur & Plattsättning lägger plattor i restauranger, storkök och andra verksamhetslokaler i Göteborg med omnejd, där golven ska tåla vatten, kemikalier och hårt slitage.",
+        "includes": [
+          "Halkskyddade golvplattor",
+          "Tätskikt och fall mot brunnar",
+          "Kemikalietåliga fogar",
+          "Arbete anpassat efter verksamheten"
+        ]
+      }
     },
     {
       "title": "Mur & puts",
       "text": "Mindre mur- och putsarbeten samt flytspackling.",
-      "icon": "hammer"
+      "icon": "hammer",
+      "details": {
+        "summary": "Majornas Mur & Plattsättning murar och putsar i Göteborg med omnejd – reparation av puts på fasader och socklar, murning av skorstenar och mindre murverk.",
+        "includes": [
+          "Lagning av skadad puts",
+          "Omputsning av sockel och fasad",
+          "Murning och omfogning",
+          "Reparation av skorsten"
+        ]
+      }
     }
   ],
   "usps": [
@@ -78,11 +127,13 @@
     "Referensprojekt (Askegården, Kallebäcks Terrasser, Brasserie Voyage, Elite Park Avenue m.fl.) – ok att nämna?",
     "Upptagningsområde (Göteborg, Mölndal, Partille, Kungälv, Kungsbacka)",
     "ROT-avdrag för privatkunder",
-    "Projektbilder från referenssidan kan läggas till"
+    "Projektbilder från referenssidan kan läggas till",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
   ],
   "audit": {
     "website": "outdated",
     "note": "Er nuvarande sajt har mycket liten text på startsidan, inget offertformulär för privatkunder och har inte uppdaterats sedan 2020 – trots imponerande referenser som knappt syns."
   },
-  "searchTerm": "plattsättare"
+  "searchTerm": "plattsättare",
+  "updated": "2026-12-09"
 }

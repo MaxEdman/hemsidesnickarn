@@ -25,22 +25,93 @@
     {
       "title": "Papptak",
       "text": "Tätskiktsmatta – ett prisvärt tak med lång livslängd, för villor, flerbostadshus och lokaler.",
-      "icon": "roof"
+      "icon": "roof",
+      "details": {
+        "summary": "Sandö Tak & Entreprenad lägger nya papptak och byter ut gamla på villor, garage, flerbostadshus och industribyggnader i Göteborg med omnejd. Ett papptak ligger i två lager – underlagspapp och ytpapp – och håller normalt i 30 år eller mer när det är rätt lagt.",
+        "includes": [
+          "Besiktning av befintligt tak och underlag",
+          "Rivning av gammal papp vid behov",
+          "Byte av skadad råspont",
+          "Underlagspapp och ytpapp",
+          "Anslutningar mot skorsten, ventilation och takfönster",
+          "Bortforsling av rivningsmaterial"
+        ],
+        "good": [
+          "Bästa tiden för takarbeten är vår till höst, men akuta läckor åtgärdas året runt.",
+          "Ett papptak som blåser upp i kanterna eller har sprickor bör åtgärdas innan fukten når råsponten."
+        ],
+        "faq": [
+          {
+            "q": "Hur länge håller ett papptak?",
+            "a": "Ett korrekt lagt papptak i två lager håller normalt i 30 år eller mer. Läget, takets lutning och underhållet påverkar."
+          }
+        ]
+      }
     },
     {
       "title": "PVC-duk",
       "text": "Takduk för platta och låglutande tak med få skarvar.",
-      "icon": "shield"
+      "icon": "shield",
+      "details": {
+        "summary": "Sandö Tak & Entreprenad lägger takduk på platta och låglutande tak i Göteborg med omnejd. Takduk läggs i stora våder med få skarvar, vilket ger ett tätt och lättskött tak med lång livslängd.",
+        "includes": [
+          "Kontroll av lutning och avvattning",
+          "Isolering och underlag vid behov",
+          "Takduk med svetsade skarvar",
+          "Anslutningar mot brunnar, genomföringar och kanter",
+          "Täthetskontroll"
+        ],
+        "good": [
+          "Takduk passar särskilt bra på platta tak där vatten kan bli stående.",
+          "Platta tak bör inspekteras minst en gång per år och brunnarna hållas rena."
+        ],
+        "faq": [
+          {
+            "q": "Vad är skillnaden mellan papptak och takduk?",
+            "a": "Papptak läggs i två lager bitumenpapp. Takduk är en tunn, flexibel duk (t.ex. PVC eller TPO) som läggs i ett lager med svetsade skarvar och passar särskilt bra på platta tak."
+          }
+        ]
+      }
     },
     {
       "title": "Sedumtak",
       "text": "Gröna tak med sedumvegetation från Veg-Tech – längre livslängd för tätskiktet.",
-      "icon": "house"
+      "icon": "house",
+      "details": {
+        "summary": "Sandö Tak & Entreprenad anlägger sedumtak (gröna tak) i Göteborg med omnejd. Sedum fördröjer regnvatten, ger extra isolering och skyddar tätskiktet mot UV-strålning.",
+        "includes": [
+          "Kontroll av takets bärighet",
+          "Tätskikt och rotskydd",
+          "Dränerande lager",
+          "Sedummatta",
+          "Skötselråd"
+        ],
+        "good": [
+          "Ett vattenmättat sedumtak väger ofta 50–100 kg/m² – bärigheten måste kontrolleras först.",
+          "Sedum kräver lite skötsel, men taket bör ses över och rensas från ogräs en gång per år."
+        ]
+      }
     },
     {
       "title": "Service & besiktning",
       "text": "Serviceavtal, underhåll, tilläggsisolering och kostnadsfri besiktning.",
-      "icon": "wrench"
+      "icon": "wrench",
+      "details": {
+        "summary": "Sandö Tak & Entreprenad besiktigar och servar tak i Göteborg med omnejd. Regelbunden tillsyn hittar små skador innan de blir läckor.",
+        "includes": [
+          "Okulär besiktning av tak",
+          "Kontroll av anslutningar och genomföringar",
+          "Rensning av brunnar och hängrännor",
+          "Mindre reparationer",
+          "Rapport med bilder"
+        ],
+        "faq": [
+          {
+            "q": "Hur ofta bör man besiktiga taket?",
+            "a": "En gång per år är en bra tumregel, och efter kraftiga stormar. Platta tak bör ses över oftare."
+          }
+        ]
+      }
     }
   ],
   "usps": [
@@ -76,11 +147,13 @@
     "Upptagningsområde (Göteborg, Kungsbacka, Mölndal, Partille, Kungälv)",
     "Adress: Google anger Ingela Gathenhielms gata 7, sajten nämner kontor och lager i Högsbo – vilken ska visas?",
     "E-post: robert.lilke@ visas – finns en gemensam adress (info@)?",
-    "Bilder på egna tak kan läggas till (bildsidan är tom i dag)"
+    "Bilder på egna tak kan läggas till (bildsidan är tom i dag)",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
   ],
   "audit": {
     "website": "outdated",
     "note": "Er nuvarande sajt har inte uppdaterats sedan 2019, i mobilen fyller en tecknad bild hela första skärmen och bildsidan är tom."
   },
-  "searchTerm": "takläggare"
+  "searchTerm": "takläggare",
+  "updated": "2026-12-09"
 }

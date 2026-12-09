@@ -8,6 +8,19 @@ export interface Service {
   title: string;
   text: string;
   icon?: 'brush' | 'roller' | 'house' | 'wallpaper' | 'wrench' | 'bolt' | 'pipe' | 'roof' | 'tile' | 'hammer' | 'drop' | 'shield';
+  // Optional deep content -> generates its own page at /tjanster/<slug>/ (the single biggest
+  // SEO/AI lever: business sites are the most-cited source in AI local answers, and one page
+  // per service gives Google and AI a specific, quotable answer for "<service> i <ort>").
+  // Write GENERAL, true trade knowledge + how this company works. No invented facts.
+  slug?: string;                 // default: slugified title
+  details?: {
+    summary: string;             // answer-first: 2–3 sentences, uses the company name + city
+    includes?: string[];         // what the job typically includes
+    process?: string[];          // steps (falls back to the generic 4 steps)
+    good?: string[];             // "bra att veta" – practical facts customers ask about
+    faq?: { q: string; a: string }[];
+    rot?: boolean;               // override client.rot for this service (false for B2B / new builds)
+  };
 }
 
 export interface Client {
@@ -49,6 +62,10 @@ export interface Client {
   sameAs?: string[];             // the SAME business elsewhere: Google Maps, Facebook, hitta.se, Reco, allabolag...
   openingHours?: string[];       // schema.org format, e.g. ["Mo-Fr 07:00-17:00"]
   faq?: { q: string; a: string }[]; // extra Q&A on top of the generated defaults
+  updated?: string;              // YYYY-MM-DD of the last real content change (visible + dateModified + sitemap)
+  reviewUrl?: string;            // Google "write a review" link (default: derived from googleMapsUrl's place_id)
+  geo?: { lat: number; lng: number };
+  indexNowKey?: string;          // live sites: 32 hex chars; served at /<key>.txt, used by scripts/indexnow.mjs
 
   // ---- Prospect audit (used by the personal visibility guide on preview sites) ----
   searchTerm?: string;           // what customers type, e.g. "takläggare" (default: trade in lower case)

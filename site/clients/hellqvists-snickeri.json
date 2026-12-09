@@ -19,22 +19,57 @@
     {
       "title": "Specialsnickerier",
       "text": "Enskilda snickerier i trä och plåt, tillverkade efter era mått och önskemål.",
-      "icon": "hammer"
+      "icon": "hammer",
+      "details": {
+        "summary": "Hellqvists Snickeri tillverkar specialsnickerier i egen verkstad i Göteborg. Det kan vara platsbyggda inredningar, disk- och receptionsmöbler eller detaljer som inte finns att köpa färdiga.",
+        "includes": [
+          "Rådgivning och ritning",
+          "Tillverkning i egen verkstad",
+          "Ytbehandling",
+          "Montering på plats"
+        ]
+      }
     },
     {
       "title": "Kompletta inredningar",
       "text": "Hela inredningar för hotell, kontor, butiker och restauranger – från idé och ritningsunderlag till montage.",
-      "icon": "tile"
+      "icon": "tile",
+      "details": {
+        "summary": "Hellqvists Snickeri levererar kompletta inredningar till kontor, butiker och offentliga miljöer i Göteborg med omnejd – från ritning till montering.",
+        "includes": [
+          "Projektering tillsammans med arkitekt eller beställare",
+          "Tillverkning",
+          "Leverans och montering",
+          "Samordning med andra entreprenörer"
+        ]
+      }
     },
     {
       "title": "Hissinredning",
       "text": "Vår specialkompetens: hissinredningar i plåt och trä, för både nya och befintliga hissar.",
-      "icon": "shield"
+      "icon": "shield",
+      "details": {
+        "summary": "Hellqvists Snickeri tillverkar och monterar inredningar till hisskorgar – väggpaneler, speglar och detaljer anpassade efter hissens mått och krav.",
+        "includes": [
+          "Måttagning",
+          "Väggpaneler och ytskikt",
+          "Speglar och räcken",
+          "Montering"
+        ]
+      }
     },
     {
       "title": "Fastighet & offshore",
       "text": "Inredningsuppdrag åt fastighetsägare och offshoreindustrin, där kraven på kvalitet och hållbarhet är höga.",
-      "icon": "house"
+      "icon": "house",
+      "details": {
+        "summary": "Hellqvists Snickeri utför snickeriarbeten åt fastighetsägare och offshore-/marinsektorn, där kraven på material och utförande ofta är högre än i vanliga byggprojekt.",
+        "includes": [
+          "Snickeri efter ritning och specifikation",
+          "Tillverkning i egen verkstad",
+          "Montering"
+        ]
+      }
     }
   ],
   "usps": [
@@ -67,11 +102,13 @@
     "'Familjeföretag' – antaget utifrån bolagsnamnet 'Axel Hellqvist & Son'",
     "E-post (dold på nuvarande sajt), org.nr och öppettider saknas",
     "Referensprojekt med bilder från nuvarande sajt kan läggas till",
-    "Säljargument: nuvarande sajt visar å/ä/ö som skräptecken och fungerar dåligt i mobilen"
+    "Säljargument: nuvarande sajt visar å/ä/ö som skräptecken och fungerar dåligt i mobilen",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
   ],
   "audit": {
     "website": "outdated",
     "note": "Er nuvarande sajt visar å, ä och ö som skräptecken och är svår att använda i mobilen."
   },
-  "searchTerm": "snickeri"
+  "searchTerm": "snickeri",
+  "updated": "2026-12-09"
 }

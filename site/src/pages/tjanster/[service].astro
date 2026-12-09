@@ -1,0 +1,110 @@
+---
+// One page per service that has `details` in the client JSON -> /tjanster/<slug>/
+// Structure follows what AI assistants and Google quote: an answer-first summary under an
+// H1 that says "<tjänst> i <ort>", then concrete lists, FAQ, and a way to act (form + phone).
+import Base from '../../layouts/Base.astro';
+import Icon from '../../components/Icon.astro';
+import QuoteForm from '../../components/QuoteForm.astro';
+import { client as c, telHref, url, servicePages, serviceSlug, servicePath } from '../../lib/client';
+import { serviceFaqs, list } from '../../lib/seo';
+import type { Service } from '../../lib/types';
+
+export function getStaticPaths() {
+  return servicePages().map((s) => ({ params: { service: serviceSlug(s) }, props: { s } }));
+}
+const { s } = Astro.props as { s: Service };
+const d = s.details!;
+const city = c.serviceArea[0];
+const title = `${s.title} i ${city} – ${c.name}`;
+const description = d.summary.length > 155 ? d.summary.slice(0, 152).replace(/\s+\S*$/, '') + '…' : d.summary;
+const steps = d.process ?? [
+  'Du ringer eller skickar en förfrågan och beskriver jobbet.',
+  'Vi tittar på förutsättningarna och lämnar ett tydligt pris.',
+  'Vi utför arbetet noggrant och håller tiden vi lovat.',
+  'Vi städar efter oss och går igenom resultatet med dig.',
+];
+const others = c.services.filter((o) => o !== s);
+---
+<Base title={title} description={description} page={{ kind: 'service', service: s }} hasForm>
+
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <nav class="crumbs" aria-label="Brödsmulor">
+          <ol><li><a href={url()}>{c.name}</a></li><li><a href={url('#tjanster')}>Tjänster</a></li><li aria-current="page">{s.title}</li></ol>
+        </nav>
+        <h1><span class="h1-kicker">{c.trade} i {city}</span>{s.title} i {list(c.serviceArea.slice(0, 2))}</h1>
+        <p>{d.summary}</p>
+        <div class="hero-ctas">
+          <a class="btn btn-accent" href="#offert">Begär offert <Icon name="arrow" size={18} /></a>
+          <a class="btn btn-ghost" href={telHref(c.phone)}><Icon name="phone" size={18} /> {c.phone}</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3>{c.name}</h3>
+        <ul>
+          {c.usps.map((u) => <li><Icon name="check" size={20} />{u}</li>)}
+        </ul>
+        {c.googleMapsUrl && (
+          <a class="reviews-link" href={c.googleMapsUrl} target="_blank" rel="noopener"><Icon name="star" size={18} /> Läs våra omdömen på Google</a>
+        )}
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap svc-cols">
+      {d.includes?.length && (
+        <div>
+          <h2>Det här ingår</h2>
+          <ul class="ticks">{d.includes.map((x) => <li>{x}</li>)}</ul>
+        </div>
+      )}
+      <div>
+        <h2>Så går det till</h2>
+        <ol class="ol-steps">{steps.map((x) => <li>{x}</li>)}</ol>
+      </div>
+      {d.good?.length && (
+        <div>
+          <h2>Bra att veta</h2>
+          <ul class="ticks">{d.good.map((x) => <li>{x}</li>)}</ul>
+        </div>
+      )}
+    </div>
+  </section>
+
+  {c.rot && d.rot !== false && (
+    <section class="alt">
+      <div class="wrap rot">
+        <div>
+          <div class="eyebrow">ROT-avdrag</div>
+          <h2>ROT-avdrag för {s.title.toLowerCase()}</h2>
+          <p class="lead">Görs arbetet i din bostad får du som privatperson 30 % avdrag på arbetskostnaden – upp till 50 000 kr per person och år. {c.name} drar av det direkt på fakturan. Material och resor ger inget avdrag.</p>
+          <div class="rot-example"><strong>Räkneexempel:</strong> arbetskostnad 20 000 kr → ROT-avdrag 6 000 kr → du betalar 14 000 kr för arbetet (plus material).</div>
+        </div>
+        <div class="rot-box"><div class="big">30 %</div><p>av arbetskostnaden – dras direkt på fakturan.</p></div>
+      </div>
+    </section>
+  )}
+
+  <section id="fragor">
+    <div class="wrap">
+      <div class="eyebrow">Vanliga frågor</div>
+      <h2>Frågor om {s.title.toLowerCase()}</h2>
+      <div class="faq">
+        {serviceFaqs(c, s).map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+      </div>
+      <p style="margin-top:28px"><strong>Område:</strong> {c.name} utför {s.title.toLowerCase()} i {list(c.serviceArea)}.</p>
+      {others.length > 0 && (
+        <>
+          <p style="margin:24px 0 0"><strong>Fler tjänster från {c.name}:</strong></p>
+          <div class="other-svcs">
+            {others.map((o) => <a href={o.details ? url(servicePath(o)) : url('#tjanster')}>{o.title}</a>)}
+          </div>
+        </>
+      )}
+    </div>
+  </section>
+
+  <QuoteForm preselect={s.title} heading={`Begär offert på ${s.title.toLowerCase()}`} />
+</Base>

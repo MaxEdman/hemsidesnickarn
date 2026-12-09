@@ -25,22 +25,76 @@
     {
       "title": "Nyproduktion",
       "text": "Vi bygger ditt nya hem i nära samarbete med dig – från planering till inflyttning.",
-      "icon": "house"
+      "icon": "house",
+      "details": {
+        "rot": false,
+        "summary": "Bygg Vision Göteborg bygger nya hus och byggnader i Göteborg med omnejd, från grund till färdig byggnad. Nyproduktion kräver bygglov, och ROT-avdrag gäller inte för nybyggnation.",
+        "includes": [
+          "Planering och tidplan",
+          "Grund och stomme",
+          "Tak, fasad och fönster",
+          "Invändiga ytskikt",
+          "Samordning av underentreprenörer"
+        ],
+        "good": [
+          "Bygglov söks hos kommunen och handläggningen kan ta flera veckor.",
+          "En kontrollansvarig (KA) behövs i de flesta bygglovspliktiga projekt."
+        ]
+      }
     },
     {
       "title": "Renovering & kök",
       "text": "Allt inom renovering: köksrenovering, takrenovering, badrum och ytskikt.",
-      "icon": "hammer"
+      "icon": "hammer",
+      "details": {
+        "summary": "Bygg Vision Göteborg renoverar kök, rum och hela bostäder i Göteborg med omnejd. En köksrenovering omfattar ofta rivning, el, VVS, montering av stommar och ytskikt – samordnat av en och samma firma.",
+        "includes": [
+          "Rivning och bortforsling",
+          "Montering av köksstommar, luckor och bänkskivor",
+          "Samordning med elektriker och rörmokare",
+          "Väggar, golv och tak",
+          "Slutstädning"
+        ],
+        "faq": [
+          {
+            "q": "Hur lång tid tar en köksrenovering?",
+            "a": "Det beror på omfattningen. Ett byte av kök tar ofta ett par veckor inklusive el och VVS, medan en total renovering med nya ytskikt tar längre."
+          }
+        ]
+      }
     },
     {
       "title": "Tillbyggnad, altan & balkong",
       "text": "Utbyggnader, altaner och balkonger som matchar dina behov och din budget.",
-      "icon": "roof"
+      "icon": "roof",
+      "details": {
+        "summary": "Bygg Vision Göteborg bygger tillbyggnader, altaner och balkonger i Göteborg med omnejd. En tillbyggnad av ett befintligt hus kan ge ROT-avdrag på arbetet, och vi hjälper dig reda ut om det krävs bygglov eller anmälan.",
+        "includes": [
+          "Rådgivning om bygglov och anmälan",
+          "Grund och bärande konstruktion",
+          "Altaner i trä eller komposit",
+          "Räcken och trappor",
+          "Anslutning till befintligt hus"
+        ],
+        "good": [
+          "En attefallstillbyggnad på upp till 15 m² kräver anmälan men inte bygglov.",
+          "Altaner kan kräva bygglov beroende på höjd och placering – kontrollera med kommunen."
+        ]
+      }
     },
     {
       "title": "Finsnickeri",
       "text": "Trappor, inredning och finsnickerier med gediget hantverk.",
-      "icon": "tile"
+      "icon": "tile",
+      "details": {
+        "summary": "Bygg Vision Göteborg utför finsnickeri i Göteborg med omnejd – lister, foder, dörrar, platsbyggda förvaringslösningar och trappor. Det är detaljerna som får ett rum att kännas färdigt.",
+        "includes": [
+          "Golv- och taklister",
+          "Dörrar och foder",
+          "Platsbyggda garderober och hyllor",
+          "Trappor och räcken"
+        ]
+      }
     }
   ],
   "usps": [
@@ -72,11 +126,13 @@
     "Upptagningsområde (Göteborg, Mölndal, Kungälv, Partille, Kungsbacka)",
     "Badrum och ytskikt under 'Renovering'",
     "ROT-avdrag för privatkunder",
-    "Projektbilder kan läggas till"
+    "Projektbilder kan läggas till",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
   ],
   "audit": {
     "website": "outdated",
     "note": "Er nuvarande sajt är byggd 2017, delar av texten (meny och formulär) är på engelska och layouten blir rörig i mobilen."
   },
-  "searchTerm": "byggfirma"
+  "searchTerm": "byggfirma",
+  "updated": "2026-12-09"
 }

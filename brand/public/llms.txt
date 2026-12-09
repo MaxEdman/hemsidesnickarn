@@ -11,7 +11,7 @@
 ## Erbjudande
 - Abonnemang: 199 kr/mån, 0 kr startavgift, första månaden gratis, ingen bindningstid (introduktionspris för de 20 första kunderna)
 - Köp loss: 2 995 kr engång + 49 kr/mån för hosting och drift
-- Ingår: mobilanpassad hemsida, offertformulär till egen e-post, ROT-information, strukturerad data, FAQ, hjälp med Google-företagsprofil och kataloger, hosting och SSL
+- Ingår: mobilanpassad hemsida, en egen sida per tjänst, offertformulär till egen e-post, ROT-information, strukturerad data, FAQ, hjälp med Google-företagsprofil och kataloger, hosting och SSL
 - Domänen ägs alltid av kunden
 
 ## Så funkar det
@@ -19,3 +19,11 @@
 2. Kort samtal om tjänster, område och bilder.
 3. Publicering på kundens egen domän – oftast inom en vecka.
 4. Drift och små ändringar ingår.
+
+## Guider
+- [Så syns hantverkare på Google och i AI-svar (2026)](https://hemsidesnickarn.se/guide/synas-pa-google-och-i-ai/): vad undersökningarna visar och sju saker som gör störst skillnad.
+
+## Exempel
+- [Exempelsida för ett måleri](https://forslag.hemsidesnickarn.se/exempel-maleri/)
+
+Senast uppdaterad: 2026-12-09

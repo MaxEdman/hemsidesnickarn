@@ -24,22 +24,72 @@
     {
       "title": "Elcentral & elsäkerhet",
       "text": "Byte av gamla proppskåp mot nya elcentraler med automatsäkringar och jordfelsbrytare.",
-      "icon": "shield"
+      "icon": "shield",
+      "details": {
+        "summary": "Elproffsen i Göteborg byter elcentraler och installerar jordfelsbrytare i Göteborg med omnejd. En modern elcentral med jordfelsbrytare är ett av de mest effektiva skydden mot elolyckor och bränder.",
+        "includes": [
+          "Byte av äldre elcentral",
+          "Jordfelsbrytare",
+          "Överspänningsskydd",
+          "Märkning och dokumentation"
+        ],
+        "good": [
+          "Har du skruvsäkringar och ingen jordfelsbrytare är det ofta dags att se över elcentralen.",
+          "En jordfelsbrytare bryter strömmen på bråkdelen av en sekund vid jordfel."
+        ],
+        "faq": [
+          {
+            "q": "Hur vet jag om min elcentral behöver bytas?",
+            "a": "Tecken är skruvsäkringar, avsaknad av jordfelsbrytare, att säkringar ofta löser ut eller att centralen är gammal och svår att bygga ut. En elektriker kan bedöma skicket på plats."
+          }
+        ]
+      }
     },
     {
       "title": "Elinstallation",
       "text": "Nyinstallation och ombyggnad i villor, lägenheter och fritidshus – även LED-belysning och golvvärme.",
-      "icon": "bolt"
+      "icon": "bolt",
+      "details": {
+        "summary": "Elproffsen i Göteborg utför elinstallationer i bostäder och lokaler i Göteborg med omnejd – nya uttag, belysning, kök, badrum och laddbox för elbil.",
+        "includes": [
+          "Uttag och strömbrytare",
+          "Belysning inne och ute",
+          "El i kök och badrum",
+          "Laddbox för elbil"
+        ],
+        "good": [
+          "Elinstallationer får bara utföras av ett registrerat elinstallationsföretag – det går att kontrollera i Elsäkerhetsverkets register."
+        ]
+      }
     },
     {
       "title": "Industri & fastighet",
       "text": "Mindre och medelstora industriarbeten samt löpande elservice för fastigheter.",
-      "icon": "wrench"
+      "icon": "wrench",
+      "details": {
+        "rot": false,
+        "summary": "Elproffsen i Göteborg utför elarbeten åt industrier, fastighetsägare och bostadsrättsföreningar i Göteborg med omnejd – installation, service och underhåll.",
+        "includes": [
+          "Kraftinstallationer",
+          "Belysning i trapphus och allmänna utrymmen",
+          "Service och felsökning",
+          "Ombyggnad av lokaler"
+        ]
+      }
     },
     {
       "title": "Tele & larm",
       "text": "Installation av tele, data och larm för hem och företag.",
-      "icon": "house"
+      "icon": "house",
+      "details": {
+        "summary": "Elproffsen i Göteborg installerar tele, data och larm i Göteborg med omnejd – nätverk, uttag och larmsystem för hem och företag.",
+        "includes": [
+          "Data- och nätverksuttag",
+          "Fiberanslutning inomhus",
+          "Inbrottslarm",
+          "Kabeldragning"
+        ]
+      }
     }
   ],
   "usps": [
@@ -72,11 +122,13 @@
     "Upptagningsområde (Göteborg, Kungsbacka, Kungälv, Alingsås, Mölnlycke)",
     "Tjänsteutbudet idag (sajtens senaste nyhet är från 2013)",
     "ROT-avdrag",
-    "Behörighet/certifieringar saknas"
+    "Behörighet/certifieringar saknas",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
   ],
   "audit": {
     "website": "outdated",
     "note": "Er nuvarande sajts senaste nyhet är från 2013 och sidan är inte anpassad för mobilen, där de flesta kunder letar idag."
   },
-  "searchTerm": "elektriker"
+  "searchTerm": "elektriker",
+  "updated": "2026-12-09"
 }

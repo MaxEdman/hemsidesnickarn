@@ -1,0 +1,73 @@
+---
+// Quote form + contact list. Used on the home page and on every service page.
+import Icon from './Icon.astro';
+import { client as c, telHref, url } from '../lib/client';
+interface Props { preselect?: string; heading?: string }
+const { preselect, heading = 'Berätta om ditt projekt' } = Astro.props;
+const formLive = c.form.provider === 'web3forms' && !!c.form.accessKey;
+---
+  <!-- QUOTE FORM -->
+  <section id="offert">
+    <div class="wrap quote">
+      <div>
+        <div class="eyebrow">Begär offert</div>
+        <h2>{heading}</h2>
+        <p class="lead">Fyll i formuläret så hör vi av oss, oftast inom en arbetsdag. Har du bråttom – ring direkt.</p>
+        <ul class="contact-list">
+          <li><Icon name="phone" /><a href={telHref(c.phone)}>{c.phone}</a></li>
+          {c.email && <li><Icon name="mail" /><a href={`mailto:${c.email}`}>{c.email}</a></li>}
+          {c.address && <li><Icon name="pin" />{c.address.street}, {c.address.postcode} {c.address.city}</li>}
+        </ul>
+      </div>
+
+      <form class="quote-form" id="quote-form" method="POST" action="https://api.web3forms.com/submit" data-live={formLive ? '1' : '0'}>
+        {formLive && <input type="hidden" name="access_key" value={c.form.accessKey} />}
+        <input type="hidden" name="subject" value={`Ny offertförfrågan via ${c.name}s webbplats`} />
+        <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" />
+
+        <div class="field-row">
+          <div class="field"><label for="f-name">Namn *</label><input id="f-name" name="name" required autocomplete="name" /></div>
+          <div class="field"><label for="f-phone">Telefon *</label><input id="f-phone" name="phone" type="tel" required autocomplete="tel" /></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="f-email">E-post</label><input id="f-email" name="email" type="email" autocomplete="email" /></div>
+          <div class="field"><label for="f-area">Ort / adress för jobbet</label><input id="f-area" name="area" autocomplete="street-address" /></div>
+        </div>
+        <div class="field">
+          <label for="f-type">Vad gäller det?</label>
+          <select id="f-type" name="type">
+            {c.services.map((s) => <option selected={s.title === preselect}>{s.title}</option>)}
+            <option>Annat</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-msg">Beskriv jobbet *</label>
+          <textarea id="f-msg" name="message" required placeholder={c.formHint ?? "Beskriv kort vad som ska göras och när du vill att jobbet görs..."}></textarea>
+        </div>
+        {c.rot && <label class="check"><input type="checkbox" name="rot" value="Ja" /> Jag vill använda ROT-avdrag</label>}
+        <label class="check"><input type="checkbox" required name="consent" value="Ja" /> <span>Jag godkänner att mina uppgifter används för att besvara förfrågan enligt <a href={url("integritetspolicy/")}>integritetspolicyn</a>. *</span></label>
+        <button class="btn btn-accent" type="submit">Skicka förfrågan <Icon name="arrow" size={18} /></button>
+        <div class="form-status" id="form-status" role="status"></div>
+      </form>
+    </div>
+  </section>
+
+  <script>
+    // (shared by home + service pages)
+    const form = document.getElementById('quote-form') as HTMLFormElement;
+    const status = document.getElementById('form-status')!;
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (form.dataset.live !== '1') {
+        status.textContent = 'Detta är en förhandsvisning – formuläret skickas inte ännu. När sidan går live kommer förfrågningar direkt till er e-post.';
+        return;
+      }
+      status.textContent = 'Skickar...';
+      try {
+        const res = await fetch(form.action, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) });
+        const json = await res.json();
+        if (json.success) { form.reset(); status.textContent = 'Tack! Vi hör av oss så snart vi kan.'; }
+        else status.textContent = 'Något gick fel. Ring oss gärna istället.';
+      } catch { status.textContent = 'Något gick fel. Ring oss gärna istället.'; }
+    });
+  </script>

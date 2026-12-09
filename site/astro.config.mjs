@@ -9,6 +9,6 @@ export default defineConfig({
   base: process.env.BASE || '/',
   outDir: process.env.OUT || `./dist/${client}`,
   trailingSlash: 'always',
-  build: { format: 'directory' },
   compressHTML: true,
+  build: { format: 'directory', inlineStylesheets: 'always' }, // one request less -> faster first paint
 });

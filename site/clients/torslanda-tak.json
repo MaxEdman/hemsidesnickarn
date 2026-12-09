@@ -24,22 +24,81 @@
     {
       "title": "Papptak",
       "text": "Vi lägger papptak med Mataki – för villor, garage, industribyggnader och flerbostadshus.",
-      "icon": "roof"
+      "icon": "roof",
+      "details": {
+        "summary": "Torslanda Tak lägger nya papptak och byter ut gamla på villor, garage, flerbostadshus och industribyggnader i Göteborg med omnejd. Ett papptak ligger i två lager – underlagspapp och ytpapp – och håller normalt i 30 år eller mer när det är rätt lagt.",
+        "includes": [
+          "Besiktning av befintligt tak och underlag",
+          "Rivning av gammal papp vid behov",
+          "Byte av skadad råspont",
+          "Underlagspapp och ytpapp",
+          "Anslutningar mot skorsten, ventilation och takfönster",
+          "Bortforsling av rivningsmaterial"
+        ],
+        "good": [
+          "Bästa tiden för takarbeten är vår till höst, men akuta läckor åtgärdas året runt.",
+          "Ett papptak som blåser upp i kanterna eller har sprickor bör åtgärdas innan fukten når råsponten."
+        ],
+        "faq": [
+          {
+            "q": "Hur länge håller ett papptak?",
+            "a": "Ett korrekt lagt papptak i två lager håller normalt i 30 år eller mer. Läget, takets lutning och underhållet påverkar."
+          }
+        ]
+      }
     },
     {
       "title": "Duktak",
       "text": "Takduk från Sika för platta och låglutande tak, med lång livslängd och få skarvar.",
-      "icon": "shield"
+      "icon": "shield",
+      "details": {
+        "summary": "Torslanda Tak lägger takduk på platta och låglutande tak i Göteborg med omnejd. Takduk läggs i stora våder med få skarvar, vilket ger ett tätt och lättskött tak med lång livslängd.",
+        "includes": [
+          "Kontroll av lutning och avvattning",
+          "Isolering och underlag vid behov",
+          "Takduk med svetsade skarvar",
+          "Anslutningar mot brunnar, genomföringar och kanter",
+          "Täthetskontroll"
+        ],
+        "good": [
+          "Takduk passar särskilt bra på platta tak där vatten kan bli stående.",
+          "Platta tak bör inspekteras minst en gång per år och brunnarna hållas rena."
+        ],
+        "faq": [
+          {
+            "q": "Vad är skillnaden mellan papptak och takduk?",
+            "a": "Papptak läggs i två lager bitumenpapp. Takduk är en tunn, flexibel duk (t.ex. PVC eller TPO) som läggs i ett lager med svetsade skarvar och passar särskilt bra på platta tak."
+          }
+        ]
+      }
     },
     {
       "title": "Plåtslageri",
       "text": "Mindre plåtarbeten som kantplåtar, vindskiveplåtar och fotplåtar från Lindab.",
-      "icon": "hammer"
+      "icon": "hammer",
+      "details": {
+        "summary": "Torslanda Tak utför mindre plåtarbeten i Göteborg med omnejd – kantplåtar, vindskiveplåtar och fotplåtar som skyddar takets kanter mot vatten.",
+        "includes": [
+          "Kantplåt och fotplåt",
+          "Vindskiveplåt",
+          "Plåt kring skorsten och genomföringar",
+          "Byte av skadade detaljer"
+        ]
+      }
     },
     {
       "title": "Tätskikt & isolering",
       "text": "Tätskikt och brandsäker isolering för tak och bjälklag.",
-      "icon": "drop"
+      "icon": "drop",
+      "details": {
+        "summary": "Torslanda Tak lägger tätskikt och isolering på tak och bjälklag i Göteborg med omnejd. Rätt isolering sänker energiförbrukningen och ett tätt tätskikt skyddar konstruktionen mot fukt.",
+        "includes": [
+          "Tilläggsisolering av tak",
+          "Brandsäker isolering",
+          "Tätskikt på bjälklag och terrasser",
+          "Anslutningar mot väggar och genomföringar"
+        ]
+      }
     }
   ],
   "usps": [
@@ -72,11 +131,13 @@
     "Två adresser finns (Tagenevägen 12 och Flatåkern 2, Säve) – vilken är aktuell?",
     "'Sedan många år' – grundandeår saknas",
     "ROT-avdrag för privatkunder",
-    "Referensobjekt med bilder kan läggas till"
+    "Referensobjekt med bilder kan läggas till",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
   ],
   "audit": {
     "website": "outdated",
     "note": "Er nuvarande sajt saknar HTTPS (webbläsare varnar för 'Inte säker'), kartan fungerar inte och sidan går knappt att använda i mobilen."
   },
-  "searchTerm": "takläggare"
+  "searchTerm": "takläggare",
+  "updated": "2026-12-09"
 }

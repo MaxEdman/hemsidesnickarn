@@ -25,22 +25,81 @@
     {
       "title": "Installation & ombyggnad",
       "text": "Nyinstallation och ombyggnad i villor, kontor, butiker, restauranger och industri.",
-      "icon": "bolt"
+      "icon": "bolt",
+      "details": {
+        "summary": "Appelgrens Elektriska gör elinstallationer och ombyggnader i villor, lägenheter och lokaler i Partille med omnejd – från nya uttag och belysning till att dra om elen vid en renovering.",
+        "includes": [
+          "Nya uttag, strömbrytare och belysning",
+          "Omdragning av el vid renovering",
+          "Elinstallation i kök och badrum",
+          "Laddbox för elbil",
+          "Dokumentation av utfört arbete"
+        ],
+        "good": [
+          "Elinstallationer får bara utföras av ett registrerat elinstallationsföretag – det går att kontrollera i Elsäkerhetsverkets register.",
+          "Planera elen tidigt vid en köks- eller badrumsrenovering, innan väggarna stängs."
+        ],
+        "faq": [
+          {
+            "q": "Får jag dra el själv?",
+            "a": "Nej, bara enklare arbeten som att byta en lampa eller en strömbrytare. Fast installation ska göras av ett registrerat elinstallationsföretag."
+          }
+        ]
+      }
     },
     {
       "title": "Service & reparation",
       "text": "Felsökning och reparation – även service och installation av industri- och verkstadsmaskiner.",
-      "icon": "wrench"
+      "icon": "wrench",
+      "details": {
+        "summary": "Appelgrens Elektriska felsöker och reparerar el i hem och lokaler i Partille med omnejd. Det kan gälla jordfelsbrytare som löser ut, uttag som slutat fungera eller belysning som blinkar.",
+        "includes": [
+          "Felsökning",
+          "Byte av trasiga uttag och strömbrytare",
+          "Åtgärd av jordfel",
+          "Byte av säkringar och dvärgbrytare",
+          "Kontroll av anslutningar"
+        ],
+        "good": [
+          "Löser jordfelsbrytaren ut upprepade gånger finns ofta ett fel i en apparat eller i installationen – låt en elektriker felsöka.",
+          "Brända eller varma uttag ska åtgärdas direkt."
+        ]
+      }
     },
     {
       "title": "Elbesiktning & värmekabel",
       "text": "EIO-eltest och elbesiktning av villor, samt installation av värmekabel.",
-      "icon": "shield"
+      "icon": "shield",
+      "details": {
+        "summary": "Appelgrens Elektriska gör elbesiktningar och installerar värmekabel i Partille med omnejd. En elbesiktning visar skicket på elen, till exempel inför ett husköp, och värmekabel används i golv, stuprör och vattenledningar.",
+        "includes": [
+          "Genomgång av elcentral och installation",
+          "Kontroll av jordfelsbrytare",
+          "Skriftligt protokoll med åtgärdsförslag",
+          "Golvvärme med värmekabel",
+          "Frostskydd i stuprör, hängrännor och vattenledningar"
+        ],
+        "faq": [
+          {
+            "q": "När behövs en elbesiktning?",
+            "a": "Vanliga tillfällen är inför eller efter ett husköp, vid äldre installationer och efter en renovering. Besiktningen ger ett protokoll över vad som behöver åtgärdas."
+          }
+        ]
+      }
     },
     {
       "title": "Larm, data & styr",
       "text": "Brand- och utrymningslarm, larm, data- och teleinstallationer samt styr- och reglerteknik.",
-      "icon": "house"
+      "icon": "house",
+      "details": {
+        "summary": "Appelgrens Elektriska installerar larm, nätverk och styrsystem i hem och lokaler i Partille med omnejd – från datanätverk och uttag till styrning av belysning och värme.",
+        "includes": [
+          "Datanätverk och nätverksuttag",
+          "Inbrotts- och brandlarm",
+          "Styrning av belysning och värme",
+          "Kabeldragning och dokumentation"
+        ]
+      }
     }
   ],
   "usps": [
@@ -73,11 +132,13 @@
     "Upptagningsområde (Partille, Göteborg, Alingsås, Lerum, Kungsbacka, Varberg)",
     "Kundreferenser (Partillebo, NCC, Skanska) – ok att visa?",
     "Org.nr och öppettider saknas",
-    "Auktorisation (Elsäkerhetsverket) – kan visas som certifiering"
+    "Auktorisation (Elsäkerhetsverket) – kan visas som certifiering",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
   ],
   "audit": {
     "website": "outdated",
     "note": "Er nuvarande sajt saknar HTTPS (webbläsare varnar för 'Inte säker') och har inte uppdaterats sedan 2016."
   },
-  "searchTerm": "elektriker partille"
+  "searchTerm": "elektriker partille",
+  "updated": "2026-12-09"
 }

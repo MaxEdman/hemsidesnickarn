@@ -2,17 +2,21 @@
 import '../styles/global.css';
 import { client, telHref } from '../lib/client';
 import Icon from '../components/Icon.astro';
-import { url } from '../lib/client';
-import { jsonLd } from '../lib/seo';
+import { url, absUrl, updated, updatedText, reviewLink } from '../lib/client';
+import { jsonLd, type PageKind } from '../lib/seo';
+import { brandColor } from '../lib/brand';
 
-interface Props { title: string; description: string }
-const { title, description } = Astro.props;
+interface Props { title: string; description: string; page?: PageKind; hasForm?: boolean }
+const { title, description, page = { kind: 'other', path: Astro.url.pathname.replace(import.meta.env.BASE_URL, ''), name: title }, hasForm = false } = Astro.props;
 const c = client;
 const isPreview = !!c.preview?.enabled;
 const initials = c.name.split(/\s+/).map((w) => w[0]).slice(0, 2).join('').toUpperCase();
 
 const canonical = c.siteUrl ? c.siteUrl.replace(/\/$/, '') + Astro.url.pathname : undefined;
-const ld = jsonLd(c, canonical);
+// JSON-LD also on previews (noindex keeps them out of search) so prospects' sites validate in
+// Google's Rich Results Test / schema.org validator – part of the pitch.
+const ld = jsonLd(c, page, title, description);
+const offert = hasForm ? '#offert' : url('#offert');
 ---
 <!doctype html>
 <html lang="sv" data-theme={c.theme}>
@@ -22,7 +26,7 @@ const ld = jsonLd(c, canonical);
   <title>{title}</title>
   <meta name="description" content={description} />
   {isPreview && <meta name="robots" content="noindex, nofollow" />}
-  <link rel="icon" href={`data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='#1d3557'/><text x='16' y='21' font-family='Arial' font-weight='700' font-size='14' fill='white' text-anchor='middle'>${initials}</text></svg>`)}`} />
+  <link rel="icon" href={`data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='${brandColor}'/><text x='16' y='21' font-family='Arial' font-weight='700' font-size='14' fill='white' text-anchor='middle'>${initials}</text></svg>`)}`} />
   {canonical && <link rel="canonical" href={canonical} />}
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="sv_SE" />
@@ -30,7 +34,14 @@ const ld = jsonLd(c, canonical);
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
   {canonical && <meta property="og:url" content={canonical} />}
-  {!isPreview && <script type="application/ld+json" set:html={JSON.stringify(ld)} />}
+  <meta property="og:image" content={absUrl('og.png')} />
+  <meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content={`${c.name} – ${c.trade} i ${c.serviceArea[0]}`} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="apple-touch-icon" href={url('logo.png')} />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="format-detection" content="telephone=no" />
+  <script type="application/ld+json" set:html={JSON.stringify(ld)} />
 </head>
 <body>
   {isPreview && (
@@ -47,7 +58,7 @@ const ld = jsonLd(c, canonical);
         <a href={url("#tjanster")}>Tjänster</a>
         {c.rot && <a href={url("#rot")}>ROT-avdrag</a>}
         <a href={url("#om-oss")}>Om oss</a>
-        <a href={url("#offert")}>Kontakt</a>
+        <a href={offert}>Kontakt</a>
       </nav>
       <a class="header-phone" href={telHref(c.phone)}><Icon name="phone" size={20} /><span>{c.phone}</span></a>
     </div>
@@ -57,22 +68,24 @@ const ld = jsonLd(c, canonical);
 
   <footer>
     <div class="wrap">
-      <div>
+      <address>
         <strong>{c.name}</strong><br />
         {c.trade} i {c.serviceArea[0]}{c.address && <>{' · '}{c.address.street}, {c.address.postcode} {c.address.city}</>}<br />
         {c.orgNr && <>Org.nr {c.orgNr}<br /></>}
-      </div>
-      <div>
         Telefon: <a href={telHref(c.phone)}>{c.phone}</a><br />
         {c.email && <>E-post: <a href={`mailto:${c.email}`}>{c.email}</a><br /></>}
-        <a href={url("integritetspolicy/")}>Integritetspolicy</a>
+      </address>
+      <div>
+        {reviewLink && <><a href={reviewLink} target="_blank" rel="noopener">Har du anlitat oss? Lämna ett omdöme på Google</a><br /></>}
+        <a href={url("integritetspolicy/")}>Integritetspolicy</a><br />
+        <span class="updated">Senast uppdaterad <time datetime={updated}>{updatedText}</time></span>
       </div>
     </div>
   </footer>
 
   <div class="callbar">
     <a class="btn btn-brand" href={telHref(c.phone)}><Icon name="phone" size={18} /> Ring</a>
-    <a class="btn btn-accent" href={url("#offert")}>Begär offert</a>
+    <a class="btn btn-accent" href={offert}>Begär offert</a>
   </div>
 </body>
 </html>

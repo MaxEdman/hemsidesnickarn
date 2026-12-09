@@ -21,22 +21,111 @@
     {
       "title": "Invändig målning",
       "text": "Väggar, tak och snickerier i lägenheter, villor och lokaler.",
-      "icon": "roller"
+      "icon": "roller",
+      "details": {
+        "summary": "Exempel Måleri målar väggar, tak och snickerier i lägenheter, villor och lokaler i Göteborg med omnejd. Vi skyddar golv och möbler, gör underarbetet ordentligt och lämnar ett fast pris efter ett kostnadsfritt hembesök.",
+        "includes": [
+          "Täckning av golv, möbler och fönster",
+          "Spackling och slipning av ojämnheter",
+          "Grundning där det behövs",
+          "Två strykningar med kvalitetsfärg",
+          "Målning av lister, dörrar och foder",
+          "Städning när jobbet är klart"
+        ],
+        "good": [
+          "Ett normalstort rum tar oftast 1–2 dagar inklusive underarbete.",
+          "Glansgrad 7 passar vardagsrum och sovrum, glansgrad 20–40 tål mer i kök och hall.",
+          "Du kan bo kvar under arbetet – vi tar ett rum i taget."
+        ],
+        "faq": [
+          {
+            "q": "Vad kostar det att måla ett rum?",
+            "a": "Det beror på yta, skick och hur mycket underarbete som behövs. Exempel Måleri lämnar ett fast pris efter ett kostnadsfritt hembesök, och ROT-avdraget dras direkt på fakturan."
+          },
+          {
+            "q": "Hur länge luktar färgen?",
+            "a": "Moderna vattenburna färger luktar lite. Vädra under ett par dagar så är lukten i regel borta."
+          }
+        ]
+      }
     },
     {
       "title": "Tapetsering",
       "text": "Uppsättning av tapet, fondväggar och borttagning av gammal tapet.",
-      "icon": "wallpaper"
+      "icon": "wallpaper",
+      "details": {
+        "summary": "Exempel Måleri tapetserar hela rum och fondväggar och tar bort gammal tapet i Göteborg med omnejd. Väggen förbereds ordentligt först – det är underarbetet som avgör om skarvarna syns.",
+        "includes": [
+          "Borttagning av gammal tapet",
+          "Spackling och slipning till slät yta",
+          "Grundning för rätt sugförmåga",
+          "Uppsättning av papperstapet, non-woven eller fototapet",
+          "Mönsterpassning i skarvar och hörn"
+        ],
+        "good": [
+          "Köp 10–15 % extra tapet för mönsterpassning och spill – och se till att alla rullar har samma tillverkningsnummer.",
+          "Non-woven-tapet är enklast att ta ner nästa gång.",
+          "En fondvägg hinns oftast med på en dag."
+        ],
+        "faq": [
+          {
+            "q": "Kan man tapetsera på gammal tapet?",
+            "a": "Det avråder vi oftast från. Gammal tapet kan släppa och skarvar kan synas igenom. Exempel Måleri tar bort den gamla tapeten och förbereder väggen först."
+          }
+        ]
+      }
     },
     {
       "title": "Spackling & underarbete",
       "text": "Lagning av hål och sprickor, slipning och grundning.",
-      "icon": "brush"
+      "icon": "brush",
+      "details": {
+        "summary": "Exempel Måleri lagar hål och sprickor, bredspacklar ojämna väggar och slipar och grundar inför målning eller tapetsering. Ett bra underarbete är skillnaden mellan ett okej och ett riktigt snyggt resultat.",
+        "includes": [
+          "Lagning av hål efter skruv, plugg och tavlor",
+          "Bredspackling av ojämna väggar och tak",
+          "Lagning av sprickor i hörn och skarvar",
+          "Slipning med dammsugande slip",
+          "Grundning före målning"
+        ],
+        "good": [
+          "Bredspackling torkar i ett dygn eller mer mellan varven – räkna med det i tidsplanen.",
+          "Vi slipar med utsug, så dammet blir minimalt."
+        ],
+        "faq": [
+          {
+            "q": "Behöver väggen spacklas innan målning?",
+            "a": "Nästan alltid i någon mån. Även små hål och ojämnheter syns tydligt i släpljus efter målning, särskilt med högre glans."
+          }
+        ]
+      }
     },
     {
       "title": "Utvändig målning",
       "text": "Fasader, fönster, staket och altaner.",
-      "icon": "house"
+      "icon": "house",
+      "details": {
+        "summary": "Exempel Måleri målar fasader, fönster, staket och altaner i Göteborg med omnejd. Utvändig målning görs bäst från maj till september, när det är torrt och minst runt 8–10 grader.",
+        "includes": [
+          "Tvätt och rengöring av ytan",
+          "Skrapning av lös färg",
+          "Lagning och grundning av trärena partier",
+          "Målning med färg anpassad för underlaget",
+          "Kittning och målning av fönster",
+          "Ställning eller lift vid behov"
+        ],
+        "good": [
+          "En träfasad behöver normalt målas om var 8–12:e år beroende på läge och färgtyp.",
+          "Tidigt på våren är bästa tiden att boka för sommaren.",
+          "Byter du färgtyp (t.ex. från slamfärg till täckfärg) krävs ofta mer förarbete."
+        ],
+        "faq": [
+          {
+            "q": "Kan man måla fasad när det regnar?",
+            "a": "Nej. Ytan måste vara torr och det ska inte regna under torktiden. Exempel Måleri planerar utvändiga jobb efter väderprognosen."
+          }
+        ]
+      }
     }
   ],
   "usps": [
@@ -61,5 +150,6 @@
     "demo": true,
     "madeBy": "Hemsidesnickarn",
     "contact": ""
-  }
+  },
+  "updated": "2026-12-09"
 }

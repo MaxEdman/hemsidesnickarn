@@ -1,9 +1,40 @@
 // Everything that helps Google and AI assistants understand WHO the business is,
 // WHAT they do and WHERE: structured data, FAQ, llms.txt, robots, sitemap.
-import type { Client } from './types';
+//
+// What the research (Dec 2026) says matters, and how this file follows it:
+//  - The business's own site is the most-cited source in AI local answers -> one page per
+//    service, answer-first text, facts phrased with the company name (quotable on their own).
+//  - Schema doesn't rank by itself, but it removes ambiguity: one connected @graph where the
+//    business, website, pages, services and FAQ all point at the same @id.
+//  - Freshness: honest dateModified from client.updated (not "today" on every build).
+//  - FAQ rich results are gone from Google (May 2026); FAQPage markup is still valid and the
+//    visible Q&A is what AI assistants quote – so we keep both.
+//  - Never self-serving review markup (aggregateRating on your own LocalBusiness is against
+//    Google's guidelines). Reviews live on Google; we link to them.
+import type { Client, Service } from './types';
+import { absUrl, servicePath, updated } from './client';
 
 export const e164 = (phone: string) => phone.replace(/[^\d+]/g, '').replace(/^0/, '+46');
-const list = (xs: string[]) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} och ${xs[xs.length - 1]}`);
+export const list = (xs: string[]) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} och ${xs[xs.length - 1]}`);
+
+const ID = {
+  business: () => absUrl('#business'),
+  website: () => absUrl('#website'),
+  logo: () => absUrl('#logo'),
+};
+
+/** One-paragraph, quotable summary – shown high on the home page ("answer-first"). */
+export function summary(c: Client) {
+  const parts = [
+    `${c.name} är ${c.trade.toLowerCase()} i ${c.serviceArea[0]}${c.address && c.address.city !== c.serviceArea[0] ? ` med bas i ${c.address.city}` : ''}`,
+    ` och utför ${list(c.services.map((s) => s.title.toLowerCase()))}`,
+    ` åt kunder i ${list(c.serviceArea)}.`,
+  ];
+  if (c.founded) parts.push(` Företaget grundades ${c.founded}.`);
+  if (c.rot) parts.push(' Privatpersoner får ROT-avdrag direkt på fakturan.');
+  parts.push(` Offert: ring ${c.phone}${c.email ? ` eller maila ${c.email}` : ''}.`);
+  return parts.join('');
+}
 
 /** Q&A built from verified data + the client's own FAQ. Phrased with the company name,
  *  so answers stand on their own when quoted by an AI assistant. */
@@ -23,44 +54,109 @@ export function faqs(c: Client) {
   return [...out, ...(c.faq ?? [])];
 }
 
-export function jsonLd(c: Client, pageUrl?: string) {
-  const id = (c.siteUrl ?? '') + '/#business';
-  const business: Record<string, unknown> = {
+/** FAQ for one service page: the client's own + two that are always true. */
+export function serviceFaqs(c: Client, s: Service) {
+  const out = [...(s.details?.faq ?? [])];
+  out.push({ q: `Var utför ${c.name} ${s.title.toLowerCase()}?`,
+    a: `${c.name} utför ${s.title.toLowerCase()} i ${list(c.serviceArea)}.` });
+  if (c.rot && s.details?.rot !== false) out.push({ q: `Får man ROT-avdrag för ${s.title.toLowerCase()}?`,
+    a: `Ja, om arbetet görs i din bostad och du är privatperson: 30 % av arbetskostnaden (max 50 000 kr per person och år). ${c.name} drar av det direkt på fakturan, så du betalar bara resten.` });
+  return out;
+}
+
+function business(c: Client) {
+  const b: Record<string, unknown> = {
     '@type': c.schemaType,
-    '@id': id,
+    '@id': ID.business(),
     name: c.name,
-    description: c.intro,
+    description: summary(c),
+    slogan: c.tagline,
+    url: absUrl(''),
     telephone: e164(c.phone),
     ...(c.email && { email: c.email }),
-    ...(c.siteUrl && { url: c.siteUrl }),
+    logo: { '@type': 'ImageObject', '@id': ID.logo(), url: absUrl('logo.png'), width: 512, height: 512 },
+    image: absUrl('og.png'),
     ...(c.address && { address: { '@type': 'PostalAddress', streetAddress: c.address.street, postalCode: c.address.postcode, addressLocality: c.address.city, addressCountry: 'SE' } }),
+    ...(c.geo && { geo: { '@type': 'GeoCoordinates', latitude: c.geo.lat, longitude: c.geo.lng } }),
+    ...(c.googleMapsUrl && { hasMap: c.googleMapsUrl }),
     areaServed: c.serviceArea.map((a) => ({ '@type': 'City', name: a })),
     knowsAbout: c.services.map((s) => s.title),
+    knowsLanguage: 'sv',
+    contactPoint: { '@type': 'ContactPoint', contactType: 'customer service', telephone: e164(c.phone), ...(c.email && { email: c.email }), availableLanguage: 'Swedish', areaServed: 'SE' },
     hasOfferCatalog: {
       '@type': 'OfferCatalog', name: `${c.trade}tjänster`,
-      itemListElement: c.services.map((s) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: s.title, description: s.text } })),
+      itemListElement: c.services.map((s) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: s.title, description: s.text, ...(s.details && { '@id': absUrl(servicePath(s)) + '#service', url: absUrl(servicePath(s)) }) } })),
     },
     ...(c.founded && { foundingDate: String(c.founded) }),
     ...(c.openingHours && { openingHours: c.openingHours }),
     ...(c.certifications?.length && { hasCredential: c.certifications.map((n) => ({ '@type': 'EducationalOccupationalCredential', name: n })) }),
-    ...(c.orgNr && { identifier: { '@type': 'PropertyValue', propertyID: 'Organisationsnummer', value: c.orgNr } }),
+    ...(c.orgNr && { identifier: { '@type': 'PropertyValue', propertyID: 'Organisationsnummer', value: c.orgNr }, taxID: c.orgNr }),
   };
   const sameAs = [c.googleMapsUrl, ...(c.sameAs ?? [])].filter(Boolean);
-  if (sameAs.length) business.sameAs = sameAs;
-
-  const faqPage = {
-    '@type': 'FAQPage',
-    ...(pageUrl && { url: pageUrl }),
-    mainEntity: faqs(c).map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
-  };
-  return { '@context': 'https://schema.org', '@graph': [business, faqPage] };
+  if (sameAs.length) b.sameAs = sameAs;
+  return b;
 }
 
-/** llms.txt – a plain-language fact sheet for AI crawlers (emerging convention, cheap to add). */
+function serviceNode(c: Client, s: Service) {
+  return {
+    '@type': 'Service',
+    '@id': absUrl(servicePath(s)) + '#service',
+    name: s.title,
+    serviceType: s.title,
+    description: s.details?.summary ?? s.text,
+    url: absUrl(servicePath(s)),
+    provider: { '@id': ID.business() },
+    areaServed: c.serviceArea.map((a) => ({ '@type': 'City', name: a })),
+  };
+}
+
+const faqNode = (url: string, items: { q: string; a: string }[]) => ({
+  '@type': 'FAQPage', '@id': url + '#faq',
+  mainEntity: items.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+});
+
+export type PageKind = { kind: 'home' } | { kind: 'service'; service: Service } | { kind: 'other'; path: string; name: string };
+
+/** The full connected graph for one page. */
+export function jsonLd(c: Client, page: PageKind, title: string, description: string) {
+  const path = page.kind === 'home' ? '' : page.kind === 'service' ? servicePath(page.service) : page.path;
+  const url = absUrl(path);
+  const website = { '@type': 'WebSite', '@id': ID.website(), url: absUrl(''), name: c.name, inLanguage: 'sv-SE', publisher: { '@id': ID.business() } };
+  const crumbs = [{ name: c.name, url: absUrl('') }];
+  if (page.kind === 'service') crumbs.push({ name: page.service.title, url });
+  if (page.kind === 'other') crumbs.push({ name: page.name, url });
+
+  const webPage: Record<string, unknown> = {
+    '@type': 'WebPage', '@id': url + '#webpage', url, name: title, description, inLanguage: 'sv-SE',
+    isPartOf: { '@id': ID.website() },
+    about: { '@id': page.kind === 'service' ? url + '#service' : ID.business() },
+    primaryImageOfPage: { '@type': 'ImageObject', url: absUrl('og.png') },
+    dateModified: updated,
+    ...(crumbs.length > 1 && { breadcrumb: { '@id': url + '#breadcrumb' } }),
+  };
+  const graph: unknown[] = [business(c), website, webPage];
+  if (crumbs.length > 1) graph.push({
+    '@type': 'BreadcrumbList', '@id': url + '#breadcrumb',
+    itemListElement: crumbs.map((b, i) => ({ '@type': 'ListItem', position: i + 1, name: b.name, item: b.url })),
+  });
+  if (page.kind === 'home') {
+    graph.push(...c.services.filter((s) => s.details).map((s) => serviceNode(c, s)));
+    graph.push(faqNode(url, faqs(c)));
+  }
+  if (page.kind === 'service') {
+    graph.push(serviceNode(c, page.service));
+    graph.push(faqNode(url, serviceFaqs(c, page.service)));
+  }
+  return { '@context': 'https://schema.org', '@graph': graph };
+}
+
+/** llms.txt – a plain-language fact sheet. Few AI crawlers read it yet (Ahrefs 2026: 97 % of
+ *  files never fetched), but it costs nothing and mirrors the facts on the site. */
 export function llmsTxt(c: Client) {
+  const pages = c.services.filter((s) => s.details);
   const lines = [
     `# ${c.name}`, '',
-    `> ${c.name} är ${c.trade.toLowerCase()} i ${c.serviceArea[0]}. ${c.tagline}.`, '',
+    `> ${summary(c)}`, '',
     '## Fakta',
     `- Bransch: ${c.trade}`,
     `- Område: ${c.serviceArea.join(', ')}`,
@@ -71,8 +167,13 @@ export function llmsTxt(c: Client) {
     ...(c.orgNr ? [`- Org.nr: ${c.orgNr}`] : []),
     ...(c.certifications?.length ? [`- Behörigheter/certifieringar: ${c.certifications.join(', ')}`] : []),
     ...(c.rot ? ['- ROT-avdrag: ja, dras direkt på fakturan'] : []),
+    ...(c.googleMapsUrl ? [`- Omdömen: ${c.googleMapsUrl}`] : []),
+    `- Senast uppdaterad: ${updated}`,
     '', '## Tjänster',
-    ...c.services.map((s) => `- ${s.title}: ${s.text}`),
+    ...c.services.map((s) => s.details ? `- [${s.title}](${absUrl(servicePath(s))}): ${s.details.summary}` : `- ${s.title}: ${s.text}`),
+    '', '## Sidor',
+    `- [Startsida](${absUrl('')})`,
+    ...pages.map((s) => `- [${s.title} i ${c.serviceArea[0]}](${absUrl(servicePath(s))})`),
     '', '## Vanliga frågor',
     ...faqs(c).flatMap((f) => [`### ${f.q}`, f.a, '']),
   ];

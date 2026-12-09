@@ -24,22 +24,75 @@
     {
       "title": "Takplåt",
       "text": "Nya plåttak, omläggning och reparationer – i koppar, rheinzink, aluminium eller lackerad stålplåt.",
-      "icon": "roof"
+      "icon": "roof",
+      "details": {
+        "summary": "Skanstorgets Bleck & Plåt lägger plåttak – bandtäckning och profilerad plåt – i Göteborg med omnejd. Ett falsat plåttak håller ofta i 40–50 år eller mer med rätt underhåll.",
+        "includes": [
+          "Rivning av gammalt tak",
+          "Underlag och underlagspapp",
+          "Falsad bandtäckning eller profilplåt",
+          "Detaljer kring skorsten och genomföringar",
+          "Hängrännor och stuprör"
+        ]
+      }
     },
     {
       "title": "Byggnads- & fasadplåt",
       "text": "Fasadplåt, fönsterbleck, hängrännor och detaljer som håller tätt.",
-      "icon": "hammer"
+      "icon": "hammer",
+      "details": {
+        "summary": "Skanstorgets Bleck & Plåt tillverkar och monterar byggnadsplåt i Göteborg med omnejd – fönsterbleck, vindskivor, fotplåtar och fasadplåt.",
+        "includes": [
+          "Fönster- och dörrbleck",
+          "Vindskiveplåt och fotplåt",
+          "Skorstensbeslag",
+          "Fasadplåt",
+          "Specialbockade detaljer"
+        ]
+      }
     },
     {
       "title": "Taksäkerhet",
       "text": "Takstegar, gångbryggor och snörasskydd enligt gällande krav.",
-      "icon": "shield"
+      "icon": "shield",
+      "details": {
+        "summary": "Skanstorgets Bleck & Plåt monterar taksäkerhet i Göteborg med omnejd – takstegar, glidskydd, gångbryggor och snörasskydd. Boverkets byggregler kräver fast taksäkerhet på tak som behöver beträdas, till exempel för sotning eller underhåll.",
+        "includes": [
+          "Genomgång av vad taket behöver",
+          "Takstege och väggstege",
+          "Glidskydd och gångbrygga",
+          "Snörasskydd över entréer och gångar",
+          "Montering anpassad till taktypen"
+        ],
+        "good": [
+          "Sotaren kan vägra att gå upp på taket om taksäkerheten saknas eller är bristfällig.",
+          "Snörasskydd behövs där snö kan rasa ner på gångvägar, entréer eller parkeringar."
+        ],
+        "faq": [
+          {
+            "q": "Är taksäkerhet ett krav?",
+            "a": "Ja, på tak som behöver beträdas för till exempel sotning eller underhåll ställer Boverkets byggregler krav på fast taksäkerhet, som takstege, glidskydd och gångbrygga."
+          }
+        ]
+      }
     },
     {
       "title": "Underhåll & takmålning",
       "text": "Takmålning, service och snöskottning för fastighetsägare och BRF.",
-      "icon": "roller"
+      "icon": "roller",
+      "details": {
+        "summary": "Skanstorgets Bleck & Plåt underhåller och målar plåttak i Göteborg med omnejd. Ett plåttak behöver normalt målas om med 15–20 års mellanrum för att inte börja rosta.",
+        "includes": [
+          "Tvätt och rengöring",
+          "Rostbehandling",
+          "Grundmålning av skadade partier",
+          "Takmålning",
+          "Byte av skadade detaljer"
+        ],
+        "good": [
+          "Ytrost som åtgärdas tidigt är billig att laga – genomrostad plåt måste bytas."
+        ]
+      }
     }
   ],
   "usps": [
@@ -73,11 +126,13 @@
     "Adress: verkstaden på Aröds industriväg visas (fakturaadressen på Husargatan utelämnad)",
     "Upptagningsområde (Göteborg, Hisingen, Kungälv, Mölndal, Partille)",
     "Referensprojekt (Tyska kyrkan, Glasgow Transport Museum) – ok att nämna?",
-    "Grundandeår saknas"
+    "Grundandeår saknas",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
   ],
   "audit": {
     "website": "outdated",
     "note": "Er nuvarande sajt har inte uppdaterats sedan 2021, Instagram-flödet på startsidan visar 'No posts yet' och er långa erfarenhet ligger gömd på en undersida."
   },
-  "searchTerm": "plåtslagare"
+  "searchTerm": "plåtslagare",
+  "updated": "2026-12-09"
 }

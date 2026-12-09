@@ -29,22 +29,77 @@
     {
       "title": "VVS-entreprenader",
       "text": "Kompletta VVS-installationer i nyproduktion och ombyggnad, åt byggföretag och fastighetsägare.",
-      "icon": "pipe"
+      "icon": "pipe",
+      "details": {
+        "rot": false,
+        "summary": "VVS Installationer Väst utför VVS-entreprenader i Göteborg med omnejd – installation av värme, vatten och avlopp i nyproduktion, ombyggnader och fastigheter.",
+        "includes": [
+          "Projektering och samordning",
+          "Värme, vatten och avlopp",
+          "Stambyten",
+          "Service och underhåll"
+        ]
+      }
     },
     {
       "title": "Bergvärme",
       "text": "Installation av bergvärmeanläggningar för flerbostadshus och lokaler.",
-      "icon": "drop"
+      "icon": "drop",
+      "details": {
+        "summary": "VVS Installationer Väst installerar bergvärme i Göteborg med omnejd. Bergvärme hämtar energi från berggrunden via ett borrhål och kan sänka uppvärmningskostnaden kraftigt jämfört med direktverkande el eller olja.",
+        "includes": [
+          "Dimensionering av värmepump och borrhål",
+          "Samordning av borrning",
+          "Installation av värmepump",
+          "Inkoppling mot befintligt värmesystem",
+          "Driftsättning"
+        ],
+        "good": [
+          "Borrning för bergvärme ska anmälas till kommunen innan arbetet startar.",
+          "Ett borrhål för en villa är ofta 100–200 meter djupt."
+        ],
+        "faq": [
+          {
+            "q": "Behöver man tillstånd för bergvärme?",
+            "a": "I de flesta kommuner, bland annat Göteborg, ska borrning för bergvärme anmälas till kommunen innan arbetet påbörjas."
+          }
+        ]
+      }
     },
     {
       "title": "Kylanläggningar",
       "text": "Installation av kylanläggningar för kontor, butiker och industri.",
-      "icon": "wrench"
+      "icon": "wrench",
+      "details": {
+        "rot": false,
+        "summary": "VVS Installationer Väst installerar och servar kylanläggningar i Göteborg med omnejd. Arbete med köldmedier kräver certifiering enligt EU:s F-gasförordning.",
+        "includes": [
+          "Installation av kylanläggningar",
+          "Service och läckagekontroll",
+          "Felsökning",
+          "Byte av komponenter"
+        ]
+      }
     },
     {
       "title": "Säker Vatten",
       "text": "Alla installationer enligt branschreglerna Säker Vattensinstallation.",
-      "icon": "shield"
+      "icon": "shield",
+      "details": {
+        "summary": "VVS Installationer Väst utför VVS-installationer enligt branschreglerna Säker Vatten i Göteborg med omnejd. Reglerna finns för att minska risken för vattenskador i badrum, kök och tvättstugor.",
+        "includes": [
+          "Installation enligt Säker Vatten",
+          "Golvbrunnar och rördragning i våtrum",
+          "Installationsintyg",
+          "Samordning med plattsättare"
+        ],
+        "faq": [
+          {
+            "q": "Vad är Säker Vatten?",
+            "a": "Säker Vatten är VVS-branschens regler för att förebygga vattenskador. Försäkringsbolag kan ställa krav på att installationer i våtrum är gjorda enligt reglerna."
+          }
+        ]
+      }
     }
   ],
   "usps": [
@@ -76,11 +131,13 @@
     "Upptagningsområde (Göteborg, Mölndal, Kungälv, Partille, Västsverige)",
     "Kontaktperson/e-post på sajten: Anders Olofsson – ska en gemensam adress (info@) användas?",
     "Om även privatpersoner tas emot (då kan ROT-avdrag visas)",
-    "Referensobjekt med bilder och personalsida kan läggas till"
+    "Referensobjekt med bilder och personalsida kan läggas till",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
   ],
   "audit": {
     "website": "outdated",
     "note": "Er nuvarande sajt visar å, ä och ö som skräptecken (t.ex. 'Väst' blir 'V?st') och är inte anpassad för mobilen."
   },
-  "searchTerm": "vvs-firma"
+  "searchTerm": "vvs-firma",
+  "updated": "2026-12-09"
 }

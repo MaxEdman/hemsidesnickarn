@@ -24,22 +24,65 @@
     {
       "title": "Tak & fasad",
       "text": "Takrenovering, fasadarbeten och underhåll av tak och fasader.",
-      "icon": "roof"
+      "icon": "roof",
+      "details": {
+        "summary": "ByggZentrum Göteborg renoverar tak och fasader i Göteborg med omnejd – från takomläggning till ny fasadpanel och målning. Ett tätt tak och en hel fasad skyddar resten av huset mot fukt.",
+        "includes": [
+          "Takomläggning och reparationer",
+          "Byte av fasadpanel",
+          "Tilläggsisolering av fasad",
+          "Fönsterbleck och anslutningar",
+          "Ställning vid behov"
+        ]
+      }
     },
     {
       "title": "Plattsättning",
       "text": "Kakel och klinker i badrum, kök, hallar och tvättstugor.",
-      "icon": "tile"
+      "icon": "tile",
+      "details": {
+        "summary": "ByggZentrum Göteborg lägger kakel och klinker i badrum, kök och hallar i Göteborg med omnejd. I våtrum är tätskiktet under plattorna det viktigaste – det ska göras enligt branschregler och dokumenteras.",
+        "includes": [
+          "Rivning av gammalt ytskikt",
+          "Underarbete och fall mot golvbrunn",
+          "Tätskikt i våtrum",
+          "Kakel och klinker",
+          "Fogning och silikon"
+        ],
+        "good": [
+          "Spara dokumentationen över tätskiktet – försäkringsbolaget kan fråga efter den vid en vattenskada."
+        ]
+      }
     },
     {
       "title": "Stensättning",
       "text": "Uteplatser, gångar och uppfarter med marksten och plattor.",
-      "icon": "house"
+      "icon": "house",
+      "details": {
+        "rot": false,
+        "summary": "ByggZentrum Göteborg lägger marksten och plattor till uppfarter, gångar och uteplatser i Göteborg med omnejd. Hållbarheten avgörs av markarbetet: rätt bärlager och packning gör att stenarna inte sätter sig.",
+        "includes": [
+          "Schaktning och bortforsling",
+          "Bärlager och packning",
+          "Sättsand och läggning",
+          "Kantstöd",
+          "Fogsand"
+        ]
+      }
     },
     {
       "title": "Snickeri, golv & målning",
       "text": "Snickeriarbeten, golvläggning och målning – inne och ute.",
-      "icon": "hammer"
+      "icon": "hammer",
+      "details": {
+        "summary": "ByggZentrum Göteborg utför snickeri, golvläggning och målning i Göteborg med omnejd – bra när flera moment i en renovering ska samordnas av en firma.",
+        "includes": [
+          "Golvläggning (parkett, laminat, trä)",
+          "Lister, dörrar och foder",
+          "Spackling och målning",
+          "Mindre snickeriarbeten"
+        ]
+      }
     }
   ],
   "usps": [
@@ -76,11 +119,13 @@
     "Upptagningsområde (Göteborg, Västra Frölunda, Mölndal, Kungsbacka, Partille)",
     "ROT-avdrag för privatkunder",
     "Grundandeår saknas",
-    "Bilder på egna jobb kan läggas till"
+    "Bilder på egna jobb kan läggas till",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
   ],
   "audit": {
     "website": "outdated",
     "note": "Er nuvarande sajt saknar HTTPS (webbläsare varnar för 'Inte säker'), tjänsterna beskrivs bara med 'Allt jobb inom ...' och sidfoten visar reklam för sidbyggarverktyget."
   },
-  "searchTerm": "byggfirma"
+  "searchTerm": "byggfirma",
+  "updated": "2026-12-09"
 }

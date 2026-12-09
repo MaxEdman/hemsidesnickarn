@@ -3,7 +3,7 @@
 // Only generated for real prospects in preview mode (not demo, not live customer sites).
 // URL: forslag.hemsidesnickarn.se/<slug>/synlighetsguide/
 import '../../styles/global.css';
-import { client as c, url } from '../../lib/client';
+import { client as c, url, reviewLink } from '../../lib/client';
 
 export function getStaticPaths() {
   const on = !!c.preview?.enabled && !c.preview?.demo;
@@ -34,7 +34,7 @@ const status = [
 type Step = { n: number; title: string; who: 'själv' | 'vi'; time: string; why: string; how: string[] };
 const steps: Step[] = [
   { n: 1, title: 'Gör Google-företagsprofilen komplett', who: 'själv', time: 'ca 30 min',
-    why: `Profilen är det första kunder – och Googles AI-svar – ser när någon söker “${term} ${city}”. En komplett, aktiv profil rankas högre i kartan.`,
+    why: `Profilen är det första kunder – och Googles AI-svar – ser när någon söker “${term} ${city}”. En komplett, aktiv profil rankas högre i kartan – och rätt huvudkategori är enligt branschens största ranking-undersökning den enskilt viktigaste faktorn.`,
     how: [
       'Logga in på business.google.com och kontrollera att ni är verifierade ägare av profilen.',
       `Välj rätt huvudkategori (t.ex. “${c.trade}”) och lägg till relevanta underkategorier.`,
@@ -47,7 +47,7 @@ const steps: Step[] = [
   { n: 2, title: 'Be nöjda kunder om omdömen – varje gång', who: 'själv', time: '2 min per jobb',
     why: 'Antal omdömen, hur färska de är och att ni svarar på dem är bland de starkaste signalerna – både för Google och för AI-assistenter som ska avgöra vem de rekommenderar.',
     how: [
-      'I Google-profilen: välj “Be om omdömen” och kopiera er personliga länk.',
+      reviewLink ? `Er personliga omdömeslänk är klar: ${reviewLink} – spara den i telefonen.` : 'I Google-profilen: välj “Be om omdömen” och kopiera er personliga länk.',
       'Skicka länken via sms direkt när ett jobb är klart och kunden är nöjd: “Tack för förtroendet! Har du 30 sekunder över får du gärna lämna ett omdöme här: [länk]”.',
       'Svara på alla omdömen – även de negativa, sakligt och vänligt.',
       'Mål: 1–2 nya omdömen i månaden är bättre än tio på en gång.',
@@ -57,17 +57,20 @@ const steps: Step[] = [
     how: [
       'Bing Places (bingplaces.com) – kan importera direkt från Google-profilen.',
       'Apple Business Connect (businessconnect.apple.com) – styr hur ni visas i Apple Kartor och Siri.',
-      'hitta.se och eniro.se – kontrollera och rätta era företagsuppgifter.',
+      'hitta.se, eniro.se och allabolag.se – kontrollera och rätta era företagsuppgifter.',
+      'Reco.se – en av de stora svenska omdömessajterna för hantverkare. Omdömessajter är en källa AI-assistenter ofta hänvisar till.',
       'Facebook-sida eller Instagram om ni har – samma namn, adress och telefon.',
       'Skriv uppgifterna exakt likadant överallt (t.ex. alltid samma telefonnummer och samma stavning av företagsnamnet).',
     ] },
   { n: 4, title: 'En egen hemsida som Google och AI förstår', who: 'vi', time: '—',
-    why: 'Hemsidan är den enda källan ni själva styr helt. Det är där Google och AI-assistenter hämtar detaljerna: vilka tjänster ni har, var ni jobbar och varför man ska välja er.',
+    why: 'Hemsidan är den enda källan ni själva styr helt – och företagens egna hemsidor är den källa ChatGPT citerar mest när någon frågar efter ett lokalt företag. Det är där Google och AI-assistenter hämtar detaljerna: vilka tjänster ni har, var ni jobbar och varför man ska välja er.',
     how: [
       `Egen domän (t.ex. ${c.slug.replace(/-/g, '')}.se) och säker anslutning (https).`,
       'Fungerar perfekt i mobilen – de flesta söker där. Ring-knapp alltid synlig.',
       `Tydligt direkt: “${c.trade} i ${city}” i rubrik och sidtitel.`,
-      'En beskrivning per tjänst, tydligt serviceområde och ett offertformulär.',
+      'En egen sida per tjänst (t.ex. “' + (c.services[0]?.title ?? 'Tjänst') + ' i ' + city + '”) med konkreta fakta – det är sådana sidor AI-assistenter citerar.',
+      'En kort sammanfattning högst upp på sidan: vem ni är, vad ni gör, var. AI-svar hämtar oftast från början av sidan.',
+      'Tydligt serviceområde och ett offertformulär.',
       'En sektion med vanliga frågor och svar – exakt det format AI-assistenter citerar.',
       'Strukturerad data (schema.org) som maskinläsbart talar om vem ni är, vad ni gör och var.',
     ] },
@@ -84,6 +87,7 @@ const steps: Step[] = [
     how: [
       'Google Search Console: verifiera domänen och skicka in sitemap.',
       'Bing Webmaster Tools: samma sak (styr även vad ChatGPT och Copilot hittar).',
+      'IndexNow: sidan pingar Bing direkt varje gång något ändras, så nytt innehåll syns snabbare.',
     ] },
   { n: 7, title: 'Testa själva – en gång i månaden', who: 'själv', time: '5 min',
     why: 'Det är så era kunder letar. Ni ser direkt om förbättringarna ger effekt.',

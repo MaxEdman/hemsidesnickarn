@@ -22,22 +22,87 @@
     {
       "title": "Takomläggning",
       "text": "Byte av takpannor, plåt eller papp – inklusive nytt underlag och läkt när det behövs.",
-      "icon": "roof"
+      "icon": "roof",
+      "details": {
+        "summary": "VG Tak lägger om tak på villor och flerfamiljshus i Göteborg med omnejd. Vid en takomläggning byts takmaterial, underlagspapp och läkt – och skadad råspont byts ut.",
+        "includes": [
+          "Rivning av gammalt tak",
+          "Byte av skadad råspont",
+          "Ny underlagspapp och läkt",
+          "Takpannor, plåt eller papp",
+          "Plåtdetaljer och anslutningar",
+          "Bortforsling"
+        ],
+        "good": [
+          "Underlagstaket under pannorna håller ofta 30–40 år – även om pannorna ser hela ut kan underlaget vara slut.",
+          "Planera takbyte i god tid, gärna inför vår eller sommar."
+        ],
+        "faq": [
+          {
+            "q": "Hur vet jag om taket behöver läggas om?",
+            "a": "Tecken är fuktfläckar på vinden, trasiga eller förskjutna pannor, mossa och att underlagstaket är äldre än 30–40 år. En takläggare kan bedöma skicket på plats."
+          }
+        ]
+      }
     },
     {
       "title": "Reparation & läckage",
       "text": "Vi hittar och åtgärdar läckor, trasiga pannor och skadade genomföringar.",
-      "icon": "drop"
+      "icon": "drop",
+      "details": {
+        "summary": "VG Tak lagar läckande tak i Göteborg med omnejd. Läckor sitter ofta vid skorstenar, genomföringar och takfönster, och tidig åtgärd förhindrar fuktskador i bjälklag och isolering.",
+        "includes": [
+          "Felsökning av läckage",
+          "Byte av trasiga pannor",
+          "Tätning kring skorsten och genomföringar",
+          "Lagning av papp och plåt"
+        ],
+        "good": [
+          "Ser du fuktfläckar i taket eller på vinden – agera snabbt, fukt sprider sig i isoleringen."
+        ]
+      }
     },
     {
       "title": "Hängrännor & stuprör",
       "text": "Montering och byte av takavvattning så att vattnet leds bort rätt.",
-      "icon": "pipe"
+      "icon": "pipe",
+      "details": {
+        "summary": "VG Tak monterar och byter hängrännor och stuprör i Göteborg med omnejd. Fungerande avvattning leder bort regnvatten från fasad och grund.",
+        "includes": [
+          "Nya hängrännor och stuprör",
+          "Byte av rostiga eller läckande delar",
+          "Rätt fall mot stuprör",
+          "Lövskydd vid behov"
+        ],
+        "good": [
+          "Rensa hängrännorna minst en gång per år, helst efter lövfällningen."
+        ]
+      }
     },
     {
       "title": "Taksäkerhet",
       "text": "Snörasskydd, takstegar och glidskydd enligt gällande krav.",
-      "icon": "shield"
+      "icon": "shield",
+      "details": {
+        "summary": "VG Tak monterar taksäkerhet i Göteborg med omnejd – takstegar, glidskydd, gångbryggor och snörasskydd. Boverkets byggregler kräver fast taksäkerhet på tak som behöver beträdas, till exempel för sotning eller underhåll.",
+        "includes": [
+          "Genomgång av vad taket behöver",
+          "Takstege och väggstege",
+          "Glidskydd och gångbrygga",
+          "Snörasskydd över entréer och gångar",
+          "Montering anpassad till taktypen"
+        ],
+        "good": [
+          "Sotaren kan vägra att gå upp på taket om taksäkerheten saknas eller är bristfällig.",
+          "Snörasskydd behövs där snö kan rasa ner på gångvägar, entréer eller parkeringar."
+        ],
+        "faq": [
+          {
+            "q": "Är taksäkerhet ett krav?",
+            "a": "Ja, på tak som behöver beträdas för till exempel sotning eller underhåll ställer Boverkets byggregler krav på fast taksäkerhet, som takstege, glidskydd och gångbrygga."
+          }
+        ]
+      }
     }
   ],
   "usps": [
@@ -72,11 +137,13 @@
     "Kunder: villor, BRF, fastighetsägare",
     "Om oss-texten",
     "E-post, org.nr och öppettider saknas",
-    "De äger vgtak.se (aktiv t.o.m. 2027-05-16) men domänen pekar ingenstans – live-sajten kan ligga på deras egen domän"
+    "De äger vgtak.se (aktiv t.o.m. 2027-05-16) men domänen pekar ingenstans – live-sajten kan ligga på deras egen domän",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
   ],
   "audit": {
     "website": "dead",
     "note": "Ni äger domänen vgtak.se, men den visar ingenting – kunder som klickar på länken i Google möts av en felsida."
   },
-  "searchTerm": "takläggare"
+  "searchTerm": "takläggare",
+  "updated": "2026-12-09"
 }
