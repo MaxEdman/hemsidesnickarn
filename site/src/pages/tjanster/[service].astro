@@ -5,6 +5,7 @@
 import Base from '../../layouts/Base.astro';
 import Icon from '../../components/Icon.astro';
 import QuoteForm from '../../components/QuoteForm.astro';
+import Projects from '../../components/Projects.astro';
 import { client as c, telHref, url, servicePages, serviceSlug, servicePath } from '../../lib/client';
 import { serviceFaqs, list } from '../../lib/seo';
 import type { Service } from '../../lib/types';
@@ -64,6 +65,14 @@ const others = c.services.filter((o) => o !== s);
         <h2>Så går det till</h2>
         <ol class="ol-steps">{steps.map((x) => <li>{x}</li>)}</ol>
       </div>
+      {d.priceFactors?.length && (
+        <div>
+          <h2>Vad påverkar priset?</h2>
+          {d.priceFrom && <p><strong>Från {d.priceFrom.toLocaleString('sv-SE')} kr</strong> inkl. moms{c.rot && d.rot !== false ? ', före ROT-avdrag' : ''}.</p>}
+          <ul class="ticks">{d.priceFactors.map((x) => <li>{x}</li>)}</ul>
+          <p class="muted-s">Beskriv jobbet i formuläret nedan så får du en offert.</p>
+        </div>
+      )}
       {d.good?.length && (
         <div>
           <h2>Bra att veta</h2>
@@ -72,6 +81,8 @@ const others = c.services.filter((o) => o !== s);
       )}
     </div>
   </section>
+
+  <Projects service={s.title} heading={`Referensjobb – ${s.title.toLowerCase()}`} />
 
   {c.rot && d.rot !== false && (
     <section class="alt">

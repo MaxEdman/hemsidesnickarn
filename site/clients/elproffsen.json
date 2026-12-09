@@ -42,6 +42,11 @@
             "q": "Hur vet jag om min elcentral behöver bytas?",
             "a": "Tecken är skruvsäkringar, avsaknad av jordfelsbrytare, att säkringar ofta löser ut eller att centralen är gammal och svår att bygga ut. En elektriker kan bedöma skicket på plats."
           }
+        ],
+        "priceFactors": [
+          "Centralens storlek och antal grupper",
+          "Om jordfelsbrytare och överspänningsskydd ska ingå",
+          "Skicket på befintlig installation"
         ]
       }
     },
@@ -59,6 +64,12 @@
         ],
         "good": [
           "Elinstallationer får bara utföras av ett registrerat elinstallationsföretag – det går att kontrollera i Elsäkerhetsverkets register."
+        ],
+        "priceFactors": [
+          "Antal punkter och armaturer",
+          "Hur kablarna kan dras",
+          "Elcentralens kapacitet",
+          "Om laddbox ingår"
         ]
       }
     },
@@ -74,6 +85,11 @@
           "Belysning i trapphus och allmänna utrymmen",
           "Service och felsökning",
           "Ombyggnad av lokaler"
+        ],
+        "priceFactors": [
+          "Anläggningens storlek",
+          "Om arbetet görs under drift",
+          "Krav på dokumentation"
         ]
       }
     },
@@ -88,6 +104,11 @@
           "Fiberanslutning inomhus",
           "Inbrottslarm",
           "Kabeldragning"
+        ],
+        "priceFactors": [
+          "Antal uttag och enheter",
+          "Hur kablarna kan dras",
+          "Vilket system som väljs"
         ]
       }
     }

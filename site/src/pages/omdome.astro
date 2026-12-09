@@ -1,0 +1,21 @@
+---
+// Short, memorable review link for the owner to text customers: dittforetag.se/omdome/
+// Redirects to Google's "write a review" form. Reviews are the strongest signal for being
+// named by AI assistants (Hyperlocal Marketing, 9,600 answers, Nov 2026).
+import { client as c, reviewLink } from '../lib/client';
+const target = reviewLink ?? c.googleMapsUrl ?? '/';
+---
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <meta http-equiv="refresh" content={`0;url=${target}`} />
+  <title>Lämna ett omdöme – {c.name}</title>
+</head>
+<body style="font-family:system-ui;max-width:520px;margin:15vh auto;padding:0 20px">
+  <h1>Tack för att du anlitade {c.name}!</h1>
+  <p><a href={target}>Klicka här om du inte skickas vidare till Google automatiskt.</a></p>
+</body>
+</html>

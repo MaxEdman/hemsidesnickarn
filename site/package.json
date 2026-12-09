@@ -7,7 +7,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "build:previews": "node scripts/build-previews.mjs",
-    "deploy:previews": "node scripts/build-previews.mjs && wrangler deploy"
+    "deploy:previews": "node scripts/build-previews.mjs && wrangler deploy",
+    "check": "node scripts/check-live.mjs"
   },
   "dependencies": {
     "astro": "^7.4.14",

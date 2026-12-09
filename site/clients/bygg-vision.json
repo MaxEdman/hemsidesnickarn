@@ -39,6 +39,12 @@
         "good": [
           "Bygglov söks hos kommunen och handläggningen kan ta flera veckor.",
           "En kontrollansvarig (KA) behövs i de flesta bygglovspliktiga projekt."
+        ],
+        "priceFactors": [
+          "Byggnadens storlek och utformning",
+          "Markförhållanden och grundläggning",
+          "Materialval och standard",
+          "Hur mycket som utförs av underentreprenörer"
         ]
       }
     },
@@ -60,6 +66,12 @@
             "q": "Hur lång tid tar en köksrenovering?",
             "a": "Det beror på omfattningen. Ett byte av kök tar ofta ett par veckor inklusive el och VVS, medan en total renovering med nya ytskikt tar längre."
           }
+        ],
+        "priceFactors": [
+          "Omfattning – byte av stommar eller total renovering",
+          "Om el och VVS ska flyttas",
+          "Val av luckor, bänkskivor och vitvaror",
+          "Rivning och bortforsling"
         ]
       }
     },
@@ -79,6 +91,12 @@
         "good": [
           "En attefallstillbyggnad på upp till 15 m² kräver anmälan men inte bygglov.",
           "Altaner kan kräva bygglov beroende på höjd och placering – kontrollera med kommunen."
+        ],
+        "priceFactors": [
+          "Storlek och konstruktion",
+          "Grundläggning",
+          "Materialval (t.ex. trä eller komposit)",
+          "Anslutning till befintligt hus"
         ]
       }
     },
@@ -93,6 +111,11 @@
           "Dörrar och foder",
           "Platsbyggda garderober och hyllor",
           "Trappor och räcken"
+        ],
+        "priceFactors": [
+          "Mängd lister, foder och dörrar",
+          "Om detaljer måste platsbyggas",
+          "Material och ytbehandling"
         ]
       }
     }

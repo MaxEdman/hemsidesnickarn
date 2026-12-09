@@ -33,6 +33,12 @@
           "Tilläggsisolering av fasad",
           "Fönsterbleck och anslutningar",
           "Ställning vid behov"
+        ],
+        "priceFactors": [
+          "Takets eller fasadens yta",
+          "Underlagets skick",
+          "Materialval",
+          "Om ställning behövs"
         ]
       }
     },
@@ -51,6 +57,12 @@
         ],
         "good": [
           "Spara dokumentationen över tätskiktet – försäkringsbolaget kan fråga efter den vid en vattenskada."
+        ],
+        "priceFactors": [
+          "Yta och plattformat",
+          "Om det är våtrum med tätskikt",
+          "Underarbete och rivning",
+          "Mönster och antal snitt"
         ]
       }
     },
@@ -67,6 +79,12 @@
           "Sättsand och läggning",
           "Kantstöd",
           "Fogsand"
+        ],
+        "priceFactors": [
+          "Ytans storlek",
+          "Hur mycket schaktning och bärlager som behövs",
+          "Val av sten eller plattor",
+          "Åtkomst för maskiner"
         ]
       }
     },
@@ -81,6 +99,11 @@
           "Lister, dörrar och foder",
           "Spackling och målning",
           "Mindre snickeriarbeten"
+        ],
+        "priceFactors": [
+          "Antal rum och golvyta",
+          "Golvmaterial",
+          "Hur mycket underarbete som behövs"
         ]
       }
     }

@@ -50,8 +50,9 @@ https://forslag.hemsidesnickarn.se/<slug>/ (Cloudflare Worker `hemsidesnickarn-f
    **SEO/AI content (required):** `updated: "<today YYYY-MM-DD>"`, and a `details` object on
    EVERY service (generates /tjanster/<slug>/ pages – see `site/clients/sando-tak.json`):
    `summary` (2 sentences, answer-first, starts with the company name, mentions serviceArea[0]),
-   `includes` (4–6 items), optional `good` (2–3 practical facts) and `faq` (1–2 Q&A, answers
-   use the company name). Write only GENERAL, TRUE trade knowledge + what the company itself
+   `includes` (4–6 items), `priceFactors` (3–4 things the price depends on – NEVER a price; `priceFrom`
+   only if the company publishes one), optional `good` (2–3 practical facts) and `faq` (1–2 Q&A,
+   answers use the company name). Write only GENERAL, TRUE trade knowledge + what the company itself
    says on its site – never invent guarantees, certifications, years or prices. Set
    `details.rot: false` on B2B-only services and new builds. Append to `assumed`:
    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er".

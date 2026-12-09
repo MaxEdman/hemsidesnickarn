@@ -46,6 +46,12 @@
             "q": "Hur länge luktar färgen?",
             "a": "Moderna vattenburna färger luktar lite. Vädra under ett par dagar så är lukten i regel borta."
           }
+        ],
+        "priceFactors": [
+          "Antal rum och väggyta",
+          "Hur mycket spackling och underarbete som behövs",
+          "Om tak, lister och dörrar också ska målas",
+          "Färgval och antal strykningar"
         ]
       }
     },
@@ -72,6 +78,12 @@
             "q": "Kan man tapetsera på gammal tapet?",
             "a": "Det avråder vi oftast från. Gammal tapet kan släppa och skarvar kan synas igenom. Exempel Måleri tar bort den gamla tapeten och förbereder väggen först."
           }
+        ],
+        "priceFactors": [
+          "Väggyta och antal rum",
+          "Om gammal tapet ska tas bort",
+          "Underlagets skick",
+          "Typ av tapet och hur mycket mönsterpassning som krävs"
         ]
       }
     },
@@ -97,6 +109,12 @@
             "q": "Behöver väggen spacklas innan målning?",
             "a": "Nästan alltid i någon mån. Även små hål och ojämnheter syns tydligt i släpljus efter målning, särskilt med högre glans."
           }
+        ],
+        "priceFactors": [
+          "Hur ojämna väggarna är",
+          "Antal hål och sprickor",
+          "Om bredspackling av hela ytor behövs",
+          "Torktider mellan varven"
         ]
       }
     },
@@ -124,6 +142,12 @@
             "q": "Kan man måla fasad när det regnar?",
             "a": "Nej. Ytan måste vara torr och det ska inte regna under torktiden. Exempel Måleri planerar utvändiga jobb efter väderprognosen."
           }
+        ],
+        "priceFactors": [
+          "Fasadens yta och höjd",
+          "Ytans skick – hur mycket som måste skrapas och lagas",
+          "Om ställning eller lift behövs",
+          "Antal fönster och detaljer"
         ]
       }
     }

@@ -45,6 +45,12 @@
             "q": "Hur länge håller ett papptak?",
             "a": "Ett korrekt lagt papptak i två lager håller normalt i 30 år eller mer. Läget, takets lutning och underhållet påverkar."
           }
+        ],
+        "priceFactors": [
+          "Takets yta och lutning",
+          "Om gammal papp ska rivas",
+          "Råspontens skick",
+          "Antal genomföringar och anslutningar"
         ]
       }
     },
@@ -70,6 +76,11 @@
             "q": "Vad är skillnaden mellan papptak och takduk?",
             "a": "Papptak läggs i två lager bitumenpapp. Takduk är en tunn, flexibel duk (t.ex. PVC eller TPO) som läggs i ett lager med svetsade skarvar och passar särskilt bra på platta tak."
           }
+        ],
+        "priceFactors": [
+          "Takets yta",
+          "Antal brunnar och genomföringar",
+          "Om isolering ska bytas eller läggas till"
         ]
       }
     },
@@ -89,6 +100,11 @@
         "good": [
           "Ett vattenmättat sedumtak väger ofta 50–100 kg/m² – bärigheten måste kontrolleras först.",
           "Sedum kräver lite skötsel, men taket bör ses över och rensas från ogräs en gång per år."
+        ],
+        "priceFactors": [
+          "Takets yta",
+          "Om bärigheten behöver förstärkas",
+          "Behovet av nytt tätskikt under sedumen"
         ]
       }
     },
@@ -110,6 +126,11 @@
             "q": "Hur ofta bör man besiktiga taket?",
             "a": "En gång per år är en bra tumregel, och efter kraftiga stormar. Platta tak bör ses över oftare."
           }
+        ],
+        "priceFactors": [
+          "Takets storlek och åtkomst",
+          "Om mindre reparationer görs direkt",
+          "Antal tak (t.ex. för bostadsrättsföreningar)"
         ]
       }
     }

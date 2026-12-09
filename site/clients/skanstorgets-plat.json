@@ -33,6 +33,12 @@
           "Falsad bandtäckning eller profilplåt",
           "Detaljer kring skorsten och genomföringar",
           "Hängrännor och stuprör"
+        ],
+        "priceFactors": [
+          "Takets yta och lutning",
+          "Val av bandtäckning eller profilplåt",
+          "Antal detaljer kring skorsten och genomföringar",
+          "Om underlaget behöver bytas"
         ]
       }
     },
@@ -48,6 +54,11 @@
           "Skorstensbeslag",
           "Fasadplåt",
           "Specialbockade detaljer"
+        ],
+        "priceFactors": [
+          "Mängd och typ av detaljer",
+          "Om plåten bockas specialanpassat",
+          "Åtkomst och om ställning behövs"
         ]
       }
     },
@@ -73,6 +84,11 @@
             "q": "Är taksäkerhet ett krav?",
             "a": "Ja, på tak som behöver beträdas för till exempel sotning eller underhåll ställer Boverkets byggregler krav på fast taksäkerhet, som takstege, glidskydd och gångbrygga."
           }
+        ],
+        "priceFactors": [
+          "Takets längd och lutning",
+          "Vilka delar som behövs (stege, glidskydd, gångbrygga, snörasskydd)",
+          "Taktyp och infästning"
         ]
       }
     },
@@ -91,6 +107,11 @@
         ],
         "good": [
           "Ytrost som åtgärdas tidigt är billig att laga – genomrostad plåt måste bytas."
+        ],
+        "priceFactors": [
+          "Takets yta",
+          "Hur mycket rost som måste behandlas",
+          "Om skadade detaljer behöver bytas"
         ]
       }
     }

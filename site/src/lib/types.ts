@@ -19,6 +19,8 @@ export interface Service {
     process?: string[];          // steps (falls back to the generic 4 steps)
     good?: string[];             // "bra att veta" – practical facts customers ask about
     faq?: { q: string; a: string }[];
+    priceFactors?: string[];     // "Vad påverkar priset?" – cost pages are what AI cites for cost questions
+    priceFrom?: number;          // ONLY a price the owner has confirmed (kr, incl. moms) -> shown + schema
     rot?: boolean;               // override client.rot for this service (false for B2B / new builds)
   };
 }
@@ -58,10 +60,14 @@ export interface Client {
   // ---- Visibility (Google + AI assistants) ----
   siteUrl?: string;              // live canonical URL, e.g. "https://vgtak.se" (enables canonical, sitemap, OG)
   founded?: number;              // year founded – a fact AI assistants like to cite
-  certifications?: string[];     // e.g. "Säker Vatten-auktoriserade", "Auktoriserad elinstallatör"
+  certifications?: (string | { name: string; url?: string })[]; // url = public register entry (Elsäkerhetsverket, Säker Vatten, BKR…) – AI cites registers
   sameAs?: string[];             // the SAME business elsewhere: Google Maps, Facebook, hitta.se, Reco, allabolag...
   openingHours?: string[];       // schema.org format, e.g. ["Mo-Fr 07:00-17:00"]
   faq?: { q: string; a: string }[]; // extra Q&A on top of the generated defaults
+  projects?: {                  // real reference jobs (first-hand content Google calls 'non-commodity')
+    title: string; place?: string; text: string; service?: string; // service = Service.title
+    images?: { src: string; alt: string; width: number; height: number }[]; // src under /media/<slug>/
+  }[];
   updated?: string;              // YYYY-MM-DD of the last real content change (visible + dateModified + sitemap)
   reviewUrl?: string;            // Google "write a review" link (default: derived from googleMapsUrl's place_id)
   geo?: { lat: number; lng: number };

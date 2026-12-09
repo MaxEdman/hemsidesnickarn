@@ -45,6 +45,12 @@
             "q": "Varför är tätskiktet så viktigt?",
             "a": "Det är tätskiktet, inte kaklet, som hindrar vatten från att tränga in i väggar och golv. Ett felaktigt tätskikt kan ge fuktskador som syns först efter flera år."
           }
+        ],
+        "priceFactors": [
+          "Badrummets storlek",
+          "Rivning och underarbete",
+          "Plattformat och mönster",
+          "Byte av golvbrunn och rör"
         ]
       }
     },
@@ -59,6 +65,11 @@
           "Kakel mellan bänk och skåp",
           "Klinkergolv",
           "Fogning"
+        ],
+        "priceFactors": [
+          "Yta och plattformat",
+          "Underlagets skick och avjämning",
+          "Mönster och antal snitt"
         ]
       }
     },
@@ -74,6 +85,11 @@
           "Tätskikt och fall mot brunnar",
           "Kemikalietåliga fogar",
           "Arbete anpassat efter verksamheten"
+        ],
+        "priceFactors": [
+          "Ytans storlek",
+          "Krav på halkskydd och kemikalietålighet",
+          "Om arbetet görs under drift"
         ]
       }
     },
@@ -88,6 +104,11 @@
           "Omputsning av sockel och fasad",
           "Murning och omfogning",
           "Reparation av skorsten"
+        ],
+        "priceFactors": [
+          "Ytans storlek",
+          "Hur mycket av den gamla putsen som är skadad",
+          "Om ställning behövs"
         ]
       }
     }

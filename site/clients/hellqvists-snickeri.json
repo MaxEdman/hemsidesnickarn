@@ -27,6 +27,12 @@
           "Tillverkning i egen verkstad",
           "Ytbehandling",
           "Montering på plats"
+        ],
+        "priceFactors": [
+          "Mått och komplexitet",
+          "Träslag och material",
+          "Ytbehandling",
+          "Antal exemplar"
         ]
       }
     },
@@ -41,6 +47,12 @@
           "Tillverkning",
           "Leverans och montering",
           "Samordning med andra entreprenörer"
+        ],
+        "priceFactors": [
+          "Projektets storlek",
+          "Materialval",
+          "Hur mycket som tillverkas specialanpassat",
+          "Montering och samordning"
         ]
       }
     },
@@ -55,6 +67,11 @@
           "Väggpaneler och ytskikt",
           "Speglar och räcken",
           "Montering"
+        ],
+        "priceFactors": [
+          "Hisskorgens storlek",
+          "Material i väggpaneler",
+          "Detaljer som speglar och räcken"
         ]
       }
     },
@@ -68,6 +85,11 @@
           "Snickeri efter ritning och specifikation",
           "Tillverkning i egen verkstad",
           "Montering"
+        ],
+        "priceFactors": [
+          "Krav på material och certifiering",
+          "Antal enheter",
+          "Montering på plats"
         ]
       }
     }

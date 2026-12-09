@@ -1,0 +1,27 @@
+---
+// Reference jobs: real, first-hand work with the owner's own photos. This is the
+// "non-commodity" content Google's AI guide asks for, and what customers trust.
+// Rendered only when the client JSON has projects (never stock or Google photos).
+import { client as c, url } from '../lib/client';
+interface Props { service?: string; heading?: string }
+const { service, heading = 'Referensjobb' } = Astro.props;
+const items = (c.projects ?? []).filter((p) => !service || p.service === service);
+---
+{items.length > 0 && (
+  <section id="referenser">
+    <div class="wrap">
+      <div class="eyebrow">Utförda jobb</div>
+      <h2>{heading}</h2>
+      <div class="grid">
+        {items.map((p) => (
+          <article class="card project">
+            {p.images?.[0] && <img src={url(p.images[0].src.replace(/^\//, ''))} alt={p.images[0].alt} width={p.images[0].width} height={p.images[0].height} loading="lazy" decoding="async" />}
+            <h3>{p.title}</h3>
+            {p.place && <p class="project-place">{p.place}</p>}
+            <p>{p.text}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+)}

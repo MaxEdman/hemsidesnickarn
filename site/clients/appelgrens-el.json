@@ -44,6 +44,12 @@
             "q": "Får jag dra el själv?",
             "a": "Nej, bara enklare arbeten som att byta en lampa eller en strömbrytare. Fast installation ska göras av ett registrerat elinstallationsföretag."
           }
+        ],
+        "priceFactors": [
+          "Antal uttag, punkter och armaturer",
+          "Om kablar kan dras dolt eller utanpåliggande",
+          "Elcentralens kapacitet",
+          "Husets ålder och befintlig installation"
         ]
       }
     },
@@ -63,6 +69,11 @@
         "good": [
           "Löser jordfelsbrytaren ut upprepade gånger finns ofta ett fel i en apparat eller i installationen – låt en elektriker felsöka.",
           "Brända eller varma uttag ska åtgärdas direkt."
+        ],
+        "priceFactors": [
+          "Hur lång tid felsökningen tar",
+          "Vilka delar som behöver bytas",
+          "Om felet kräver att mer av installationen öppnas"
         ]
       }
     },
@@ -84,6 +95,11 @@
             "q": "När behövs en elbesiktning?",
             "a": "Vanliga tillfällen är inför eller efter ett husköp, vid äldre installationer och efter en renovering. Besiktningen ger ett protokoll över vad som behöver åtgärdas."
           }
+        ],
+        "priceFactors": [
+          "Bostadens storlek och antal elcentraler",
+          "Värmekabelns längd och yta",
+          "Om golvet ändå ska läggas om"
         ]
       }
     },
@@ -98,6 +114,11 @@
           "Inbrotts- och brandlarm",
           "Styrning av belysning och värme",
           "Kabeldragning och dokumentation"
+        ],
+        "priceFactors": [
+          "Antal uttag, sensorer och enheter",
+          "Hur kablarna kan dras",
+          "Vilket system som väljs"
         ]
       }
     }

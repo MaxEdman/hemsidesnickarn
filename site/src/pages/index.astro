@@ -2,7 +2,8 @@
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import QuoteForm from '../components/QuoteForm.astro';
-import { client as c, telHref, url, servicePath } from '../lib/client';
+import Projects from '../components/Projects.astro';
+import { client as c, telHref, url, servicePath, creds } from '../lib/client';
 import { faqs, summary } from '../lib/seo';
 
 const title = `${c.trade} i ${c.serviceArea[0]} – ${c.name}`;
@@ -46,7 +47,7 @@ const description = `${c.tagline}. Ring ${c.phone} eller begär en kostnadsfri o
         {c.orgNr && <><dt>Org.nr</dt><dd>{c.orgNr}</dd></>}
         {c.founded && <><dt>Grundat</dt><dd>{c.founded}</dd></>}
         {c.rot && <><dt>ROT-avdrag</dt><dd>Ja, direkt på fakturan</dd></>}
-        {c.certifications?.length && <><dt>Behörighet</dt><dd>{c.certifications.join(', ')}</dd></>}
+        {creds.length > 0 && <><dt>Behörighet</dt><dd>{creds.map((x, i) => <>{i > 0 && ', '}{x.url ? <a href={x.url} target="_blank" rel="noopener">{x.name}</a> : x.name}</>)}</dd></>}
       </dl>
     </div>
   </section>
@@ -69,6 +70,8 @@ const description = `${c.tagline}. Ring ${c.phone} eller begär en kostnadsfri o
       </div>
     </div>
   </section>
+
+  <Projects />
 
   <!-- ROT -->
   {c.rot && (
@@ -116,7 +119,7 @@ const description = `${c.tagline}. Ring ${c.phone} eller begär en kostnadsfri o
         <ul class="area-list">{c.serviceArea.map((a) => <li>{a}</li>)}</ul>
         {c.hours && <p style="margin-top:16px"><strong>Öppettider:</strong> {c.hours}</p>}
         {c.founded && <p style="margin-top:16px"><strong>Grundat:</strong> {c.founded}</p>}
-        {c.certifications?.length && (<><p style="margin-top:16px"><strong>Behörigheter & certifieringar</strong></p><ul class="area-list">{c.certifications.map((x) => <li>{x}</li>)}</ul></>)}
+        {creds.length > 0 && (<><p style="margin-top:16px"><strong>Behörigheter & certifieringar</strong></p><ul class="area-list">{creds.map((x) => <li>{x.url ? <a href={x.url} target="_blank" rel="noopener">{x.name} – se registret</a> : x.name}</li>)}</ul></>)}
       </div>
     </div>
   </section>

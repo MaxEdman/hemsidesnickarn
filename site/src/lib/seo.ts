@@ -12,7 +12,7 @@
 //  - Never self-serving review markup (aggregateRating on your own LocalBusiness is against
 //    Google's guidelines). Reviews live on Google; we link to them.
 import type { Client, Service } from './types';
-import { absUrl, servicePath, updated } from './client';
+import { absUrl, servicePath, updated, creds } from './client';
 
 export const e164 = (phone: string) => phone.replace(/[^\d+]/g, '').replace(/^0/, '+46');
 export const list = (xs: string[]) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} och ${xs[xs.length - 1]}`);
@@ -56,7 +56,13 @@ export function faqs(c: Client) {
 
 /** FAQ for one service page: the client's own + two that are always true. */
 export function serviceFaqs(c: Client, s: Service) {
-  const out = [...(s.details?.faq ?? [])];
+  const d = s.details;
+  const kr = (n: number) => n.toLocaleString('sv-SE') + ' kr';
+  const out = [...(d?.faq ?? [])];
+  // Cost question – the kind AI assistants answer from price/answer pages. Never invent a price.
+  if (d?.priceFactors?.length || d?.priceFrom) out.unshift({
+    q: `Vad kostar ${s.title.toLowerCase()} i ${c.serviceArea[0]}?`,
+    a: `${d.priceFrom ? `Hos ${c.name} börjar priset på ${kr(d.priceFrom)} inklusive moms. ` : ''}Priset beror främst på ${list((d.priceFactors ?? []).slice(0, 3).map((x) => x.charAt(0).toLowerCase() + x.slice(1)))}. ${c.name} lämnar en offert när de vet mer om jobbet${c.rot && d.rot !== false ? ', och som privatperson får du ROT-avdrag på arbetskostnaden' : ''}.`.replace('beror främst på .', 'beror på jobbets omfattning.') });
   out.push({ q: `Var utför ${c.name} ${s.title.toLowerCase()}?`,
     a: `${c.name} utför ${s.title.toLowerCase()} i ${list(c.serviceArea)}.` });
   if (c.rot && s.details?.rot !== false) out.push({ q: `Får man ROT-avdrag för ${s.title.toLowerCase()}?`,
@@ -89,10 +95,10 @@ function business(c: Client) {
     },
     ...(c.founded && { foundingDate: String(c.founded) }),
     ...(c.openingHours && { openingHours: c.openingHours }),
-    ...(c.certifications?.length && { hasCredential: c.certifications.map((n) => ({ '@type': 'EducationalOccupationalCredential', name: n })) }),
+    ...(creds.length && { hasCredential: creds.map((x) => ({ '@type': 'EducationalOccupationalCredential', name: x.name, ...(x.url && { url: x.url }) })) }),
     ...(c.orgNr && { identifier: { '@type': 'PropertyValue', propertyID: 'Organisationsnummer', value: c.orgNr }, taxID: c.orgNr }),
   };
-  const sameAs = [c.googleMapsUrl, ...(c.sameAs ?? [])].filter(Boolean);
+  const sameAs = [c.googleMapsUrl, ...(c.sameAs ?? []), ...creds.map((x) => x.url)].filter(Boolean);
   if (sameAs.length) b.sameAs = sameAs;
   return b;
 }
@@ -107,6 +113,7 @@ function serviceNode(c: Client, s: Service) {
     url: absUrl(servicePath(s)),
     provider: { '@id': ID.business() },
     areaServed: c.serviceArea.map((a) => ({ '@type': 'City', name: a })),
+    ...(s.details?.priceFrom && { offers: { '@type': 'Offer', priceSpecification: { '@type': 'PriceSpecification', minPrice: s.details.priceFrom, priceCurrency: 'SEK', valueAddedTaxIncluded: true } } }),
   };
 }
 
@@ -165,7 +172,7 @@ export function llmsTxt(c: Client) {
     ...(c.address ? [`- Adress: ${c.address.street}, ${c.address.postcode} ${c.address.city}`] : []),
     ...(c.founded ? [`- Grundat: ${c.founded}`] : []),
     ...(c.orgNr ? [`- Org.nr: ${c.orgNr}`] : []),
-    ...(c.certifications?.length ? [`- Behörigheter/certifieringar: ${c.certifications.join(', ')}`] : []),
+    ...(creds.length ? [`- Behörigheter/certifieringar: ${creds.map((x) => x.url ? `${x.name} (${x.url})` : x.name).join(', ')}`] : []),
     ...(c.rot ? ['- ROT-avdrag: ja, dras direkt på fakturan'] : []),
     ...(c.googleMapsUrl ? [`- Omdömen: ${c.googleMapsUrl}`] : []),
     `- Senast uppdaterad: ${updated}`,

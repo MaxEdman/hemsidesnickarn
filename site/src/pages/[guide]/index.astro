@@ -34,7 +34,7 @@ const status = [
 type Step = { n: number; title: string; who: 'själv' | 'vi'; time: string; why: string; how: string[] };
 const steps: Step[] = [
   { n: 1, title: 'Gör Google-företagsprofilen komplett', who: 'själv', time: 'ca 30 min',
-    why: `Profilen är det första kunder – och Googles AI-svar – ser när någon söker “${term} ${city}”. En komplett, aktiv profil rankas högre i kartan – och rätt huvudkategori är enligt branschens största ranking-undersökning den enskilt viktigaste faktorn.`,
+    why: `Profilen är det första kunder – och Googles AI-svar – ser när någon söker “${term} ${city}”. En komplett, aktiv profil rankas högre i kartan – och rätt huvudkategori är enligt branschens största ranking-undersökning den enskilt viktigaste faktorn. Googles AI-svar hämtar uppgifter från profilen i över 90 % av fallen.`,
     how: [
       'Logga in på business.google.com och kontrollera att ni är verifierade ägare av profilen.',
       `Välj rätt huvudkategori (t.ex. “${c.trade}”) och lägg till relevanta underkategorier.`,
@@ -42,15 +42,16 @@ const steps: Step[] = [
       'Lägg till varje tjänst ni erbjuder med en kort beskrivning.',
       `Skriv en företagsbeskrivning som nämner vad ni gör och var – t.ex. “${c.trade.toLowerCase()} i ${city} och ${area2}”.`,
       'Ladda upp minst 10 riktiga bilder från era jobb – före/efter fungerar utmärkt.',
-      'Lägg in länken till er hemsida (när ni har en som fungerar).',
+      'Lägg in länken till er hemsida (när ni har en som fungerar). I en studie av 9 600 AI-svar (nov 2026) nämndes 26 % av företagen med hemsida i profilen – mot 4 % utan.',
     ] },
   { n: 2, title: 'Be nöjda kunder om omdömen – varje gång', who: 'själv', time: '2 min per jobb',
-    why: 'Antal omdömen, hur färska de är och att ni svarar på dem är bland de starkaste signalerna – både för Google och för AI-assistenter som ska avgöra vem de rekommenderar.',
+    why: 'Omdömen är den starkaste signalen för att bli rekommenderad av AI. I en studie av 9 600 AI-svar om hantverkare (nov 2026) nämndes bara 2 % av företagen med färre än 10 omdömen – men 39 % av dem med 100–249. Betyget räknas också: 4,8–4,9 gav 39 %, under 4,0 bara 3 %.',
     how: [
       reviewLink ? `Er personliga omdömeslänk är klar: ${reviewLink} – spara den i telefonen.` : 'I Google-profilen: välj “Be om omdömen” och kopiera er personliga länk.',
       'Skicka länken via sms direkt när ett jobb är klart och kunden är nöjd: “Tack för förtroendet! Har du 30 sekunder över får du gärna lämna ett omdöme här: [länk]”.',
       'Svara på alla omdömen – även de negativa, sakligt och vänligt.',
       'Mål: 1–2 nya omdömen i månaden är bättre än tio på en gång.',
+      'Med vår hemsida får ni en kort adress att sms:a: dittforetag.se/omdome – den går direkt till Googles omdömesformulär.',
     ] },
   { n: 3, title: 'Samma uppgifter överallt', who: 'vi', time: 'ca 1 timme',
     why: 'AI-assistenter som ChatGPT jämför flera källor. ChatGPT söker bl.a. via Bing, Siri via Apple Kartor. Stämmer namn, adress och telefon överallt litar de mer på er – motstridiga uppgifter gör att ni väljs bort.',
@@ -60,10 +61,11 @@ const steps: Step[] = [
       'hitta.se, eniro.se och allabolag.se – kontrollera och rätta era företagsuppgifter.',
       'Reco.se – en av de stora svenska omdömessajterna för hantverkare. Omdömessajter är en källa AI-assistenter ofta hänvisar till.',
       'Facebook-sida eller Instagram om ni har – samma namn, adress och telefon.',
+      'Topplistor och föreningar: ChatGPT hänvisar ofta till ”bästa …”-listor och branschregister. Se till att ni finns i er branschorganisations medlemsregister och på Recos topplistor om ni kvalar in.',
       'Skriv uppgifterna exakt likadant överallt (t.ex. alltid samma telefonnummer och samma stavning av företagsnamnet).',
     ] },
   { n: 4, title: 'En egen hemsida som Google och AI förstår', who: 'vi', time: '—',
-    why: 'Hemsidan är den enda källan ni själva styr helt – och företagens egna hemsidor är den källa ChatGPT citerar mest när någon frågar efter ett lokalt företag. Det är där Google och AI-assistenter hämtar detaljerna: vilka tjänster ni har, var ni jobbar och varför man ska välja er.',
+    why: 'Hemsidan är den enda källan ni själva styr helt – och en av de källor AI-assistenter oftast citerar. Google kräver dessutom en hemsida länkad från profilen för att ni ska ha full chans i dess AI-svar. Det är där Google och AI-assistenter hämtar detaljerna: vilka tjänster ni har, var ni jobbar och varför man ska välja er.',
     how: [
       `Egen domän (t.ex. ${c.slug.replace(/-/g, '')}.se) och säker anslutning (https).`,
       'Fungerar perfekt i mobilen – de flesta söker där. Ring-knapp alltid synlig.',
@@ -78,7 +80,7 @@ const steps: Step[] = [
     why: 'Konkreta fakta är det AI-assistenter helst återger när de beskriver ett företag – och det kunder letar efter innan de ringer.',
     how: [
       'Org.nr, F-skatt och ansvarsförsäkring.',
-      'Behörigheter och certifieringar (t.ex. Säker Vatten, auktoriserad elinstallatör, Byggkeramikrådet, branschorganisation).',
+      'Behörigheter och certifieringar – med länk till det offentliga registret (Elsäkerhetsverkets register, Säker Vatten, Byggkeramikrådet). AI-assistenter citerar ofta sådana register.',
       'Hur länge ni funnits och ungefär hur många jobb ni gjort.',
       'Garantier ni lämnar.',
     ] },
@@ -95,6 +97,7 @@ const steps: Step[] = [
       `Googla “${term} ${city}” och “${term} ${area2}” – syns ni i kartan?`,
       `Fråga ChatGPT eller Gemini: “Kan du rekommendera en ${term} i ${area2}?”`,
       `Fråga: “Vad vet du om ${c.name}?” – stämmer svaret?`,
+      'Ställ frågan några gånger – AI-svaren varierar. Bara ungefär hälften av företagen återkommer när samma fråga ställs igen.',
     ] },
 ];
 const title = `Synlighetsguide för ${c.name}`;

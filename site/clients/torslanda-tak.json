@@ -44,6 +44,12 @@
             "q": "Hur länge håller ett papptak?",
             "a": "Ett korrekt lagt papptak i två lager håller normalt i 30 år eller mer. Läget, takets lutning och underhållet påverkar."
           }
+        ],
+        "priceFactors": [
+          "Takets yta och lutning",
+          "Om gammal papp ska rivas",
+          "Råspontens skick",
+          "Antal genomföringar och anslutningar"
         ]
       }
     },
@@ -69,6 +75,11 @@
             "q": "Vad är skillnaden mellan papptak och takduk?",
             "a": "Papptak läggs i två lager bitumenpapp. Takduk är en tunn, flexibel duk (t.ex. PVC eller TPO) som läggs i ett lager med svetsade skarvar och passar särskilt bra på platta tak."
           }
+        ],
+        "priceFactors": [
+          "Takets yta",
+          "Antal brunnar och genomföringar",
+          "Om isolering ska bytas eller läggas till"
         ]
       }
     },
@@ -83,6 +94,11 @@
           "Vindskiveplåt",
           "Plåt kring skorsten och genomföringar",
           "Byte av skadade detaljer"
+        ],
+        "priceFactors": [
+          "Mängd och typ av plåtdetaljer",
+          "Åtkomst och höjd",
+          "Om gamla detaljer ska rivas"
         ]
       }
     },
@@ -97,6 +113,11 @@
           "Brandsäker isolering",
           "Tätskikt på bjälklag och terrasser",
           "Anslutningar mot väggar och genomföringar"
+        ],
+        "priceFactors": [
+          "Ytans storlek",
+          "Isoleringstjocklek",
+          "Antal anslutningar och genomföringar"
         ]
       }
     }

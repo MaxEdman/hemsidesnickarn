@@ -42,6 +42,12 @@
             "q": "Hur vet jag om taket behöver läggas om?",
             "a": "Tecken är fuktfläckar på vinden, trasiga eller förskjutna pannor, mossa och att underlagstaket är äldre än 30–40 år. En takläggare kan bedöma skicket på plats."
           }
+        ],
+        "priceFactors": [
+          "Takets yta och lutning",
+          "Val av takmaterial",
+          "Råspontens skick",
+          "Antal skorstenar, fönster och genomföringar"
         ]
       }
     },
@@ -59,6 +65,11 @@
         ],
         "good": [
           "Ser du fuktfläckar i taket eller på vinden – agera snabbt, fukt sprider sig i isoleringen."
+        ],
+        "priceFactors": [
+          "Hur lätt läckan är att hitta",
+          "Skadans omfattning",
+          "Åtkomst och höjd"
         ]
       }
     },
@@ -76,6 +87,11 @@
         ],
         "good": [
           "Rensa hängrännorna minst en gång per år, helst efter lövfällningen."
+        ],
+        "priceFactors": [
+          "Antal meter hängränna och antal stuprör",
+          "Material (t.ex. plåt eller plast)",
+          "Husets höjd"
         ]
       }
     },
@@ -101,6 +117,11 @@
             "q": "Är taksäkerhet ett krav?",
             "a": "Ja, på tak som behöver beträdas för till exempel sotning eller underhåll ställer Boverkets byggregler krav på fast taksäkerhet, som takstege, glidskydd och gångbrygga."
           }
+        ],
+        "priceFactors": [
+          "Takets längd och lutning",
+          "Vilka delar som behövs (stege, glidskydd, gångbrygga, snörasskydd)",
+          "Taktyp och infästning"
         ]
       }
     }

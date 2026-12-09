@@ -38,6 +38,11 @@
           "Värme, vatten och avlopp",
           "Stambyten",
           "Service och underhåll"
+        ],
+        "priceFactors": [
+          "Projektets omfattning",
+          "Antal lägenheter eller installationspunkter",
+          "Om arbetet görs i bebodda fastigheter"
         ]
       }
     },
@@ -63,6 +68,12 @@
             "q": "Behöver man tillstånd för bergvärme?",
             "a": "I de flesta kommuner, bland annat Göteborg, ska borrning för bergvärme anmälas till kommunen innan arbetet påbörjas."
           }
+        ],
+        "priceFactors": [
+          "Husets energibehov",
+          "Borrhålets djup",
+          "Befintligt värmesystem",
+          "Värmepumpens storlek"
         ]
       }
     },
@@ -78,6 +89,11 @@
           "Service och läckagekontroll",
           "Felsökning",
           "Byte av komponenter"
+        ],
+        "priceFactors": [
+          "Anläggningens storlek och typ",
+          "Köldmedium",
+          "Krav på service och läckagekontroll"
         ]
       }
     },
@@ -98,6 +114,11 @@
             "q": "Vad är Säker Vatten?",
             "a": "Säker Vatten är VVS-branschens regler för att förebygga vattenskador. Försäkringsbolag kan ställa krav på att installationer i våtrum är gjorda enligt reglerna."
           }
+        ],
+        "priceFactors": [
+          "Antal installationspunkter",
+          "Om golvbrunn och rör behöver bytas",
+          "Samordning med andra hantverkare"
         ]
       }
     }

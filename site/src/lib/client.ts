@@ -51,3 +51,6 @@ export const reviewLink = (() => {
   const id = client.googleMapsUrl?.match(/place_id:([\w-]+)/)?.[1];
   return id ? `https://search.google.com/local/writereview?placeid=${id}` : undefined;
 })();
+
+/** Certifications normalised to {name, url?}. */
+export const creds = (client.certifications ?? []).map((x) => (typeof x === 'string' ? { name: x } : x));
