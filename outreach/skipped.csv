@@ -49,3 +49,16 @@ date,company,domain,place_id,reason
 2026-12-11,Specialsnickeriet,specialsnickerietgoteborg.se,ChIJt55WQLf0T0YRjdZwz3YdjIs,site not viewable (bot challenge)
 2026-12-11,Axén Petersen Finsnickeri,apfinsnickeri.se,ChIJ_9Mh_1H1T0YROasu6RR3UEo,site not viewable (bot challenge)
 2026-12-11,Nordiska Kvalitetsbyggen AB - Byggföretag i Göteborg,nordiskakvalitetsbyggen.se,ChIJFSosWTPzT0YRnYc6mchqNGA,site not viewable (bot challenge)
+2026-12-11,El & Styrbolaget i Partille AB,elstyrbolaget.se,ChIJd9pRQa71T0YRc1wxFI3qoTg,site not viewable (bot challenge)
+2026-12-11,Fasan Bygg & Kakel AB,fasanbyggkakel.se,ChIJyziD-j_oT0YR17i2SMiqrLU,"no honest pitch after re-check (https ok, site JS-rendered)"
+2026-12-11,Fjärås El AB,fjarasel.se,ChIJ6dwQaC7mT0YRvDFT0UbjalE,site unreachable
+2026-12-11,Brattåskärrs Måleri AB,brattaskarrsmaleri.se,ChIJ77Om5KD2T0YRPRHqflAL490,"no honest pitch after re-check (https, viewport, schema ok)"
+2026-12-11,Stenkullens Byggservice AB,stenkullensbyggservice.se,ChIJqUjKjtC1wIcRTiftbuR9Ojw,no honest pitch after re-check
+2026-12-11,Snickeri,romelandasnickeri.se,ChIJEUk62GZnRUYRNIt_auGP504,no honest pitch after re-check
+2026-12-11,AB Brämhults Värmeteknik,bvt-boras.se,ChIJ6WwevE6nWkYRw4ML64InprU,no honest pitch after re-check
+2026-12-11,Snickare031,snickare031.se,ChIJ84KrCMv5T0YR6EW5pOmdb2M,no honest pitch after re-check
+2026-12-11,Byggman Borås AB,byggmanab.se,ChIJzVAgPxgIUEYRjduZOef6pcA,AB status unverified (name not on site)
+2026-12-11,H Sandberg Rör i Alingsås AB,hsabror.se,ChIJf20XpnpSRUYR6A6Wb2zRihg,site not viewable (parked domain)
+2026-12-11,Ella Rör AB,ellaror.se,ChIJa71_nJGjWkYRRQstoFRPe9k,site not viewable (database error)
+2026-12-11,AWS Elservice AB,awselservice.se,ChIJrdHePdxfRUYRbDcoXcZEHpw,AB status unverified
+2026-12-11,Lönns Elaffär,lonnsel.se,ChIJ_x1XbrfzT0YRvMs0MJ2tocQ,mainly a shop; skipped

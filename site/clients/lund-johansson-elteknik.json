@@ -1,0 +1,145 @@
+{
+  "slug": "lund-johansson-elteknik",
+  "trade": "Elektriker",
+  "schemaType": "Electrician",
+  "name": "Lund & Johansson Elteknik",
+  "tagline": "Det lilla företaget med den personliga servicen – el i Kungsbacka",
+  "intro": "Lund & Johansson Elteknik utför elinstallationer, värme- och energispar, reparationer, belysning samt tele, data och larm åt privatpersoner, företag och förvaltningar.",
+  "phone": "0300-243 33",
+  "email": "info@lundelteknik.se",
+  "address": {
+    "street": "Riddar Piiks väg 24",
+    "postcode": "434 97",
+    "city": "Kungsbacka"
+  },
+  "serviceArea": [
+    "Kungsbacka",
+    "Särö",
+    "Onsala",
+    "Göteborg",
+    "Varberg"
+  ],
+  "services": [
+    {
+      "title": "Elinstallationer",
+      "text": "Projektering och utförande: nyinstallation, ombyggnad, centralbyten och jordfelsbrytare.",
+      "icon": "bolt",
+      "details": {
+        "summary": "Lund & Johansson Elteknik utför projektering och installation av el i Kungsbacka med omnejd, från nyinstallation och ombyggnad till centralbyten och jordfelsbrytare.",
+        "includes": [
+          "Nyinstallation",
+          "Ombyggnad, ändring och komplettering",
+          "Centralbyten",
+          "Jordfelsbrytare",
+          "Projektering"
+        ],
+        "priceFactors": [
+          "Typ av objekt",
+          "Omfattning",
+          "Befintlig anläggning",
+          "Tillgänglighet"
+        ],
+        "good": [
+          "Elinstallationer ska utföras av behörig elinstallatör."
+        ]
+      }
+    },
+    {
+      "title": "Värme och energispar",
+      "text": "Elradiatorer, värmepumpar, golvvärme, styr och reglering, ventilation.",
+      "icon": "drop",
+      "details": {
+        "summary": "Lund & Johansson Elteknik installerar elradiatorer, värmepumpar och golvvärme samt styr och reglering av värmesystem i Kungsbacka med omnejd.",
+        "includes": [
+          "Elradiatorer",
+          "Värmepumpar",
+          "Golvvärme",
+          "Styr och reglering",
+          "Ventilation och effektvakter"
+        ],
+        "priceFactors": [
+          "Husets storlek",
+          "Typ av värmesystem",
+          "Nybyggnad eller befintligt",
+          "Omfattning på styrsystem"
+        ]
+      }
+    },
+    {
+      "title": "Reparation och service",
+      "text": "Felsökning, reparation och serviceavtal.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Lund & Johansson Elteknik felsöker och reparerar el i Kungsbacka med omnejd, och erbjuder serviceavtal.",
+        "includes": [
+          "Felsökning",
+          "Reparation",
+          "Serviceavtal"
+        ],
+        "priceFactors": [
+          "Typ av fel",
+          "Åtkomst",
+          "Behov av reservdelar"
+        ]
+      }
+    },
+    {
+      "title": "Belysning, tele, data och larm",
+      "text": "Belysning för hemmiljö, kontor och utomhus samt tele, data och larm.",
+      "icon": "house",
+      "details": {
+        "summary": "Lund & Johansson Elteknik installerar belysning, styrsystem samt tele, data och larm i Kungsbacka med omnejd.",
+        "includes": [
+          "Belysning för hem, kontor och utomhus",
+          "Styrsystem, även trådlöst",
+          "Tele- och datainstallation",
+          "Utrymnings- och brandlarm"
+        ],
+        "priceFactors": [
+          "Antal armaturer och uttag",
+          "Typ av system",
+          "Nybyggnad eller utökning"
+        ]
+      }
+    }
+  ],
+  "usps": [
+    "Personlig service",
+    "Över 25 års erfarenhet i branschen",
+    "Privat, företag och förvaltning"
+  ],
+  "about": {
+    "heading": "Det lilla företaget med den personliga servicen",
+    "text": [
+      "Ingemar Lund har arbetat i branschen i över 25 år – sedan 1989 som delägare i IP-EL Lund & Johansson EL AB, och sedan 2002 i egen regi som Lund & Johansson Elteknik AB.",
+      "Bland kunderna finns privatpersoner, företag och förvaltningar."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. vad som ska göras (elinstallation, värme, belysning), typ av fastighet och önskad tidpunkt...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJJ8VifmHmT0YR4jGhN3dQm5E",
+  "theme": "navy",
+  "assumed": [
+    "Texterna bygger på lundelteknik.se – omformulerade, bekräfta",
+    "Upptagningsområde (Kungsbacka, Särö, Onsala, Göteborg, Varberg)",
+    "Telefon: 0300-24333 (sajten) – mobil 0706-974513",
+    "ROT-avdrag: bekräfta",
+    "Bilder och referenser saknas",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "outdated",
+    "note": "Er nuvarande sajt är inte anpassad för mobilen och använder en gammal sidstruktur.",
+    "schema": false
+  },
+  "searchTerm": "elektriker",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-11"
+}

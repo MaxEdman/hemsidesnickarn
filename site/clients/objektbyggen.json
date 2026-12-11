@@ -1,0 +1,152 @@
+{
+  "slug": "objektbyggen",
+  "trade": "Byggföretag",
+  "schemaType": "GeneralContractor",
+  "name": "Objektbyggen i Stenungsund",
+  "tagline": "Industri- och kontorslokaler från idé till nyckel",
+  "intro": "Objektbyggen tar helhetsansvar för nybyggnation av industri- och kontorslokaler – från markarbeten till färdiginredda kontor, till fast pris.",
+  "phone": "0303-72 73 50",
+  "email": "info@objektbyggen.se",
+  "address": {
+    "street": "Lilla strandvägen 4",
+    "postcode": "444 31",
+    "city": "Stenungsund"
+  },
+  "serviceArea": [
+    "Stenungsund",
+    "Kungälv",
+    "Tjörn",
+    "Orust",
+    "Göteborg"
+  ],
+  "services": [
+    {
+      "title": "Industri- och kontorslokaler",
+      "text": "Nybyggnation av små till stora industri- och kontorslokaler till fast pris.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Objektbyggen i Stenungsund bygger industri- och kontorslokaler i Stenungsund med omnejd, från små till stora. Företaget tar helhetsansvar från markarbeten till färdiginredda kontor.",
+        "includes": [
+          "Planering tillsammans med beställaren",
+          "Markarbeten och grundläggning",
+          "Stomme och tak",
+          "Invändig inredning av kontor",
+          "Fast pris"
+        ],
+        "priceFactors": [
+          "Byggnadens storlek och utformning",
+          "Markförhållanden",
+          "Standard på inredning",
+          "Krav på installationer"
+        ],
+        "faq": [
+          {
+            "q": "Bygger Objektbyggen med fast pris?",
+            "a": "Enligt Objektbyggens egen beskrivning utförs arbetet från markarbeten till färdiginredda kontor till ett fast pris."
+          }
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Ritningar och konsultation",
+      "text": "Med från start – ritningar och idéer tillsammans med beställaren.",
+      "icon": "house",
+      "details": {
+        "summary": "Objektbyggen i Stenungsund hjälper beställare med ritningar och konsultation redan från start. Idéerna utvecklas tillsammans till ritningar.",
+        "includes": [
+          "Möte och behovsanalys",
+          "Skisser och idéer",
+          "Ritningar",
+          "Kostnads- och tidsuppskattning"
+        ],
+        "priceFactors": [
+          "Byggnadens storlek",
+          "Hur detaljerade ritningar som behövs",
+          "Om bygglov ingår"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Mark- och grundarbeten",
+      "text": "Egen maskinpark för mark- och grundarbeten, även uthyrning.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Objektbyggen i Stenungsund utför mark- och grundarbeten med egen maskinpark. Maskinerna används främst i egna projekt men hyrs även ut med eller utan förare.",
+        "includes": [
+          "Markberedning",
+          "Grundläggning",
+          "Schakt och planering",
+          "Uthyrning av maskiner med eller utan förare"
+        ],
+        "priceFactors": [
+          "Områdets storlek",
+          "Markförhållanden",
+          "Typ av maskin",
+          "Om förare behövs"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Renovering och ombyggnad",
+      "text": "Renovering, ombyggnad och hyresgästanpassning av lokaler.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Objektbyggen i Stenungsund utför de flesta typer av renoveringar och ombyggnationer, även hyresgästanpassning av lokaler.",
+        "includes": [
+          "Genomgång av lokalen",
+          "Rivning och ombyggnad",
+          "Ny inredning",
+          "Hyresgästanpassning"
+        ],
+        "priceFactors": [
+          "Lokalens yta",
+          "Omfattning på ombyggnaden",
+          "Behov av installationer",
+          "Tidplan"
+        ],
+        "rot": false
+      }
+    }
+  ],
+  "usps": [
+    "Helhetsansvar från idé till nyckel",
+    "Fast pris",
+    "Egen maskinpark"
+  ],
+  "about": {
+    "heading": "Byggföretag i Stenungsund",
+    "text": [
+      "Objektbyggen i Stenungsund AB bygger industri- och kontorslokaler och tar gärna hela ansvaret – eller bara en del av en byggnation eller renovering.",
+      "Företaget har egen maskinpark för mark- och grundarbeten."
+    ]
+  },
+  "rot": false,
+  "formHint": "T.ex. typ av lokal, ungefärlig storlek, ort och önskad tidplan...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJVVVVVRxuRUYRAbRpyor-K44",
+  "theme": "navy",
+  "assumed": [
+    "Texterna bygger på objektbyggen.se – omformulerade, bekräfta",
+    "Upptagningsområde (Stenungsund, Kungälv, Tjörn, Orust, Göteborg)",
+    "Referenser och maskinpark kan beskrivas mer detaljerat",
+    "Org.nr, startår och certifieringar saknas",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "outdated",
+    "note": "Er nuvarande sajt saknar fungerande HTTPS, har © 2014 i sidfoten och startsidan saknar sökbeskrivning (meta description).",
+    "schema": false
+  },
+  "searchTerm": "byggfirma",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-11"
+}

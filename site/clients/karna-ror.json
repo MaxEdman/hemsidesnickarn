@@ -1,0 +1,153 @@
+{
+  "slug": "karna-ror",
+  "trade": "Rörmokare",
+  "schemaType": "Plumber",
+  "name": "Kärna Rör",
+  "tagline": "VVS och värmepumpar i Kärna – med över 25 års erfarenhet",
+  "intro": "Kärna Rör hjälper privatpersoner med VVS-installationer, badrum, kök och värmepumpar i Kungälv med omnejd. Auktoriserad VVS-installatör med helhetsansvar från planering till färdig installation.",
+  "phone": "0303-22 13 60",
+  "email": "thomas@karnaror.se",
+  "orgNr": "507537-6884",
+  "address": {
+    "street": "Staby 160",
+    "postcode": "442 73",
+    "city": "Kärna"
+  },
+  "serviceArea": [
+    "Kärna",
+    "Kungälv",
+    "Särö",
+    "Billdal",
+    "Askim",
+    "Mölndal",
+    "Göteborg",
+    "Marstrand",
+    "Stenungsund",
+    "Tjörn",
+    "Orust"
+  ],
+  "services": [
+    {
+      "title": "Kök, badrum och toalett",
+      "text": "Vi anskaffar och installerar VVS-armatur och komplett inredning – ni får en kontakt hela vägen.",
+      "icon": "pipe",
+      "details": {
+        "summary": "Kärna Rör installerar VVS i kök, badrum och toalettrum i Kärna, Kungälv och omnejd. Företaget tar helhetsansvar – från val av armatur till färdig installation.",
+        "includes": [
+          "Rådgivning i planeringsstadiet",
+          "Anskaffning av armatur och VVS-inredning",
+          "Installation av vatten och avlopp",
+          "Montering av blandare, WC och handfat",
+          "Provtryckning och funktionskontroll"
+        ],
+        "priceFactors": [
+          "Antal våtutrymmen",
+          "Val av armatur och inredning",
+          "Om befintliga rör ska bytas",
+          "Åtkomst till rördragning"
+        ],
+        "good": [
+          "Hör av er redan när ni planerar – rördragningen styr hur rummet kan utformas.",
+          "Våtrum ska utföras av behörig installatör för att försäkringen ska gälla."
+        ],
+        "faq": [
+          {
+            "q": "Kan Kärna Rör ta hand om hela badrumsjobbet?",
+            "a": "Kärna Rör utför VVS-delen och hjälper till att anskaffa och installera armatur. Övriga hantverkare samordnas efter behov."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Värmepumpar",
+      "text": "Installation av bergvärme, ytjord, luft-vatten, frånluft och sjövärme oavsett fabrikat.",
+      "icon": "drop",
+      "details": {
+        "summary": "Kärna Rör installerar bergvärme-, ytjord-, luft-vatten-, frånluftsvärme- och sjövärmesystem oavsett fabrikat i Kärna och Kungälv med omnejd. Ni väljer system – Kärna Rör hjälper till med anskaffning, transport och installation.",
+        "includes": [
+          "Genomgång av husets värmebehov",
+          "Anskaffning och transport av värmepump",
+          "Installation och rörkoppling",
+          "Igångkörning och instruktion",
+          "Hjälp med ansökan om ROT-avdrag"
+        ],
+        "priceFactors": [
+          "Typ av värmepump",
+          "Husets storlek och värmebehov",
+          "Befintligt värmesystem",
+          "Behov av borrning eller slinggrävning"
+        ],
+        "good": [
+          "Olika system passar olika tomter – bergvärme kräver borrning, ytjord kräver gräv-yta, luft-vatten kräver ingen markyta."
+        ],
+        "faq": [
+          {
+            "q": "Vilka typer av värmepumpar installerar Kärna Rör?",
+            "a": "Kärna Rör installerar bergvärme, ytjord, luft-vatten, frånluftsvärme och sjövärme, oavsett fabrikat."
+          }
+        ]
+      }
+    },
+    {
+      "title": "VVS-service och reparation",
+      "text": "Felsökning, byte och installation av VVS i villor och fastigheter.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Kärna Rör utför VVS-installationer och service för privatkunder i Kärna, Kungälv och omnejd som auktoriserad VVS-installatör. Kontakta gärna via mail, eftersom Kärna Rör ofta är ute på uppdrag.",
+        "includes": [
+          "Felsökning av vatten- och avloppsproblem",
+          "Byte av blandare, WC och rör",
+          "Installation av ny VVS-utrustning",
+          "Kontroll efter utfört arbete"
+        ],
+        "priceFactors": [
+          "Typ av fel",
+          "Åtkomst till rören",
+          "Material som behövs",
+          "Omfattning på arbetet"
+        ]
+      }
+    }
+  ],
+  "usps": [
+    "Auktoriserad VVS-installatör",
+    "Över 25 års erfarenhet",
+    "ROT-avdrag på arbetet"
+  ],
+  "about": {
+    "heading": "Rörmokare i Kärna med helhetsansvar",
+    "text": [
+      "Kärna Rör är ett VVS-företag i Kärna utanför Kungälv med mer än 25 års erfarenhet. Företaget drivs av Thomas Arvidsson (VD och montör).",
+      "Kärna Rör hjälper även trogna kunder utanför närområdet – uppdrag utförs bland annat i Särö, Billdal, Askim, Mölndal, Göteborg, Kungälv, Marstrand, Stenungsund, Tjörn och Orust."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. vad som ska göras (badrum, värmepump, reparation), typ av hus och önskad tidpunkt...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJY2XHIjdiRUYRijYKLuq2pQ8",
+  "theme": "slate",
+  "assumed": [
+    "Texterna bygger på karnaror.se – omformulerade, bekräfta",
+    "Postnummer: sajten anger 442 73, Google 442 72 – vilket stämmer?",
+    "E-post: thomas@ (VD) visas – finns en gemensam adress (info@)?",
+    "Upptagningsområde (Kärna, Kungälv, Särö, Billdal, Askim, Mölndal, Göteborg, Marstrand, Stenungsund, Tjörn, Orust)",
+    "Startår saknas – '25 års erfarenhet' är hämtat från er sajt",
+    "Bilder och referenser saknas",
+    "Org.nr 507537-6884 enligt uppgift – bekräfta",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "outdated",
+    "note": "Er nuvarande sajt saknar fungerande HTTPS, är inte anpassad för mobilen och har © 2011 i sidfoten.",
+    "schema": false
+  },
+  "searchTerm": "rörmokare",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-11"
+}

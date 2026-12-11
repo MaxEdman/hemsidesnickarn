@@ -1,0 +1,159 @@
+{
+  "slug": "saro-eltjanst",
+  "trade": "Elektriker",
+  "schemaType": "Electrician",
+  "name": "Särö Eltjänst",
+  "tagline": "El, data, larm och antenn i Särö och Göteborg – sedan 1983",
+  "intro": "Särö Eltjänst är ett elföretag med 11 anställda som utför allt inom el för privatpersoner och företag i Särö, Kungsbacka och Göteborg med omnejd.",
+  "phone": "031-93 61 36",
+  "email": "info@saroeltjanst.se",
+  "orgNr": "556412-6653",
+  "founded": 1983,
+  "address": {
+    "street": "Magasinsgatan 15",
+    "postcode": "434 37",
+    "city": "Kungsbacka"
+  },
+  "serviceArea": [
+    "Särö",
+    "Kungsbacka",
+    "Göteborg",
+    "Mölndal",
+    "Partille"
+  ],
+  "services": [
+    {
+      "title": "Elinstallationer",
+      "text": "Nyinstallation, ombyggnad och service av el för bostäder, industri och lantbruk.",
+      "icon": "bolt",
+      "details": {
+        "summary": "Särö Eltjänst utför elinstallationer för privatpersoner och företag i Särö, Kungsbacka och Göteborg med omnejd. Från enstaka uttag till kompletta anläggningar, inklusive industri och jordbruk.",
+        "includes": [
+          "Nyinstallation av el",
+          "Ombyggnad och komplettering",
+          "Elservice och felsökning",
+          "Industri- och jordbruksinstallationer",
+          "Dokumentation och egenkontroll"
+        ],
+        "priceFactors": [
+          "Typ av objekt (villa, lokal, industri)",
+          "Omfattning och antal punkter",
+          "Befintlig anläggnings skick",
+          "Om projektering behövs"
+        ],
+        "good": [
+          "Elinstallationer ska utföras av behörig elinstallatör.",
+          "Vid ombyggnad lönar det sig att planera elen innan väggar stängs."
+        ],
+        "faq": [
+          {
+            "q": "Utför Särö Eltjänst elinstallationer åt privatpersoner?",
+            "a": "Ja, Särö Eltjänst arbetar för både privatpersoner och företag."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Data, tele och antenn",
+      "text": "Data-, tele- och antennanläggningar samt parabolinstallation.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Särö Eltjänst installerar data-, tele- och antennanläggningar samt parabol i Särö och Kungsbacka med omnejd. Ni får nätverk och TV-signal som fungerar i hela fastigheten.",
+        "includes": [
+          "Datainstallation och nätverkskablage",
+          "Teleinstallation",
+          "Antenn- och parabolinstallation",
+          "Felsökning av befintliga anläggningar"
+        ],
+        "priceFactors": [
+          "Antal uttag",
+          "Kabeldragning och åtkomst",
+          "Typ av utrustning",
+          "Nybyggnad eller befintlig fastighet"
+        ]
+      }
+    },
+    {
+      "title": "Larm och övervakning",
+      "text": "Inbrotts- och brandlarm, passagesystem och övervakning.",
+      "icon": "shield",
+      "details": {
+        "summary": "Särö Eltjänst installerar inbrotts- och brandlarm, passagesystem och övervakning i Särö, Kungsbacka och Göteborg med omnejd. Systemen anpassas efter fastighetens behov.",
+        "includes": [
+          "Genomgång av fastighetens behov",
+          "Installation av inbrotts- och brandlarm",
+          "Passagesystem",
+          "Övervakningskameror",
+          "Genomgång och instruktion"
+        ],
+        "priceFactors": [
+          "Fastighetens storlek",
+          "Typ av larm och system",
+          "Antal detektorer och kameror",
+          "Om befintlig kabeldragning kan användas"
+        ]
+      }
+    },
+    {
+      "title": "Belysning och energibesparing",
+      "text": "Belysningsdesign, KNX/radiobus och energibesparande lösningar.",
+      "icon": "house",
+      "details": {
+        "summary": "Särö Eltjänst projekterar belysning, KNX/radiobus och energibesparande lösningar i Särö och Göteborg med omnejd. Smart styrning kan minska elförbrukningen.",
+        "includes": [
+          "Belysningsdesign",
+          "KNX- och radiobussystem",
+          "Energibesparande åtgärder",
+          "Projektering av anläggningar"
+        ],
+        "priceFactors": [
+          "Antal rum och armaturer",
+          "Typ av styrsystem",
+          "Nybyggnad eller ombyggnad",
+          "Projekteringsbehov"
+        ],
+        "rot": false
+      }
+    }
+  ],
+  "usps": [
+    "Sedan 1983",
+    "11 anställda",
+    "ROT-avdrag på arbetet"
+  ],
+  "about": {
+    "heading": "Elektriker i Särö sedan 1983",
+    "text": [
+      "Särö Eltjänst startades 1983 och drivs av Petter och Janne. Företaget har 11 anställda och finns i Särö utanför Göteborg.",
+      "Vi har lång yrkeserfarenhet och bred kunskap inom alla sorters elarbeten och är måna om att ge snabb och effektiv service."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. vad som ska göras (elinstallation, larm, antenn), typ av fastighet och önskad tidpunkt...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJC3Cw-WjpT0YRFfpa8nO8Mdg",
+  "theme": "charcoal",
+  "assumed": [
+    "Texterna bygger på saroeltjanst.se – omformulerade, bekräfta",
+    "Upptagningsområde (Särö, Kungsbacka, Göteborg, Mölndal, Partille)",
+    "Adress: sajten anger Kungsbacka-adress – ska Särö visas som ort?",
+    "Referenser saknas",
+    "ROT-avdrag: sajten nämner att ni arbetar med ROT",
+    "Bilder på egna arbeten kan läggas till",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "outdated",
+    "note": "Er nuvarande sajt saknar fungerande HTTPS (webbläsaren kan inte ansluta säkert) och startsidan saknar sökbeskrivning (meta description).",
+    "schema": false
+  },
+  "searchTerm": "elektriker",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-11"
+}

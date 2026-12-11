@@ -1,0 +1,144 @@
+{
+  "slug": "frantorps-el",
+  "trade": "Elektriker",
+  "schemaType": "Electrician",
+  "name": "Fräntorps El",
+  "tagline": "El-installatör i Stor-Göteborg – el, KNX, antenn, tele och larm",
+  "intro": "Fräntorps El utför alla typer av el, KNX-installation och programmering, antenn, tele, larm och passersystem för industrier, fastighetsägare, bostadsrättsföreningar, butiker och villaägare.",
+  "phone": "031-26 04 17",
+  "email": "info@frantorpsel.se",
+  "address": {
+    "street": "Industrivägen 39",
+    "postcode": "433 61",
+    "city": "Sävedalen"
+  },
+  "serviceArea": [
+    "Sävedalen",
+    "Partille",
+    "Göteborg",
+    "Mölndal",
+    "Lerum"
+  ],
+  "services": [
+    {
+      "title": "Elinstallationer",
+      "text": "Alla typer av el för industri, fastigheter, butiker och villor.",
+      "icon": "bolt",
+      "details": {
+        "summary": "Fräntorps El utför elinstallationer för industrier, fastighetsägare, förvaltare, bostadsrättsföreningar, butiker, villor och fritidshus i Sävedalen och Stor-Göteborg.",
+        "includes": [
+          "Nyinstallation",
+          "Ombyggnad och komplettering",
+          "Elservice och felsökning",
+          "Egenkontroll och dokumentation"
+        ],
+        "priceFactors": [
+          "Typ av objekt",
+          "Omfattning",
+          "Befintlig anläggnings skick",
+          "Tillgänglighet"
+        ],
+        "good": [
+          "Elinstallationer ska utföras av behörig elinstallatör."
+        ]
+      }
+    },
+    {
+      "title": "KNX och styrsystem",
+      "text": "KNX-installation och programmering.",
+      "icon": "house",
+      "details": {
+        "summary": "Fräntorps El utför KNX-installation och programmering i Sävedalen och Stor-Göteborg. KNX är ett standardiserat system för styrning av belysning, värme och andra funktioner.",
+        "includes": [
+          "Planering av KNX-system",
+          "Installation",
+          "Programmering",
+          "Igångkörning och instruktion"
+        ],
+        "priceFactors": [
+          "Antal funktioner som ska styras",
+          "Nybyggnad eller befintlig fastighet",
+          "Systemets storlek"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Antenn, tele och data",
+      "text": "Antenn- och teleinstallationer.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Fräntorps El installerar antenn och tele i Sävedalen och Stor-Göteborg för fastigheter och företag.",
+        "includes": [
+          "Antennanläggning",
+          "Teleinstallation",
+          "Felsökning",
+          "Komplettering"
+        ],
+        "priceFactors": [
+          "Antal uttag",
+          "Fastighetens storlek",
+          "Befintlig kabeldragning"
+        ]
+      }
+    },
+    {
+      "title": "Larm och passersystem",
+      "text": "Larm- och passersystem för fastigheter och verksamheter.",
+      "icon": "shield",
+      "details": {
+        "summary": "Fräntorps El installerar larm- och passersystem i Sävedalen och Stor-Göteborg för företag, fastigheter och privata.",
+        "includes": [
+          "Behovsgenomgång",
+          "Installation av larm",
+          "Passersystem",
+          "Instruktion"
+        ],
+        "priceFactors": [
+          "Antal dörrar och detektorer",
+          "Typ av system",
+          "Befintlig kabeldragning"
+        ]
+      }
+    }
+  ],
+  "usps": [
+    "El, KNX, tele, antenn och larm",
+    "Industri, fastighet och villa",
+    "Stor-Göteborg"
+  ],
+  "about": {
+    "heading": "El-installatör i Stor-Göteborg",
+    "text": [
+      "Fräntorps El AB är en el-installatör i Stor-Göteborg med kontakt Christer Wallberg och Leif Claesson.",
+      "Vi arbetar med industrier, fastighetsägare, förvaltare, bostadsrättsföreningar, butiker, villor och fritidshus."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. vad som ska göras (elinstallation, KNX, larm), typ av fastighet och önskad tidpunkt...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJu2nmMRb0T0YRZhPPjBG7Zw8",
+  "theme": "slate",
+  "assumed": [
+    "Texterna bygger på frantorpsel.se – omformulerade, bekräfta",
+    "Upptagningsområde (Sävedalen, Partille, Göteborg, Mölndal, Lerum)",
+    "'Om oss' och 'Personal' är tomma på er nuvarande sajt – texterna är våra förslag",
+    "Telefon: 031-26 04 17 enligt Google (sajten visar bara Christers och Leifs mobiler) – bekräfta",
+    "ROT-avdrag: bekräfta att det gäller er",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "outdated",
+    "note": "Er nuvarande sajt är inte anpassad för mobilen och sidan 'Personal' har bara platshållartext.",
+    "schema": false
+  },
+  "searchTerm": "elektriker",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-11"
+}
