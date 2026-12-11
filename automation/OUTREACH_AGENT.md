@@ -29,10 +29,10 @@ https://forslag.hemsidesnickarn.se/<slug>/ (Cloudflare Worker `hemsidesnickarn-f
   pre-checks them. Logs to `scout/expansion_log.csv`. Exit 3 = no GOOGLE_MAPS_API_KEY,
   4 = monthly budget reached, 2 = queue exhausted. `--next` shows what is next,
   `--budget` shows this month's Places API usage and estimated cost.
-- **Budget: max 300 SEK/month on the Places API** (Max's decision). expand.py enforces it.
+- **Budget: 0 SEK – stay within the Places API free tier** (Max's decision; capped at 950 of the 1000 free requests/month). expand.py enforces it.
   If it exits 4, do NOT scout any other way (no other paid APIs, no scraping of directories
   like hitta.se/eniro/allabolag) – keep working the existing pool and write in the summary,
-  prominently: "Budget för Places API (300 kr/mån) är nådd – vi behöver andra leadkällor."
+  prominently: "Gratiskvoten för Places API är slut för månaden – fler leads först nästa månad, eller andra leadkällor behövs."
   Also flag it when `--budget` says OVER 80% OF BUDGET.
 
 ## Hard rules (never break these)

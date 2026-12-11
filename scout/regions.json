@@ -1,9 +1,9 @@
 {
   "_doc": "Expansion queue for scout/expand.py. Tiers are worked in order: tier 1 across ALL regions first, then tier 2, then tier 3. Regions are in priority order (Göteborg area first, then by size). Progress is logged in scout/expansion_log.csv. Add regions/tiers freely; never reorder already-logged ones.",
   "budget": {
-    "_doc": "Places API billing cap (user decision 2026-12-11: max 300 SEK/month). Text Search with website/phone fields = Enterprise SKU: USD 35 per 1000 requests after 1000 free requests/month (Google pricing page, Dec 2026). sek_per_usd is set slightly above the Dec 2026 rate (~10.35) for margin. If the cap is reached, expand.py stops (exit 4) and other lead sources must be found – never work around it.",
-    "monthly_budget_sek": 300,
-    "free_requests_per_month": 1000,
+    "_doc": "Places API billing cap (user decision 2026-12-11: stay within the FREE 1000 requests/month, i.e. 0 SEK; earlier 300 SEK cap replaced). Cap = free_requests_per_month + monthly_budget_sek worth of requests. Text Search with website/phone fields = Enterprise SKU: USD 35 per 1000 requests after 1000 free requests/month (Google pricing page, Dec 2026). sek_per_usd is set slightly above the Dec 2026 rate (~10.35) for margin. If the cap is reached, expand.py stops (exit 4) and other lead sources must be found – never work around it.",
+    "monthly_budget_sek": 0,
+    "free_requests_per_month": 950,
     "usd_per_1000_requests": 35,
     "sek_per_usd": 10.6
   },
