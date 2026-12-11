@@ -71,10 +71,12 @@ def scan(row):
 
 def main():
     path = sys.argv[1]
-    rows = [r for r in csv.DictReader(open(path)) if r["website"] and r["visual"] != "exclude"]
+    rows = [r for r in csv.DictReader(open(path, encoding="utf-8")) if r["website"] and r.get("visual") != "exclude" and r.get("site_status", "site") == "site"]
     with ThreadPoolExecutor(12) as ex:
         out = dict(ex.map(scan, rows))
-    dest = path.replace("hantverkare_", "emails_").replace(".csv", ".json")
+    import os
+    stem = os.path.basename(path)[:-4]
+    dest = os.path.join(os.path.dirname(path), "emails_" + stem.replace("hantverkare_", "") + ".json")
     json.dump(out, open(dest, "w"), ensure_ascii=False, indent=1)
     print(dest, sum(1 for v in out.values() if v["emails"]), "of", len(out), "with email")
 

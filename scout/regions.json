@@ -1,0 +1,34 @@
+{
+  "_doc": "Expansion queue for scout/expand.py. Tiers are worked in order: tier 1 across ALL regions first, then tier 2, then tier 3. Regions are in priority order (Göteborg area first, then by size). Progress is logged in scout/expansion_log.csv. Add regions/tiers freely; never reorder already-logged ones.",
+  "monthly_request_cap": 900,
+  "tiers": [
+    {"preset": "hantverkare", "pages": 3, "audience": "hantverkare"},
+    {"preset": "hantverkare2", "pages": 2, "audience": "hantverkare"},
+    {"preset": "lokala-tjanster", "pages": 2, "audience": "lokala företag"}
+  ],
+  "regions": [
+    {"name": "Göteborg", "subareas": ["Hisingen", "Västra Frölunda", "Angered", "Centrum", "Örgryte", "Majorna"]},
+    {"name": "Mölndal"}, {"name": "Partille"}, {"name": "Kungsbacka"}, {"name": "Kungälv"}, {"name": "Lerum"},
+    {"name": "Härryda"}, {"name": "Alingsås"}, {"name": "Ale"}, {"name": "Stenungsund"}, {"name": "Borås"},
+    {"name": "Trollhättan"}, {"name": "Uddevalla"}, {"name": "Vänersborg"}, {"name": "Varberg"}, {"name": "Falkenberg"},
+    {"name": "Halmstad"}, {"name": "Lidköping"}, {"name": "Skövde"}, {"name": "Ulricehamn"}, {"name": "Mark Kinna"},
+    {"name": "Malmö"}, {"name": "Stockholm", "subareas": ["Södermalm", "Kungsholmen", "Vasastan", "Östermalm", "Bromma", "Hägersten", "Farsta", "Spånga"]},
+    {"name": "Uppsala"}, {"name": "Linköping"}, {"name": "Örebro"}, {"name": "Västerås"}, {"name": "Helsingborg"},
+    {"name": "Norrköping"}, {"name": "Jönköping"}, {"name": "Umeå"}, {"name": "Lund"}, {"name": "Gävle"},
+    {"name": "Södertälje"}, {"name": "Eskilstuna"}, {"name": "Karlstad"}, {"name": "Växjö"}, {"name": "Sundsvall"},
+    {"name": "Nacka"}, {"name": "Huddinge"}, {"name": "Solna"}, {"name": "Sollentuna"}, {"name": "Järfälla"},
+    {"name": "Haninge"}, {"name": "Botkyrka"}, {"name": "Täby"}, {"name": "Tyresö"}, {"name": "Lidingö"},
+    {"name": "Värmdö"}, {"name": "Norrtälje"}, {"name": "Sigtuna Märsta"}, {"name": "Upplands Väsby"}, {"name": "Vallentuna"},
+    {"name": "Luleå"}, {"name": "Östersund"}, {"name": "Kristianstad"}, {"name": "Kalmar"}, {"name": "Falun"},
+    {"name": "Skellefteå"}, {"name": "Karlskrona"}, {"name": "Nyköping"}, {"name": "Borlänge"}, {"name": "Örnsköldsvik"},
+    {"name": "Trelleborg"}, {"name": "Ängelholm"}, {"name": "Landskrona"}, {"name": "Hässleholm"}, {"name": "Vellinge"},
+    {"name": "Kävlinge"}, {"name": "Staffanstorp"}, {"name": "Eslöv"}, {"name": "Ystad"}, {"name": "Höganäs"},
+    {"name": "Motala"}, {"name": "Enköping"}, {"name": "Sandviken"}, {"name": "Katrineholm"}, {"name": "Visby Gotland"},
+    {"name": "Piteå"}, {"name": "Värnamo"}, {"name": "Västervik"}, {"name": "Strängnäs"}, {"name": "Hudiksvall"},
+    {"name": "Härnösand"}, {"name": "Kiruna"}, {"name": "Arvika"}, {"name": "Mjölby"}, {"name": "Nässjö"},
+    {"name": "Karlshamn"}, {"name": "Ronneby"}, {"name": "Söderhamn"}, {"name": "Köping"}, {"name": "Sala"},
+    {"name": "Bollnäs"}, {"name": "Ludvika"}, {"name": "Mora"}, {"name": "Avesta"}, {"name": "Skara"},
+    {"name": "Mariestad"}, {"name": "Tranås"}, {"name": "Oskarshamn"}, {"name": "Ljungby"}, {"name": "Laholm"},
+    {"name": "Tjörn"}, {"name": "Orust"}, {"name": "Lysekil"}, {"name": "Strömstad"}, {"name": "Åmål"}
+  ]
+}

@@ -78,5 +78,6 @@ export interface Client {
   audit?: {
     website: 'none' | 'dead' | 'outdated' | 'ok';
     note?: string;               // one factual sentence about what we found
+    schema?: boolean;            // false = we verified the site has no schema.org business markup
   };
 }

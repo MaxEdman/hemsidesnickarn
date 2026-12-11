@@ -10,6 +10,8 @@ Stdlib only (Python 3.9+). Usage:
     python3 scout.py hantverkare              # preset: 6 trades x 10 city zones
     python3 scout.py rörmokare elektriker     # specific terms
     python3 scout.py rörmokare --areas districts --pages 3   # deeper: 30 districts x 60 results
+    python3 scout.py hantverkare --city Borås --pages 2 --skip-known   # any Swedish city
+(Normally run via scout/expand.py, which picks the next region/industry from scout/regions.json.)
 
 Output: ../leads/<query>_<date>.csv (sorted by score) and .json (raw + checks).
 """
@@ -72,6 +74,10 @@ ZONES = [
 
 PRESETS = {
     "hantverkare": ["rörmokare", "elektriker", "målerifirma", "snickare", "plattsättare", "takläggare"],
+    # Tier 2 – more trades (same offert-based site template fits)
+    "hantverkare2": ["golvläggare", "murare", "plåtslagare", "glasmästare", "låssmed", "ventilationsfirma", "byggfirma", "markentreprenad"],
+    # Tier 3 – other local service companies that sell on quotes
+    "lokala-tjanster": ["flyttfirma", "städfirma", "trädgårdsfirma", "bilverkstad", "skorstensfejare"],
 }
 
 SOCIAL_DOMAINS = ("facebook.com", "instagram.com", "linktr.ee", "tiktok.com")
@@ -121,14 +127,15 @@ def load_api_key():
 
 # ------------------------------------------------------------------ Places search
 
-def search_text(api_key, query, page_token=None):
+def search_text(api_key, query, page_token=None, rect=GBG_RECT):
     body = {
         "textQuery": query,
         "pageSize": 20,
         "languageCode": "sv",
         "regionCode": "SE",
-        "locationRestriction": {"rectangle": GBG_RECT},
     }
+    if rect:
+        body["locationRestriction"] = {"rectangle": rect}
     if page_token:
         body["pageToken"] = page_token
     req = urllib.request.Request(
@@ -148,21 +155,24 @@ def search_text(api_key, query, page_token=None):
         sys.exit(f"Places API error {e.code}: {e.read().decode(errors='replace')}")
 
 
-def build_queries(terms, areas):
+def build_queries(terms, areas, city=None, subareas=None):
+    if city:
+        return [(t, f"{t} {a} {city}" if a else f"{t} {city}") for t in terms for a in (subareas or [""])]
     if areas == "city":
-        return [f"{t} Göteborg" for t in terms]
+        return [(t, f"{t} Göteborg") for t in terms]
     places = ZONES if areas == "zones" else DISTRICTS
-    return [f"{t} {d} Göteborg" for t in terms for d in places]
+    return [(t, f"{t} {d} Göteborg") for t in terms for d in places]
 
 
-def collect_places(api_key, queries, pages):
+def collect_places(api_key, queries, pages, rect=GBG_RECT):
     places, requests_made = {}, 0
-    for q in queries:
+    for term, q in queries:
         token = None
         for _ in range(pages):
-            data = search_text(api_key, q, token)
+            data = search_text(api_key, q, token, rect)
             requests_made += 1
             for p in data.get("places", []):
+                p.setdefault("_term", term)
                 places.setdefault(p["id"], p)
             token = data.get("nextPageToken")
             if not token:
@@ -266,18 +276,27 @@ def main():
     ap.add_argument("--areas", choices=["zones", "districts", "city"], default="zones")
     ap.add_argument("--pages", type=int, default=1, help="result pages per query (1-3, 20 results each)")
     ap.add_argument("--plan", action="store_true", help="print queries and request count, then exit")
+    ap.add_argument("--city", help="any Swedish city/municipality, e.g. Borås (no Göteborg bounding box)")
+    ap.add_argument("--subareas", default="", help="comma-separated districts within --city for deeper coverage")
+    ap.add_argument("--skip-known", action="store_true", help="drop place_ids already present in any leads/*.csv")
     args = ap.parse_args()
 
     terms = [t for term in args.terms for t in PRESETS.get(term, [term])]
-    queries = build_queries(terms, args.areas)
+    subareas = [s.strip() for s in args.subareas.split(",") if s.strip()]
+    queries = build_queries(terms, args.areas, args.city, subareas)
     if args.plan:
-        print("\n".join(queries))
+        print("\n".join(q for _, q in queries))
         print(f"\n{len(queries)} queries x up to {args.pages} page(s) = max {len(queries) * args.pages} Text Search requests")
         return
 
     api_key = load_api_key()
     print(f"Searching {len(queries)} queries...", file=sys.stderr)
-    places, n_req = collect_places(api_key, queries, max(1, min(args.pages, 3)))
+    places, n_req = collect_places(api_key, queries, max(1, min(args.pages, 3)), None if args.city else GBG_RECT)
+    if args.skip_known:
+        known = set()
+        for f in LEADS_DIR.glob("*.csv"):
+            known |= {r.get("place_id") for r in csv.DictReader(open(f, encoding="utf-8"))}
+        places = [p for p in places if p["id"] not in known]
     places = [p for p in places if p.get("businessStatus", "OPERATIONAL") == "OPERATIONAL"]
     n_before = len(places)
     places = [p for p in places if p.get("primaryType", "") not in EXCLUDED_TYPES]
@@ -305,12 +324,17 @@ def main():
             "maps_url": p.get("googleMapsUri", ""),
             "place_id": p["id"],
             "fetched_at": fetched_at,
+            "region": args.city or "Göteborg",
+            "term": p.get("_term", ""),
         })
     rows.sort(key=lambda r: r["score"], reverse=True)
 
     LEADS_DIR.mkdir(exist_ok=True)
     slug = re.sub(r"[^a-z0-9åäö]+", "-", "-".join(args.terms).lower()).strip("-")
+    if args.city:
+        slug = re.sub(r"[^a-z0-9]+", "-", args.city.lower().translate(str.maketrans("åäöéü", "aaoeu"))).strip("-") + "-" + slug
     base = LEADS_DIR / f"{slug}_{dt.date.today().isoformat()}"
+    print(f"REQUESTS={n_req}", file=sys.stderr)
     with open(f"{base}.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0].keys()) if rows else ["score"])
         w.writeheader(); w.writerows(rows)

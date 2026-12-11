@@ -27,7 +27,7 @@ const status = [
   { what: 'Hemsida', state: websiteStatus.label, tone: websiteStatus.tone, note: c.audit?.note ?? '' },
   { what: 'Google-företagsprofil', state: c.googleMapsUrl ? 'Finns' : 'Hittas inte', tone: c.googleMapsUrl ? 'ok' : 'bad',
     note: c.googleMapsUrl ? 'Bra grund. Se steg 1 för hur ni får ut mer av den.' : 'Det viktigaste steget – se steg 1.' },
-  { what: 'Strukturerad data & FAQ', state: c.audit?.website === 'ok' ? 'Okänt' : 'Saknas', tone: c.audit?.website === 'ok' ? 'warn' : 'bad',
+  { what: 'Strukturerad data & FAQ', state: c.audit?.website === 'ok' && c.audit?.schema !== false ? 'Okänt' : 'Saknas', tone: c.audit?.website === 'ok' && c.audit?.schema !== false ? 'warn' : 'bad',
     note: 'Det som gör att Google och AI-assistenter förstår exakt vad ni gör och var.' },
 ];
 

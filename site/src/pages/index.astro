@@ -115,7 +115,7 @@ const description = `${c.tagline}. Ring ${c.phone} eller begär en kostnadsfri o
       <div class="card">
         <div class="ico"><Icon name="pin" /></div>
         <h3>Här jobbar vi</h3>
-        <p>Vi tar uppdrag i hela Göteborgsområdet, bland annat:</p>
+        <p>Vi tar uppdrag i {c.serviceArea[0]} med omnejd, bland annat:</p>
         <ul class="area-list">{c.serviceArea.map((a) => <li>{a}</li>)}</ul>
         {c.hours && <p style="margin-top:16px"><strong>Öppettider:</strong> {c.hours}</p>}
         {c.founded && <p style="margin-top:16px"><strong>Grundat:</strong> {c.founded}</p>}
