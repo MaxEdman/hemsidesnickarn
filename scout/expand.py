@@ -7,8 +7,9 @@ scout/expansion_log.csv so every pair is scouted once.
     python3 scout/expand.py --steps 3    # up to three regions
     python3 scout/expand.py --next       # just print what would be scouted next
 
-Needs GOOGLE_MAPS_API_KEY (env var or .env). Respects regions.json monthly_request_cap
-(Places Text Search requests per calendar month, counted from the log).
+Needs GOOGLE_MAPS_API_KEY (env var or .env). Respects the regions.json budget
+(max 300 SEK/month on the Places API; requests per calendar month are counted from the log).
+    python3 scout/expand.py --budget     # this month's requests, estimated cost and cap
 Exit codes: 0 ok, 2 queue exhausted, 3 no API key, 4 monthly cap reached.
 """
 import argparse, csv, datetime as dt, json, os, re, subprocess, sys
@@ -44,6 +45,23 @@ def used_this_month():
     return sum(int(r["requests"] or 0) for r in log_rows() if r["date"].startswith(m))
 
 
+def monthly_cap():
+    b = CFG["budget"]
+    sek_per_req = b["usd_per_1000_requests"] / 1000 * b["sek_per_usd"]
+    return b["free_requests_per_month"] + int(b["monthly_budget_sek"] / sek_per_req)
+
+
+def est_cost_sek(n):
+    b = CFG["budget"]
+    return max(0, n - b["free_requests_per_month"]) * b["usd_per_1000_requests"] / 1000 * b["sek_per_usd"]
+
+
+def budget_line():
+    used, cap = used_this_month(), monthly_cap()
+    return (f"Places API {dt.date.today():%Y-%m}: {used}/{cap} requests, est. cost {est_cost_sek(used):.0f} of "
+            f"{CFG['budget']['monthly_budget_sek']} SEK" + (" – OVER 80% OF BUDGET" if used >= 0.8 * cap else ""))
+
+
 def have_key():
     if os.environ.get("GOOGLE_MAPS_API_KEY"):
         return True
@@ -61,9 +79,10 @@ def step():
     tier, reg = next_pair()
     if not tier:
         print("Expansion queue exhausted – add regions or tiers to scout/regions.json"); return 2
-    need, used, cap = planned_requests(tier, reg), used_this_month(), CFG["monthly_request_cap"]
+    need, used, cap = planned_requests(tier, reg), used_this_month(), monthly_cap()
     if used + need > cap:
-        print(f"Monthly Places request cap reached ({used}+{need} > {cap}). Next: {reg['name']} / {tier['preset']}"); return 4
+        print(f"BUDGET REACHED: {budget_line()}; next step needs ≤{need}. Next: {reg['name']} / {tier['preset']}. "
+              "Do not scout more this month – other lead sources are needed."); return 4
     print(f"== Scouting {reg['name']} / {tier['preset']} (≤{need} requests; {used} used this month)")
     cmd = [sys.executable, str(ROOT / "scout" / "scout.py"), tier["preset"], "--city", reg["name"],
            "--pages", str(tier["pages"]), "--skip-known"]
@@ -93,6 +112,7 @@ def step():
         w.writerow({"date": dt.date.today().isoformat(), "region": reg["name"], "preset": tier["preset"],
                     "requests": n_req, "leads": leads, "with_email": with_email, "ready_after": ready})
     print(f"== Done: {leads} new leads, {with_email} with email; {ready} ready candidates in total")
+    print("== " + budget_line())
     return 0
 
 
@@ -100,7 +120,10 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--steps", type=int, default=1)
     ap.add_argument("--next", action="store_true")
+    ap.add_argument("--budget", action="store_true")
     a = ap.parse_args()
+    if a.budget:
+        print(budget_line()); return 0
     if a.next:
         tier, reg = next_pair()
         print(f"{reg['name']} / {tier['preset']} (≤{planned_requests(tier, reg)} requests)" if tier else "queue exhausted")

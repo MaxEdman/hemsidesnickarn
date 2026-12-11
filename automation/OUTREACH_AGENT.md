@@ -27,7 +27,13 @@ https://forslag.hemsidesnickarn.se/<slug>/ (Cloudflare Worker `hemsidesnickarn-f
   `scout/regions.json` (Göteborg area → whole Sweden; tier 1 hantverkare in every region,
   then tier 2 more trades, then tier 3 local service companies), finds emails and
   pre-checks them. Logs to `scout/expansion_log.csv`. Exit 3 = no GOOGLE_MAPS_API_KEY,
-  4 = monthly request cap reached, 2 = queue exhausted. `--next` shows what is next.
+  4 = monthly budget reached, 2 = queue exhausted. `--next` shows what is next,
+  `--budget` shows this month's Places API usage and estimated cost.
+- **Budget: max 300 SEK/month on the Places API** (Max's decision). expand.py enforces it.
+  If it exits 4, do NOT scout any other way (no other paid APIs, no scraping of directories
+  like hitta.se/eniro/allabolag) – keep working the existing pool and write in the summary,
+  prominently: "Budget för Places API (300 kr/mån) är nådd – vi behöver andra leadkällor."
+  Also flag it when `--budget` says OVER 80% OF BUDGET.
 
 ## Hard rules (never break these)
 1. **Only aktiebolag.** Swedish law allows cold email to legal persons, not to sole traders
@@ -151,4 +157,4 @@ https://forslag.hemsidesnickarn.se/<slug>/ (Cloudflare Worker `hemsidesnickarn-f
    Content (Swedish): who was emailed (company, region, address, preview link, the
    observation), how many were skipped and the main reasons, regions scouted today (from
    `scout/expansion_log.csv`), pool status (the `--stats` line) and what `expand.py --next`
-   will scout next, any errors. If fewer than 5 were sent, explain exactly why.
+   will scout next, the `expand.py --budget` line, any errors. If fewer than 5 were sent, explain exactly why.
