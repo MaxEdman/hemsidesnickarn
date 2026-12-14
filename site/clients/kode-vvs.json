@@ -1,0 +1,174 @@
+{
+  "rot": true,
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-14",
+  "slug": "kode-vvs",
+  "trade": "VVS",
+  "schemaType": "Plumber",
+  "name": "Kode VVS",
+  "tagline": "Auktoriserad rörläggare i Stora Höga – värme, sanitet och badrum",
+  "intro": "Kode VVS utför värme- och sanitetsinstallationer åt privatpersoner och företag i Stenungsund med omnejd. Auktoriserade enligt Säker Vatteninstallation.",
+  "phone": "070-492 04 50",
+  "email": "info@kodevvs.se",
+  "address": {
+    "street": "Stationsvägen 9B",
+    "postcode": "444 60",
+    "city": "Stora Höga"
+  },
+  "serviceArea": [
+    "Stora Höga",
+    "Stenungsund",
+    "Kungälv",
+    "Tjörn",
+    "Orust"
+  ],
+  "services": [
+    {
+      "title": "Värme",
+      "text": "Golvvärme, radiatorer, pelletspanna, värmepumpar, solfångare och vedeldning.",
+      "icon": "pipe",
+      "details": {
+        "summary": "Kode VVS utför värmeinstallationer som golvvärme, radiatorer, pelletsanläggningar, värmepumpar, solvärme och vedpannor i Stora Höga med omnejd.",
+        "includes": [
+          "Genomgång av husets värmebehov",
+          "Installation av vald värmekälla",
+          "Rördragning och anslutningar",
+          "Injustering av systemet",
+          "Genomgång av skötsel"
+        ],
+        "priceFactors": [
+          "Typ av värmekälla",
+          "Husets storlek och skick",
+          "Om befintliga rör och radiatorer kan användas",
+          "Åtkomst för rördragning"
+        ],
+        "good": [
+          "Golvvärme sprider värmen jämnt i rummet.",
+          "En värmeanläggning bör ses över regelbundet för att hålla nere energikostnaden."
+        ],
+        "faq": [
+          {
+            "q": "Vad gör Kode VVS när det gäller värme?",
+            "a": "Kode VVS installerar bland annat golvvärme, radiatorer, pelletspanna och -brännare, solfångare, vedeldning och värmepumpar."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Sanitet & tappvatten",
+      "text": "Tapp- och spillvatten: blandare, golvbrunnar, avlopp, varmvattenberedare och vattenfilter.",
+      "icon": "drop",
+      "details": {
+        "summary": "Kode VVS utför sanitets- och tappvattenarbeten som byte av blandare, golvbrunnar, avlopp, varmvattenberedare och vattenfilter i Stora Höga med omnejd.",
+        "includes": [
+          "Felsökning av läckor och stopp",
+          "Byte av blandare och golvbrunnar",
+          "Rensning av avlopp",
+          "Installation av varmvattenberedare",
+          "Vattenfilter och hydrofor"
+        ],
+        "priceFactors": [
+          "Typ av arbete",
+          "Hur lätt rören är att komma åt",
+          "Material och fabrikat",
+          "Om det är akut"
+        ],
+        "good": [
+          "Gamla vattenledningar kan med fördel bytas vid renovering för att minska risken för vattenskador."
+        ],
+        "faq": [
+          {
+            "q": "Vad räknas som sanitetsarbete?",
+            "a": "Sanitet är ett samlingsnamn för tapp- och spillvattensinstallationer, till exempel byte av köksblandare eller golvbrunn, felsökning på vattenpump och rensning av avlopp. Kode VVS utför alla vanligt förekommande sanitetsarbeten."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Badrum",
+      "text": "VVS-installationer vid nybyggnation och renovering av badrum.",
+      "icon": "shield",
+      "details": {
+        "summary": "Kode VVS utför VVS-installationer i badrum vid nybyggnation och renovering i Stora Höga med omnejd.",
+        "includes": [
+          "Planering tillsammans med er",
+          "Rördragning för dusch, tvättställ och toalett",
+          "Installation av golvvärme vid önskemål",
+          "Montering av blandare och armaturer",
+          "Täthetskontroll"
+        ],
+        "priceFactors": [
+          "Badrummets storlek",
+          "Antal installationspunkter",
+          "Om golvvärme ska läggas",
+          "Samordning med övriga hantverkare"
+        ],
+        "good": [
+          "Badrumsinstallationer ska utföras enligt branschreglerna för att minska risken för vattenskador."
+        ]
+      }
+    },
+    {
+      "title": "Radon & vattenrening",
+      "text": "Vattenanalys, radonavskiljare och vattenfilter för husägare med egen brunn.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Kode VVS utför installation av radonavskiljare och vattenfilter för fastigheter med egen brunn i Stora Höga med omnejd.",
+        "includes": [
+          "Genomgång av vattenanalysen",
+          "Val av radonavskiljare eller filter",
+          "Installation",
+          "Information om skötsel och filterbyte"
+        ],
+        "priceFactors": [
+          "Resultatet av vattenanalysen",
+          "Vattenmängd och brunnstyp",
+          "Vald utrustning"
+        ],
+        "good": [
+          "Om vattnet misstänks innehålla radon krävs en vattenanalys för att veta halten."
+        ],
+        "rot": true
+      }
+    }
+  ],
+  "usps": [
+    "Auktoriserade enligt Säker Vatteninstallation",
+    "Både företag och privatkunder",
+    "Värme, sanitet och badrum"
+  ],
+  "about": {
+    "heading": "Rörläggare i Stora Höga",
+    "text": [
+      "Kode VVS AB är ett VVS-företag i Stora Höga som hjälper privatpersoner och företag med värme, sanitet och badrum i Stenungsund med omnejd.",
+      "Som auktoriserat företag arbetar vi enligt branschens regler för att minska risken för vattenskador, legionella och brännskador."
+    ]
+  },
+  "formHint": "T.ex. vad som ska göras (värme, sanitet, badrum), typ av fastighet och när det ska vara klart...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ8Q-9KZpvRUYR87gp0mjgQmk",
+  "theme": "terracotta",
+  "certifications": [
+    "Auktoriserad enligt Säker Vatteninstallation"
+  ],
+  "assumed": [
+    "Texterna bygger på kodevvs.se – omformulerade, bekräfta",
+    "Upptagningsområde (Stora Höga, Stenungsund, Kungälv, Tjörn, Orust)",
+    "Adress: Google anger Stationsvägen 9, sajten Stationsvägen 9B",
+    "Vilken certifiering som gäller i dag (Säker Vatten)",
+    "Vi har utelämnat grundår, antal anställda och referenser eftersom de inte framgår av sajten",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "outdated",
+    "note": "Er nuvarande sajt är byggd med WordPress 4.0, en mycket gammal version, och saknar strukturerad företagsinformation (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "rörmokare"
+}

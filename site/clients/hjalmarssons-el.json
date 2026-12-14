@@ -1,0 +1,147 @@
+{
+  "rot": true,
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-14",
+  "slug": "hjalmarssons-el",
+  "trade": "Elektriker",
+  "schemaType": "Electrician",
+  "name": "Bröderna Hjalmarssons El",
+  "tagline": "Elektriker i Kungsbacka – installation, reparation, nybyggnation och renovering",
+  "intro": "Bröderna Hjalmarssons El i Kungsbacka utför installation, reparation, nybyggnation och renovering. Arbete utförs med ROT-avdrag.",
+  "phone": "070-521 77 52",
+  "email": "peter@hjalmarssonsel.se",
+  "address": {
+    "street": "Gårdskullavägen 8",
+    "postcode": "434 41",
+    "city": "Kungsbacka"
+  },
+  "serviceArea": [
+    "Kungsbacka",
+    "Göteborg",
+    "Mölndal",
+    "Varberg",
+    "Onsala"
+  ],
+  "services": [
+    {
+      "title": "Installation",
+      "text": "Elinstallationer i bostäder och lokaler.",
+      "icon": "bolt",
+      "details": {
+        "summary": "Bröderna Hjalmarssons El utför elinstallationer i bostäder och lokaler i Kungsbacka med omnejd.",
+        "includes": [
+          "Genomgång av önskemål",
+          "Dragning av kablar",
+          "Montering av uttag, brytare och belysning",
+          "Installation i elcentral",
+          "Kontroll av utfört arbete"
+        ],
+        "priceFactors": [
+          "Typ av installation",
+          "Antal uttag och belysningspunkter",
+          "Fastighetens skick",
+          "Åtkomst till kabelvägar"
+        ]
+      }
+    },
+    {
+      "title": "Reparation & felsökning",
+      "text": "Felsökning och reparation av elfel.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Bröderna Hjalmarssons El utför felsökning och reparation av elfel i Kungsbacka med omnejd.",
+        "includes": [
+          "Felsökning",
+          "Byte av trasiga uttag och brytare",
+          "Åtgärd av jordfel",
+          "Kontroll efter reparation"
+        ],
+        "priceFactors": [
+          "Typ av fel",
+          "Hur lätt felet är att hitta",
+          "Om delar behöver bytas",
+          "Om det är akut"
+        ],
+        "good": [
+          "Om jordfelsbrytaren löser ut upprepade gånger bör en elektriker kontaktas."
+        ]
+      }
+    },
+    {
+      "title": "Nybyggnation",
+      "text": "El till nybyggda hus och lokaler.",
+      "icon": "house",
+      "details": {
+        "summary": "Bröderna Hjalmarssons El utför elinstallationer vid nybyggnation i Kungsbacka med omnejd.",
+        "includes": [
+          "Genomgång av ritningar",
+          "Förläggning av rör och kablar",
+          "Montering och inkoppling",
+          "Kontroll och dokumentation"
+        ],
+        "priceFactors": [
+          "Byggnadens storlek",
+          "Antal uttag och belysningspunkter",
+          "Önskade tilläggssystem",
+          "Tidplan"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Renovering",
+      "text": "Elarbeten vid renovering.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Bröderna Hjalmarssons El utför elarbeten vid renovering av bostäder och lokaler i Kungsbacka med omnejd.",
+        "includes": [
+          "Besiktning av befintlig el",
+          "Byte av gamla ledningar och uttag",
+          "Ny belysning",
+          "Utökning av elcentral"
+        ],
+        "priceFactors": [
+          "Anläggningens ålder",
+          "Omfattning av renoveringen",
+          "Åtkomst till ledningar"
+        ]
+      }
+    }
+  ],
+  "usps": [
+    "Behörighet och F-skattesedel",
+    "Arbete utförs med ROT-avdrag",
+    "Elektriker i Kungsbacka"
+  ],
+  "about": {
+    "heading": "Elektriker i Kungsbacka",
+    "text": [
+      "Bröderna Hjalmarssons El är ett elfirma i Kungsbacka som drivs av Peter och Bernt.",
+      "Vi utför installation, reparation, nybyggnation och renovering."
+    ]
+  },
+  "formHint": "T.ex. vad som ska göras (installation, felsökning, renovering), typ av fastighet och önskad tidpunkt...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJjZx6UuzpT0YRd0Va-c0ZFfI",
+  "theme": "slate",
+  "assumed": [
+    "Texterna bygger på hjalmarssonsel.se – omformulerade, bekräfta",
+    "Upptagningsområde (Kungsbacka, Göteborg, Mölndal, Varberg, Onsala)",
+    "Att Peter och Bernt är bröderna som driver firman (utläst från kontaktuppgifterna)",
+    "Grundår och antal anställda visas inte eftersom sajten inte anger dem",
+    "Vilken e-postadress som ska visas (peter@ eller bernt@)",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "outdated",
+    "note": "Er nuvarande sajt har © 2009 i sidfoten, sidtiteln är bara \"HEM | Br Hjalmarsson El\" och den saknar strukturerad företagsinformation (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "elektriker"
+}

@@ -1,0 +1,150 @@
+{
+  "rot": true,
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-14",
+  "slug": "calpe",
+  "trade": "Byggfirma",
+  "schemaType": "GeneralContractor",
+  "name": "Byggnads AB Calpe",
+  "tagline": "Byggnadsfirma i Göteborg sedan 1968 – bygger till, om och nytt",
+  "intro": "Byggnads AB Calpe är ett byggnadsbolag som startades 1968 i Göteborg. Vi bygger till, bygger om och bygger nytt, och utför även fastighetsservice.",
+  "phone": "031-47 44 12",
+  "email": "info@calpe.se",
+  "address": {
+    "street": "Ingela Gathenhielms gata 7",
+    "postcode": "421 30",
+    "city": "Västra Frölunda"
+  },
+  "serviceArea": [
+    "Göteborg",
+    "Mölndal",
+    "Partille",
+    "Kungsbacka"
+  ],
+  "founded": 1968,
+  "services": [
+    {
+      "title": "Tillbyggnad",
+      "text": "Vi bygger till bostäder och lokaler.",
+      "icon": "house",
+      "details": {
+        "summary": "Byggnads AB Calpe utför tillbyggnader av bostäder och lokaler i Göteborg med omnejd.",
+        "includes": [
+          "Genomgång av önskemål och förutsättningar",
+          "Grund, stomme och tak",
+          "Fönster, dörrar och invändiga ytor",
+          "Samordning av el, VVS och andra hantverkare",
+          "Slutbesiktning"
+        ],
+        "priceFactors": [
+          "Tillbyggnadens storlek",
+          "Markförhållanden och grundläggning",
+          "Standard på inredning och ytskikt",
+          "Krav på bygglov och kontroll"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Ombyggnad",
+      "text": "Ombyggnad av bostäder och lokaler, till exempel restauranger.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Byggnads AB Calpe utför ombyggnader av bostäder och lokaler i Göteborg med omnejd.",
+        "includes": [
+          "Planering och tidplan",
+          "Rivning och återställande",
+          "Nya väggar, golv och ytskikt",
+          "Samordning av övriga yrkesgrupper",
+          "Slutstädning och överlämning"
+        ],
+        "priceFactors": [
+          "Ombyggnadens omfattning",
+          "Byggnadens skick",
+          "Om bärande konstruktioner berörs",
+          "Tidsramar och arbetstider"
+        ]
+      }
+    },
+    {
+      "title": "Nybyggnad",
+      "text": "Totalentreprenad för nybyggnation.",
+      "icon": "roof",
+      "details": {
+        "summary": "Byggnads AB Calpe utför nybyggnation i form av totalentreprenad i Göteborg med omnejd.",
+        "includes": [
+          "Projektering och planering",
+          "Markarbeten och grund",
+          "Stomme, tak och fasad",
+          "Installationer och invändigt",
+          "Överlämning"
+        ],
+        "priceFactors": [
+          "Byggnadens storlek och utförande",
+          "Markförhållanden",
+          "Tidplan",
+          "Valda material"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Fastighetsservice",
+      "text": "Fastighetsservice, till exempel snöskottning.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Byggnads AB Calpe utför fastighetsservice som snöskottning i Göteborg med omnejd.",
+        "includes": [
+          "Löpande tillsyn",
+          "Snöskottning",
+          "Mindre reparationer"
+        ],
+        "priceFactors": [
+          "Fastighetens storlek",
+          "Hur ofta servicen behövs",
+          "Säsong och väder"
+        ],
+        "rot": false
+      }
+    }
+  ],
+  "usps": [
+    "Byggt sedan 1968",
+    "Miljödiplomerade",
+    "Totalentreprenader för restauranger i Göteborg"
+  ],
+  "about": {
+    "heading": "Byggnadsbolag i Göteborg sedan 1968",
+    "text": [
+      "Byggnads AB Calpe startades 1968 i Göteborg och ligger i dag i Högsbo industriområde.",
+      "Vi har haft hand om totalentreprenaden på flera av Göteborgs restauranger och är miljödiplomerade."
+    ]
+  },
+  "formHint": "T.ex. vad ni vill bygga (till, om, nytt), typ av fastighet och önskad tidpunkt...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJK5jfge_yT0YRWFEXyfIXN14",
+  "theme": "slate",
+  "certifications": [
+    "Miljödiplomerade"
+  ],
+  "assumed": [
+    "Texterna bygger på calpe.se – omformulerade, bekräfta",
+    "Upptagningsområde (Göteborg, Mölndal, Partille, Kungsbacka)",
+    "Adress: Google anger Ingela Gathenhielms gata 7, sajten nämner Högsbo industriområde",
+    "Telefon: sajten anger 031-474412, Google 031-47 11 12 – vilket ska visas?",
+    "Om ni utför ROT-arbeten för privatpersoner (vi har visat det som standard för tillbyggnad/ombyggnad)",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "outdated",
+    "note": "Er nuvarande sajt säger fortfarande \"Vi fyller 50 år\" och har © 2016 i sidfoten.",
+    "schema": false
+  },
+  "searchTerm": "byggfirma"
+}

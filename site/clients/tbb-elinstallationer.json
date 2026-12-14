@@ -1,0 +1,143 @@
+{
+  "rot": true,
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-14",
+  "slug": "tbb-elinstallationer",
+  "trade": "Elektriker",
+  "schemaType": "Electrician",
+  "name": "TBB Elinstallationer",
+  "tagline": "El- och teleinstallatör i Borås – från ritning till färdig installation",
+  "intro": "TBB Elinstallationer i Borås erbjuder en helhetslösning för projektering och installation av el, tele, larm och datanät.",
+  "phone": "033-10 06 66",
+  "email": "info@tbb.se",
+  "address": {
+    "street": "Katrinebergsgatan 23A",
+    "postcode": "504 39",
+    "city": "Borås"
+  },
+  "serviceArea": [
+    "Borås",
+    "Ulricehamn",
+    "Bollebygd",
+    "Mark",
+    "Svenljunga"
+  ],
+  "services": [
+    {
+      "title": "Elinstallation",
+      "text": "Installation av el i bostäder och lokaler.",
+      "icon": "bolt",
+      "details": {
+        "summary": "TBB Elinstallationer utför elinstallationer i bostäder och lokaler i Borås med omnejd.",
+        "includes": [
+          "Projektering och ritningar",
+          "Dragning av kablar",
+          "Montering av uttag, brytare och belysning",
+          "Installation av elcentral",
+          "Kontroll och dokumentation"
+        ],
+        "priceFactors": [
+          "Byggnadens storlek",
+          "Antal uttag och belysningspunkter",
+          "Nybyggnad eller ombyggnad",
+          "Samordning med övriga entreprenörer"
+        ]
+      }
+    },
+    {
+      "title": "Tele & data",
+      "text": "Installation av telefoni och datanät.",
+      "icon": "wrench",
+      "details": {
+        "summary": "TBB Elinstallationer utför installation av tele- och datanät i Borås med omnejd.",
+        "includes": [
+          "Planering av nätverk och kabeldragning",
+          "Dragning av datakabel",
+          "Montering av uttag",
+          "Mätning och dokumentation"
+        ],
+        "priceFactors": [
+          "Antal arbetsplatser eller uttag",
+          "Kabeltyp och utförande",
+          "Befintlig infrastruktur"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Larm",
+      "text": "Installation av larmsystem.",
+      "icon": "shield",
+      "details": {
+        "summary": "TBB Elinstallationer utför installation av larmsystem i Borås med omnejd.",
+        "includes": [
+          "Genomgång av behov",
+          "Placering av detektorer och sirener",
+          "Installation och driftsättning",
+          "Instruktion till användare"
+        ],
+        "priceFactors": [
+          "Byggnadens storlek",
+          "Antal detektorer och zoner",
+          "Typ av larmsystem",
+          "Om larmet ska kopplas till larmcentral"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Projektering",
+      "text": "Ritningar och planering inför elinstallation.",
+      "icon": "house",
+      "details": {
+        "summary": "TBB Elinstallationer utför projektering av el-, tele-, larm- och datanätinstallationer i Borås med omnejd.",
+        "includes": [
+          "Genomgång av behov",
+          "Framtagning av ritningar",
+          "Underlag för installation"
+        ],
+        "priceFactors": [
+          "Projektets storlek och komplexitet",
+          "Antal system som ska samordnas"
+        ],
+        "rot": false
+      }
+    }
+  ],
+  "usps": [
+    "Helhetslösning från ritning till installation",
+    "El, tele, larm och datanät",
+    "Samarbetar med andra företag för fullgod service"
+  ],
+  "about": {
+    "heading": "El- och teleinstallatör i Borås",
+    "text": [
+      "TBB Elinstallationer i Borås AB har som affärsidé att erbjuda ett fullkoncept inom projektering och installation av el, tele, larm och datanät.",
+      "Vi samarbetar med en rad företag för att kunna ge en fullgod service."
+    ]
+  },
+  "formHint": "T.ex. vad som ska installeras (el, tele, larm, data), typ av fastighet och önskad tidpunkt...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJdZolulCnWkYRA7ymWBXixTs",
+  "theme": "forest",
+  "assumed": [
+    "Texterna bygger på tbb.se – omformulerade, bekräfta",
+    "Upptagningsområde (Borås, Ulricehamn, Bollebygd, Mark, Svenljunga)",
+    "Tjänsterna Elinstallation, Larm och Projektering är härledda från affärsidén på sajten",
+    "Grundår, antal anställda och behörigheter visas inte eftersom sajten inte anger dem",
+    "ROT-avdrag visas som standard – gäller det er?",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "outdated",
+    "note": "Er nuvarande sajt har © 2018 i sidfoten och en tom sökbeskrivning, och den saknar strukturerad företagsinformation (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "elektriker"
+}

@@ -1,0 +1,149 @@
+{
+  "rot": true,
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-14",
+  "slug": "masia-elektriska",
+  "trade": "Elektriker",
+  "schemaType": "Electrician",
+  "name": "Masia Elektriska",
+  "tagline": "Elektriker i Surte och Göteborgsområdet – nyproduktion, renovering och solceller",
+  "intro": "Masia Elektriska utför elinstallationer inomhus och utomhus åt både företag och privatpersoner i Göteborgsområdet.",
+  "phone": "076-109 09 47",
+  "email": "info@masiaelektriska.se",
+  "address": {
+    "street": "Grangärdesvägen 3B",
+    "postcode": "445 56",
+    "city": "Surte"
+  },
+  "serviceArea": [
+    "Surte",
+    "Ale",
+    "Göteborg",
+    "Kungälv",
+    "Partille"
+  ],
+  "services": [
+    {
+      "title": "Nyproduktion",
+      "text": "Elinstallation i nya bostadshus och affärslokaler.",
+      "icon": "bolt",
+      "details": {
+        "summary": "Masia Elektriska utför elinstallationer i nyproducerade bostadshus och affärslokaler i Ale med omnejd.",
+        "includes": [
+          "Genomgång av ritningar och önskemål",
+          "Dragning av kablar och installation av central",
+          "Montering av uttag, strömbrytare och belysning",
+          "Kontroll och dokumentation av anläggningen"
+        ],
+        "priceFactors": [
+          "Byggnadens storlek",
+          "Antal uttag och belysningspunkter",
+          "Önskade system (t.ex. larm och data)",
+          "Tidplan och samordning med övriga entreprenörer"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Renovering",
+      "text": "Elarbeten vid renovering av bostäder och lokaler.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Masia Elektriska utför elarbeten vid renovering av bostäder och affärslokaler i Ale med omnejd.",
+        "includes": [
+          "Besiktning av befintlig el",
+          "Byte av gamla uttag och ledningar",
+          "Ny belysning",
+          "Utökning av elcentral vid behov",
+          "Kontroll av utförda arbeten"
+        ],
+        "priceFactors": [
+          "Anläggningens ålder och skick",
+          "Omfattning av renoveringen",
+          "Åtkomst till ledningar",
+          "Om elcentralen behöver bytas"
+        ],
+        "good": [
+          "Äldre elinstallationer kan behöva bytas ut vid en större renovering."
+        ]
+      }
+    },
+    {
+      "title": "Utbyggnation",
+      "text": "El till tillbyggnader, garage och andra utbyggnader.",
+      "icon": "house",
+      "details": {
+        "summary": "Masia Elektriska utför elinstallationer vid utbyggnader och tillbyggnader i Ale med omnejd.",
+        "includes": [
+          "Planering av ny elinstallation",
+          "Förlängning av befintliga grupper",
+          "Nya uttag och belysning",
+          "Kontroll av elcentralens kapacitet"
+        ],
+        "priceFactors": [
+          "Utbyggnadens storlek",
+          "Avstånd till elcentralen",
+          "Behov av ny säkringsgrupp"
+        ]
+      }
+    },
+    {
+      "title": "Solceller & elbilsladdning",
+      "text": "Installation av solcellsanläggning och laddbox för elbil.",
+      "icon": "shield",
+      "details": {
+        "summary": "Masia Elektriska utför installation av solcellsanläggningar och laddboxar för elbil i Ale med omnejd.",
+        "includes": [
+          "Genomgång av behov och förutsättningar",
+          "Installation av laddbox eller solceller",
+          "Anslutning till elcentral",
+          "Genomgång av hur systemet används"
+        ],
+        "priceFactors": [
+          "Typ och storlek på anläggningen",
+          "Avstånd till elcentralen",
+          "Husets elsystem och säkringsstorlek",
+          "Om nätägaren ska anmälas"
+        ],
+        "good": [
+          "Laddbox och solceller ska installeras av behörig elinstallatör."
+        ]
+      }
+    }
+  ],
+  "usps": [
+    "Både företag och privatpersoner",
+    "Inomhus- och utomhusinstallationer",
+    "Elfirma i Surte"
+  ],
+  "about": {
+    "heading": "Elektriker i Surte",
+    "text": [
+      "Masia Elektriska AB är en elfirma med erfarna elektriker i Göteborgsområdet. Noggrannhet och säkra lösningar är viktigt för oss.",
+      "Vi arbetar för både företagskunder och privatpersoner."
+    ]
+  },
+  "formHint": "T.ex. vad som ska göras (elinstallation, renovering, laddbox), typ av fastighet och önskad tidpunkt...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJZWO4mir1T0YRLKiLDxt-jQg",
+  "theme": "charcoal",
+  "assumed": [
+    "Texterna bygger på masiaelektriska.se – omformulerade, bekräfta",
+    "Upptagningsområde (Surte, Ale, Göteborg, Kungälv, Partille)",
+    "Grundår, antal anställda och behörigheter visas inte eftersom sajten inte anger dem",
+    "Telefonnummer: sajten anger även 0760-07 81 12",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt har bara \"START\" som sidtitel och saknar både sökbeskrivning och strukturerad företagsinformation (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "elektriker"
+}

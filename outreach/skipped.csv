@@ -62,3 +62,6 @@ date,company,domain,place_id,reason
 2026-12-11,Ella Rör AB,ellaror.se,ChIJa71_nJGjWkYRRQstoFRPe9k,site not viewable (database error)
 2026-12-11,AWS Elservice AB,awselservice.se,ChIJrdHePdxfRUYRbDcoXcZEHpw,AB status unverified
 2026-12-11,Lönns Elaffär,lonnsel.se,ChIJ_x1XbrfzT0YRvMs0MJ2tocQ,mainly a shop; skipped
+2026-12-14,LerumByggService AB,lerumbyggservice.se,,site has almost no content to base a preview on; skipped
+2026-12-14,K-B Rör AB,kbror.se,,site not verifiable (bot-challenge page); skipped
+2026-12-14,Hemnära Måleri & Snickeri AB,hemnara.nu,,site not verifiable (bot-challenge page); skipped
