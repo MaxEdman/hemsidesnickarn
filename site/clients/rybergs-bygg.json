@@ -1,0 +1,158 @@
+{
+  "rot": true,
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-15",
+  "slug": "rybergs-bygg",
+  "trade": "Byggfirma",
+  "schemaType": "GeneralContractor",
+  "name": "Rybergs Bygg",
+  "tagline": "Bygg och interiör i Borås och Sjuhärad – nybyggnation, renovering, våtrum och finsnickeri",
+  "intro": "Vi tar oss an projekt litet som stort. Vi erbjuder helhetslösningar med kompetens inom nybyggnation, renovering, våtrum och finsnickeri, och arbetar med skickliga underentreprenörer.",
+  "phone": "070-361 29 28",
+  "email": "Steve@rybergs-bygg.se",
+  "orgNr": "559102-6504",
+  "founded": 2014,
+  "address": {
+    "street": "Björkhemsgatan 38",
+    "postcode": "506 46",
+    "city": "Borås"
+  },
+  "serviceArea": [
+    "Borås",
+    "Sjuhärad",
+    "Ulricehamn",
+    "Svenljunga",
+    "Bollebygd"
+  ],
+  "services": [
+    {
+      "title": "Nybyggnation",
+      "text": "Nybyggda hus, tillbyggnader och altaner.",
+      "icon": "house",
+      "details": {
+        "summary": "Rybergs Bygg bygger nytt och bygger till i Borås med omnejd, från grund till färdigt resultat. Med en entreprenör som samordnar arbetet får du en tydlig kontaktperson genom hela projektet.",
+        "includes": [
+          "Genomgång av ritningar och önskemål",
+          "Samordning av underentreprenörer",
+          "Stomme, tak och fasad",
+          "Invändiga arbeten",
+          "Slutbesiktning och överlämning"
+        ],
+        "good": [
+          "Nybyggnation och större tillbyggnader kräver oftast bygglov eller anmälan – fråga kommunen i god tid."
+        ],
+        "priceFactors": [
+          "Byggnadens storlek och utformning",
+          "Markförhållanden och grundläggning",
+          "Materialval och standard",
+          "Tidplan"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Renovering",
+      "text": "Kök, badrum och ombyggnad.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Rybergs Bygg renoverar kök, badrum och hela bostäder i Borås och Sjuhärad. Privatpersoner kan använda ROT-avdrag på arbetskostnaden.",
+        "includes": [
+          "Platsbesök och genomgång av önskemål",
+          "Rivning och förberedelse",
+          "Bygg-, el- och rörarbeten via samordnade yrkesgrupper",
+          "Ytskikt och snickeri",
+          "Städning och överlämning"
+        ],
+        "good": [
+          "ROT-avdraget är 30 % av arbetskostnaden för arbete som utförs i bostaden."
+        ],
+        "priceFactors": [
+          "Ytans storlek",
+          "Omfattning på rivning och ombyggnad",
+          "Materialval",
+          "Skick på befintliga installationer"
+        ]
+      }
+    },
+    {
+      "title": "Våtrum",
+      "text": "Badrum och våtutrymmen.",
+      "icon": "drop",
+      "details": {
+        "summary": "Rybergs Bygg bygger och renoverar våtrum i Borås med omnejd och är enligt sin sajt certifierade för våtrum. Tätskikt och golvbrunnar är det som avgör om ett badrum håller över tid.",
+        "includes": [
+          "Rivning av gammalt våtrum",
+          "Underlag och tätskikt",
+          "Golvbrunn och golvvärme",
+          "Kakel och klinker",
+          "Inredning och slutbesiktning"
+        ],
+        "good": [
+          "Ett badrum bör alltid byggas enligt branschregler för våtrum."
+        ],
+        "priceFactors": [
+          "Rummets storlek",
+          "Skick på golv och väggar",
+          "Val av kakel och inredning",
+          "Behov av rör- och elarbeten"
+        ]
+      }
+    },
+    {
+      "title": "Finsnickeri",
+      "text": "Snickeriarbeten och inredning.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Rybergs Bygg utför finsnickeri och inredningssnickeri i Borås och Sjuhärad. Måttanpassad inredning ger bättre utnyttjande av ytan än standardlösningar.",
+        "includes": [
+          "Måttagning på plats",
+          "Luckor, hyllor och garderober",
+          "Lister och dörrar",
+          "Trappor och inredningsdetaljer",
+          "Montering och finjustering"
+        ],
+        "priceFactors": [
+          "Materialval",
+          "Antal och storlek på detaljer",
+          "Grad av måttanpassning",
+          "Ytbehandling"
+        ]
+      }
+    }
+  ],
+  "usps": [
+    "Certifierade för våtrum (enligt egen uppgift)",
+    "Arbetar med ROT-avdrag",
+    "Verksamma i Sjuhärad sedan 2014"
+  ],
+  "about": {
+    "heading": "Byggfirma i Borås",
+    "text": [
+      "Rybergs Bygg har sedan slutet av 2014 arbetat med små och stora projekt i Sjuhärad med omnejd.",
+      "Kundens behov och önskemål står i fokus, och vi sköter projektet från idé till färdig produkt."
+    ]
+  },
+  "formHint": "T.ex. vad du vill bygga eller renovera, ort och önskad tidpunkt...",
+  "hours": "Mån–fre 07–16",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJnXIcIdWgWkYRu1VADPlcxTc",
+  "theme": "charcoal",
+  "assumed": [
+    "Texterna bygger på rybergs-bygg.se – omformulerade, bekräfta",
+    "Upptagningsområde (Borås, Sjuhärad, Ulricehamn, Svenljunga, Bollebygd)",
+    "Certifiering för våtrum – vilken?",
+    "Vilka tjänster som är aktuella utöver de fyra på sajten",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "outdated",
+    "note": "Er nuvarande sajt har © 2012 i sidfoten."
+  },
+  "searchTerm": "byggfirma"
+}

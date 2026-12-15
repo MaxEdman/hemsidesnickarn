@@ -1,0 +1,151 @@
+{
+  "rot": true,
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-15",
+  "slug": "sjostroms-el",
+  "trade": "Elektriker",
+  "schemaType": "Electrician",
+  "name": "Sjöströms El",
+  "tagline": "Elektriker i Borås och Göteborg – elinstallation, renovering och belysning",
+  "intro": "Vi utför elinstallationer och det mesta inom el i samtliga miljöer och byggnader, både åt privatpersoner och företag. Vi strävar efter ett personligt elföretag med kunden i fokus.",
+  "phone": "033-10 04 10",
+  "email": "sjostromsel@live.se",
+  "address": {
+    "street": "Kompassgatan 15A",
+    "postcode": "506 49",
+    "city": "Borås"
+  },
+  "serviceArea": [
+    "Borås",
+    "Göteborg",
+    "Ulricehamn",
+    "Mark",
+    "Bollebygd"
+  ],
+  "services": [
+    {
+      "title": "Elinstallation",
+      "text": "Installationer i bostäder, lokaler och företag.",
+      "icon": "bolt",
+      "details": {
+        "summary": "Sjöströms El utför elinstallationer i Borås och Göteborg åt både privatpersoner och företag. Elarbeten får bara utföras av behöriga, och en korrekt gjord installation är grunden för elsäkerheten.",
+        "includes": [
+          "Genomgång av behov och befintlig anläggning",
+          "Dragning av kablar och montering av uttag",
+          "Gruppcentral och jordfelsbrytare",
+          "Provning och kontroll",
+          "Dokumentation av utfört arbete"
+        ],
+        "priceFactors": [
+          "Anläggningens storlek",
+          "Antal uttag, belysningspunkter och grupper",
+          "Om befintlig installation ska bytas",
+          "Åtkomst och byggnadstyp"
+        ]
+      }
+    },
+    {
+      "title": "Renovering",
+      "text": "El vid renovering och ombyggnad.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Sjöströms El hjälper till med elen vid renovering i Borås och Göteborg. Planera elen i god tid – det är billigare att dra rätt från början än att bygga om efteråt.",
+        "includes": [
+          "Planering av uttag och belysning",
+          "Flytt och komplettering av befintlig el",
+          "Elarbeten i kök och badrum",
+          "Anpassning efter övriga yrkesgrupper",
+          "Slutkontroll"
+        ],
+        "good": [
+          "ROT-avdrag kan gälla elarbeten i bostaden för privatpersoner."
+        ],
+        "priceFactors": [
+          "Renoveringens omfattning",
+          "Antal rum",
+          "Skicket på befintliga ledningar",
+          "Tidplan i förhållande till övriga arbeten"
+        ]
+      }
+    },
+    {
+      "title": "Belysning",
+      "text": "Belysnings- och dekorationsbelysning.",
+      "icon": "bolt",
+      "details": {
+        "summary": "Sjöströms El installerar belysning och dekorationsbelysning i Borås och Göteborg. Rätt belysning ger både bättre funktion och bättre stämning i ett rum.",
+        "includes": [
+          "Planering av belysningspunkter",
+          "Montering av armaturer och spotlights",
+          "Dimrar och styrning",
+          "Utebelysning",
+          "Funktionstest"
+        ],
+        "priceFactors": [
+          "Antal armaturer",
+          "Typ av belysning och styrning",
+          "Takkonstruktion och åtkomst",
+          "Om nya ledningar ska dras"
+        ]
+      }
+    },
+    {
+      "title": "Elrådgivning & service",
+      "text": "Rådgivning och serviceuppdrag.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Sjöströms El ger elrådgivning och utför serviceuppdrag i Borås och Göteborg. Vid elfel eller osäkerhet om anläggningen är det alltid bäst att kontakta en behörig elektriker.",
+        "includes": [
+          "Rådgivning om elsäkerhet",
+          "Felsökning",
+          "Byte av uttag och brytare",
+          "Åtgärder efter besiktning",
+          "Service på befintlig anläggning"
+        ],
+        "good": [
+          "Ett jordfelsbrytarbyte eller en säkring som utlöser ofta är tecken på att anläggningen bör ses över."
+        ],
+        "priceFactors": [
+          "Felets art och svårighetsgrad",
+          "Tidsåtgång",
+          "Material som behöver bytas",
+          "Om akut hjälp behövs"
+        ]
+      }
+    }
+  ],
+  "usps": [
+    "Elektriker i Borås och Göteborg",
+    "Privatpersoner och företag",
+    "Kvalitets- och miljöpolicy"
+  ],
+  "about": {
+    "heading": "Elektriker i Borås",
+    "text": [
+      "Sjöströms El är ett elföretag i Borås som arbetar främst med elinstallationer i Borås och Göteborg.",
+      "Målsättningen är ett personligt elföretag med kunden i fokus och en hög servicenivå."
+    ]
+  },
+  "formHint": "T.ex. vad som ska göras (installation, felsökning, belysning), typ av fastighet och önskad tidpunkt...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJAQAAwLQOUEYRVDk-AE4iFZM",
+  "theme": "terracotta",
+  "assumed": [
+    "Texterna bygger på sjostromsel.se – omformulerade, bekräfta",
+    "Upptagningsområde (Borås, Göteborg, Ulricehamn, Mark, Bollebygd)",
+    "Grundår och antal anställda visas inte eftersom sajten inte anger dem",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "outdated",
+    "note": "Er nuvarande sajt har © 2016 i sidfoten och saknar strukturerad företagsinformation (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "elektriker"
+}

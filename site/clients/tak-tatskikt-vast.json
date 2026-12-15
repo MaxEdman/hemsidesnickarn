@@ -1,0 +1,207 @@
+{
+  "rot": true,
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-15",
+  "slug": "tak-tatskikt-vast",
+  "trade": "Takläggare",
+  "schemaType": "RoofingContractor",
+  "name": "Tak & Tätskikt Väst",
+  "tagline": "Papptak, takduk och takservice i Sjuntorp och Ale – med 15 års garanti",
+  "intro": "Vi hjälper dig med reparationer, underhåll, nyläggning och omläggning av tak. Vi arbetar främst med papptak och takduk och utför isolering av tak. Inga projekt är för stora eller små.",
+  "phone": "076-347 78 99",
+  "email": "hej@ttv-ab.se",
+  "orgNr": "559147-2807",
+  "founded": 2018,
+  "address": {
+    "street": "Rönnvägen 22",
+    "postcode": "461 77",
+    "city": "Sjuntorp"
+  },
+  "serviceArea": [
+    "Sjuntorp",
+    "Ale",
+    "Trollhättan",
+    "Lerum",
+    "Göteborg"
+  ],
+  "services": [
+    {
+      "title": "Nyläggning & omläggning av tak",
+      "text": "Papptak och takduk – nytt eller omlagt.",
+      "icon": "roof",
+      "details": {
+        "summary": "Tak & Tätskikt Väst lägger nya och lägger om papptak och takduk i Sjuntorp med omnejd. Rätt utfört ger ett tätt tak som skyddar byggnaden i decennier.",
+        "includes": [
+          "Besiktning av befintligt tak",
+          "Rivning av gammalt takmaterial vid behov",
+          "Kontroll och byte av skadat underlag",
+          "Papp eller takduk med täta skarvar",
+          "Anslutningar mot skorstenar, genomföringar och kanter",
+          "Bortforsling av rivningsmaterial"
+        ],
+        "good": [
+          "Bästa tid för takarbeten är vår till höst, men akuta läckor åtgärdas året runt."
+        ],
+        "faq": [
+          {
+            "q": "Hur länge håller ett papptak?",
+            "a": "Ett korrekt lagt papptak håller normalt flera decennier. Tak & Tätskikt Väst lämnar enligt egen uppgift 15 års garanti på material och utfört arbete."
+          }
+        ],
+        "priceFactors": [
+          "Takets yta och lutning",
+          "Valet mellan papp och takduk",
+          "Om gammalt material ska rivas",
+          "Underlagets skick"
+        ]
+      }
+    },
+    {
+      "title": "Isolering & tilläggsisolering",
+      "text": "Bättre isolerade tak som sänker energiförbrukningen.",
+      "icon": "shield",
+      "details": {
+        "summary": "Tak & Tätskikt Väst isolerar och tilläggsisolerar tak i Sjuntorp och Ale. Ett välisolerat tak minskar värmeförlusterna och ger ett jämnare inomhusklimat.",
+        "includes": [
+          "Bedömning av befintlig isolering",
+          "Rätt isoleringstyp för taktypen",
+          "Åtgärder mot köldbryggor",
+          "Tätt och väl avslutat skikt",
+          "Anslutning till övrig takkonstruktion"
+        ],
+        "priceFactors": [
+          "Takets yta",
+          "Önskad isoleringstjocklek",
+          "Taktyp och åtkomlighet",
+          "Om takläggning görs samtidigt"
+        ]
+      }
+    },
+    {
+      "title": "Gröna tak & sedumtak",
+      "text": "Gröna tak som tar hand om dagvatten.",
+      "icon": "house",
+      "details": {
+        "summary": "Tak & Tätskikt Väst anlägger gröna tak och sedumtak i Sjuntorp med omnejd. Ett sedumtak ligger ovanpå ett tätskikt och tar hand om en del av regnvattnet.",
+        "includes": [
+          "Kontroll av takets bärighet",
+          "Tätskikt och rotskydd",
+          "Dränerande skikt",
+          "Sedummatta eller sedum i växtbädd",
+          "Avslut mot kanter och avvattning"
+        ],
+        "good": [
+          "Ett sedumtak behöver regelbunden tillsyn, särskilt de första åren."
+        ],
+        "priceFactors": [
+          "Takets yta och lutning",
+          "Takets bärighet",
+          "Val av växtunderlag",
+          "Åtkomst för material"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Taksäkerhet",
+      "text": "Takstegar, snörasskydd och fallskydd.",
+      "icon": "shield",
+      "details": {
+        "summary": "Tak & Tätskikt Väst monterar och ser över taksäkerhet på tak i Sjuntorp och Ale. Säkerhetsutrustning gör att skötsel och service på taket kan göras på ett säkrare sätt.",
+        "includes": [
+          "Genomgång av takets säkerhetsutrustning",
+          "Montering av takstegar och gångbryggor",
+          "Snörasskydd",
+          "Fästpunkter för fallskydd",
+          "Dokumentation av utfört arbete"
+        ],
+        "priceFactors": [
+          "Takets utformning och höjd",
+          "Antal meter och fästpunkter",
+          "Taktyp",
+          "Om befintlig utrustning kan återanvändas"
+        ]
+      }
+    },
+    {
+      "title": "Läckagesökning & reparation",
+      "text": "Hjälp när taket läcker.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Tak & Tätskikt Väst söker läckage och reparerar tak i Sjuntorp med omnejd. Att hitta rätt orsak är första steget – ofta är skadan långt från där vattnet syns inne.",
+        "includes": [
+          "Besiktning inifrån och utifrån",
+          "Läckagesökning",
+          "Tillfällig tätning vid akut läcka",
+          "Reparation av papp, duk eller anslutningar",
+          "Förslag på åtgärd om större skada hittas"
+        ],
+        "good": [
+          "Ju tidigare en läcka åtgärdas, desto mindre risk för fuktskador i konstruktionen."
+        ],
+        "priceFactors": [
+          "Skadans omfattning",
+          "Takets skick och typ",
+          "Åtkomst till taket",
+          "Om underlag behöver bytas"
+        ]
+      }
+    },
+    {
+      "title": "Underhåll, service & snöskottning",
+      "text": "Översyn och snöskottning av tak.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Tak & Tätskikt Väst utför underhåll, service och översyn samt snöskottning av tak i Sjuntorp och Ale. Regelbunden tillsyn fångar små skador innan de blir stora.",
+        "includes": [
+          "Översyn av takytan",
+          "Rensning av brunnar och hängrännor",
+          "Kontroll av anslutningar och skarvar",
+          "Mindre reparationer",
+          "Snöskottning av tak vid behov"
+        ],
+        "priceFactors": [
+          "Takets storlek och typ",
+          "Åtkomst och höjd",
+          "Omfattning på översynen",
+          "Snömängd vid snöskottning"
+        ],
+        "rot": false
+      }
+    }
+  ],
+  "usps": [
+    "15 års garanti på material och utfört arbete (enligt egen uppgift)",
+    "Godkänd för ROT",
+    "Innehar F-skatt"
+  ],
+  "about": {
+    "heading": "Takentreprenör i Sjuntorp",
+    "text": [
+      "Tak & Tätskikt Väst startades 2018 av Anders Myrén, utbildad takläggare som har arbetat i branschen sedan början av 2000-talet.",
+      "Vi arbetar främst med papptak och takduk och använder typgodkända kvalitetsprodukter."
+    ]
+  },
+  "formHint": "T.ex. typ av tak, ungefärlig yta och vad som behöver göras...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJER2VpdY_RUYRz97fxp9JwRU",
+  "theme": "forest",
+  "assumed": [
+    "Texterna bygger på ttv.one – omformulerade, bekräfta",
+    "Upptagningsområde (Sjuntorp, Ale, Trollhättan, Lerum, Göteborg)",
+    "15 års garanti är hämtad från er egen sajt – bekräfta villkoren",
+    "Telefonnummer (076-347 78 99 enligt Google, 0763 477 899 på sajten)",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "outdated",
+    "note": "Er nuvarande sajt har © 2021 i sidfoten och startsidan saknar en sökbeskrivning (meta description)."
+  },
+  "searchTerm": "takläggare"
+}

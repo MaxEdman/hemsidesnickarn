@@ -1,0 +1,171 @@
+{
+  "rot": false,
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-15",
+  "slug": "brodernabrader",
+  "trade": "Byggföretag",
+  "schemaType": "GeneralContractor",
+  "name": "Bröderna Bräder Bygg",
+  "tagline": "Byggnadsarbeten med kvalitet i Lindome och Göteborgsregionen",
+  "intro": "Ett väletablerat byggföretag som startades 1996 av bröderna Mats och Ulf Wetterlundh. Vi utför uppdrag åt företag, entreprenörer och privatpersoner och tar totalansvar för hela byggprocessen.",
+  "phone": "031-93 32 90",
+  "email": "info@brodernabrader.se",
+  "founded": 1996,
+  "address": {
+    "street": "Heljesvägen 6",
+    "postcode": "437 36",
+    "city": "Lindome"
+  },
+  "serviceArea": [
+    "Lindome",
+    "Mölndal",
+    "Göteborg",
+    "Kungsbacka",
+    "Härryda"
+  ],
+  "services": [
+    {
+      "title": "Ny-, om- och tillbyggnader",
+      "text": "Byggnation från grund till färdigt.",
+      "icon": "house",
+      "details": {
+        "summary": "Bröderna Bräder Bygg utför ny-, om- och tillbyggnader i Lindome och Göteborgsregionen. Genom att samarbeta med utvalda underleverantörer kan företaget ta totalansvar för hela byggprocessen.",
+        "includes": [
+          "Planering och samordning",
+          "Stomme, tak och fasad",
+          "Invändiga arbeten",
+          "Samordning av underentreprenörer",
+          "Slutbesiktning"
+        ],
+        "good": [
+          "Större ombyggnader kräver ofta bygglov eller anmälan."
+        ],
+        "priceFactors": [
+          "Byggnadens storlek",
+          "Utformning och materialval",
+          "Markförhållanden",
+          "Tidplan"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Lokal- och kontorsanpassningar",
+      "text": "Anpassning av lokaler efter verksamheten.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Bröderna Bräder Bygg anpassar lokaler och kontor i Göteborgsregionen efter verksamhetens behov. En väl planerad ombyggnad minimerar störningen för den som verkar i lokalen.",
+        "includes": [
+          "Genomgång av behov",
+          "Nya väggar och ytskikt",
+          "Anpassning av installationer",
+          "Tidplan som tar hänsyn till verksamheten",
+          "Slutbesiktning"
+        ],
+        "priceFactors": [
+          "Lokalens yta",
+          "Omfattning på ombyggnaden",
+          "Krav på ljud, brand och ventilation",
+          "Tidplan"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Badrumsrenoveringar & stambyten",
+      "text": "Badrum och stambyten i bostäder.",
+      "icon": "drop",
+      "details": {
+        "summary": "Bröderna Bräder Bygg renoverar badrum och byter stammar i Lindome och Göteborgsregionen. Ett stambyte i flerbostadshus kräver noggrann planering med boende.",
+        "includes": [
+          "Rivning och sanering",
+          "Rör- och tätskiktsarbeten",
+          "Kakel och klinker",
+          "Återställning av ytskikt",
+          "Besiktning"
+        ],
+        "priceFactors": [
+          "Antal lägenheter eller badrum",
+          "Skick på befintliga rör",
+          "Materialval",
+          "Tidplan och tillgänglighet"
+        ]
+      }
+    },
+    {
+      "title": "Sanering av fukt, mögel och radon",
+      "text": "Åtgärder vid fukt-, mögel- och radonproblem.",
+      "icon": "shield",
+      "details": {
+        "summary": "Bröderna Bräder Bygg sanerar fukt, mögel och radon i byggnader i Göteborgsregionen. Orsaken till problemet behöver hittas och åtgärdas för att skadan inte ska återkomma.",
+        "includes": [
+          "Utredning av orsak",
+          "Sanering av skadat material",
+          "Åtgärd av orsaken",
+          "Torkning",
+          "Efterkontroll"
+        ],
+        "priceFactors": [
+          "Skadans omfattning",
+          "Byggnadens konstruktion",
+          "Metod för åtgärd",
+          "Behov av mätning före och efter"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Fastighetsservice",
+      "text": "Reparation och underhåll av fastigheter.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Bröderna Bräder Bygg utför reparation, underhåll och fastighetsservice i Lindome och Göteborgsregionen. Löpande underhåll håller byggnader i gott skick och förebygger större skador.",
+        "includes": [
+          "Reparationer och underhåll",
+          "Felanmälan och jour efter överenskommelse",
+          "Mindre ombyggnader",
+          "Åtgärder efter besiktning"
+        ],
+        "priceFactors": [
+          "Fastighetens storlek och skick",
+          "Omfattning på uppdraget",
+          "Avtalsform",
+          "Åtkomst"
+        ]
+      }
+    }
+  ],
+  "usps": [
+    "Verksamma sedan 1996",
+    "ISO 9001, 14001 och 45001 (enligt egen uppgift)",
+    "Totalansvar för byggprocessen"
+  ],
+  "about": {
+    "heading": "Byggföretag i Lindome",
+    "text": [
+      "Bröderna Bräder Bygg startades 1996 av bröderna Mats och Ulf Wetterlundh och har ungefär 40 anställda.",
+      "Verksamheten bedrivs i Lindome med uppdrag i hela Göteborgsregionen åt företag, entreprenörer och privatpersoner."
+    ]
+  },
+  "formHint": "T.ex. typ av projekt, ort och önskad tidpunkt...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ4Ug9O6XvT0YRkfAdeW3g4aU",
+  "theme": "slate",
+  "assumed": [
+    "Texterna bygger på brodernabrader.se – omformulerade, bekräfta",
+    "Upptagningsområde (Lindome, Mölndal, Göteborg, Kungsbacka, Härryda)",
+    "Antal anställda (ca 40) och ISO-certifieringar är hämtade från er egen sajt",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "outdated",
+    "note": "Er nuvarande sajt har © 2019 i sidfoten."
+  },
+  "searchTerm": "byggföretag"
+}

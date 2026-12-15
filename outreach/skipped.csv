@@ -65,3 +65,6 @@ date,company,domain,place_id,reason
 2026-12-14,LerumByggService AB,lerumbyggservice.se,,site has almost no content to base a preview on; skipped
 2026-12-14,K-B Rör AB,kbror.se,,site not verifiable (bot-challenge page); skipped
 2026-12-14,Hemnära Måleri & Snickeri AB,hemnara.nu,,site not verifiable (bot-challenge page); skipped
+2026-12-15,Adex Interiör & Snickeri,adexsnickeri.se,ChIJjzx9FCr0T0YRxP0JbFQm8nM,https fungerar – 'no HTTPS' stämde inte; no honest pitch after re-check
+2026-12-15,KN Tak & Tätskikt AB,kntak.se,,© 2018 tillhör annat företagsnamn i sidfoten – oklar observation
+2026-12-15,Byggtjänst i Partille AB,byggtjanst.one,,"https fungerar, © 2026 – no honest pitch after re-check"

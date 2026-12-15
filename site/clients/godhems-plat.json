@@ -1,0 +1,128 @@
+{
+  "rot": false,
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-15",
+  "slug": "godhems-plat",
+  "trade": "Plåtslagare",
+  "schemaType": "RoofingContractor",
+  "name": "Godhems Plåt",
+  "tagline": "Byggnadsplåtslageri i Landvetter, Göteborg och Alingsås – med 10 års garanti",
+  "intro": "Vi gör alla arbeten inom byggnadsplåtslageri. Vi vänder oss till både stora och små byggherrar samt privatpersoner, och utför uppdragen med precision och enligt tidsplan till offererat fast pris.",
+  "phone": "031-26 37 41",
+  "email": "info@godhemsplat.se",
+  "address": {
+    "street": "Fläskebovägen 1",
+    "postcode": "438 91",
+    "city": "Landvetter"
+  },
+  "serviceArea": [
+    "Landvetter",
+    "Göteborg",
+    "Mölndal",
+    "Alingsås",
+    "Härryda"
+  ],
+  "services": [
+    {
+      "title": "Byggnadsplåt",
+      "text": "Bandtäckning, rännor, stuprör och plåtdetaljer.",
+      "icon": "roof",
+      "details": {
+        "summary": "Godhems Plåt utför byggnadsplåtslageri i Landvetter, Göteborg och Alingsås: bandtäckningar, korrigerad plåt, fönsterinfattningar, hängrännor, stuprör, skorstenar och huvar.",
+        "includes": [
+          "Bandtäckning och korrigerad plåt",
+          "Fönsterinfattningar och fönsterbleck",
+          "Hängrännor och stuprör",
+          "Skorstensinklädnad och huvar",
+          "Diverse listarbeten"
+        ],
+        "good": [
+          "Plåt är ett underhållsvänligt material som tål väder och vind när det är rätt monterat."
+        ],
+        "priceFactors": [
+          "Objektets storlek och höjd",
+          "Plåttyp och kulör",
+          "Antal detaljer och komplexitet",
+          "Åtkomst och ställningsbehov"
+        ]
+      }
+    },
+    {
+      "title": "Legotillverkning",
+      "text": "Skräddarsydda plåtlister och detaljer.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Godhems Plåt tillverkar plåtlister och detaljer efter önskemål med en modern maskinpark. Legotillverkning passar när standardprofiler inte räcker.",
+        "includes": [
+          "Tillverkning efter mått och ritning",
+          "Flera olika materialtyper",
+          "Små och stora serier",
+          "Leverans eller upphämtning"
+        ],
+        "priceFactors": [
+          "Material och tjocklek",
+          "Antal och längd",
+          "Komplexitet i profilen",
+          "Leveranstid"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Service",
+      "text": "Reparationer och mindre uppdrag på löpande räkning.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Godhems Plåt utför enklare jobb på löpande räkning med servicebilar, till exempel snöskottning, takstädning och reparationsarbeten.",
+        "includes": [
+          "Snöskottning",
+          "Takstädning",
+          "Reparationer av plåtdetaljer",
+          "Mindre projekt"
+        ],
+        "good": [
+          "Snöskottning och takstädning förebygger skador på tak och hängrännor."
+        ],
+        "priceFactors": [
+          "Tidsåtgång",
+          "Åtkomst till taket",
+          "Material som behövs",
+          "Brådska"
+        ]
+      }
+    }
+  ],
+  "usps": [
+    "10 års garanti (enligt egen uppgift)",
+    "Auktoriserade genom Plåt & Ventföretagen",
+    "ID06 och miljödiplomerade"
+  ],
+  "about": {
+    "heading": "Plåtslageri i Landvetter",
+    "text": [
+      "Godhems Plåt är ett auktoriserat företag i byggbranschen med huvudkontor och verkstad i Landvetter och kontor och verkstad i Alingsås.",
+      "Företaget har ungefär 20 anställda och är miljödiplomerat genom Svensk Miljöbas."
+    ]
+  },
+  "formHint": "T.ex. typ av plåtarbete, ort och önskad tidpunkt...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJAQAAABXyT0YROjMq3v1YAp0",
+  "theme": "navy",
+  "assumed": [
+    "Texterna bygger på godhemsplat.se – omformulerade, bekräfta",
+    "Upptagningsområde (Landvetter, Göteborg, Mölndal, Alingsås, Härryda)",
+    "10 års garanti och certifieringar är hämtade från er egen sajt – bekräfta",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "outdated",
+    "note": "Er nuvarande sajt har © 2017 i sidfoten och startsidan saknar en huvudrubrik (h1)."
+  },
+  "searchTerm": "plåtslagare"
+}
