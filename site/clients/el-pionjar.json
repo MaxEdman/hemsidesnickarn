@@ -1,0 +1,147 @@
+{
+  "rot": true,
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-16",
+  "slug": "el-pionjar",
+  "trade": "Elektriker",
+  "schemaType": "Electrician",
+  "name": "El Pionjär AB",
+  "tagline": "Elinstallation, bredband och golvvärme i Älvängen",
+  "intro": "El Pionjär AB i Älvängen är ett elinstallationsföretag med över 20 års branscherfarenhet enligt sajten. Företaget utför elinstallation, bredbandsinstallation, golvvärme och solpaneler.",
+  "phone": "0760-15 40 30",
+  "email": "info@elpionjar.se",
+  "address": {
+    "street": "Göteborgsvägen 68",
+    "postcode": "446 32",
+    "city": "Älvängen"
+  },
+  "orgNr": "559440-3767",
+  "serviceArea": [
+    "Älvängen",
+    "Ale",
+    "Alingsås",
+    "Göteborg"
+  ],
+  "services": [
+    {
+      "title": "Elinstallation",
+      "text": "Säkra elinstallationer: ny eldragning, renovering av elsystem och reparationer.",
+      "icon": "bolt",
+      "details": {
+        "summary": "El Pionjär utför säkra elinstallationer: ny eldragning, renovering av elsystem och reparationer i Älvängen med omnejd. Kontakta El Pionjär för en bedömning av just ert behov.",
+        "includes": [
+          "Genomgång av önskemål",
+          "Ny eldragning",
+          "Renovering av elsystem",
+          "Reparationer",
+          "Kontroll av utfört arbete"
+        ],
+        "priceFactors": [
+          "Typ av installation",
+          "Antal uttag och belysningspunkter",
+          "Fastighetens skick",
+          "Åtkomst till kabelvägar"
+        ]
+      }
+    },
+    {
+      "title": "Bredbandsinstallation",
+      "text": "Installation av bredband och nätverk.",
+      "icon": "wrench",
+      "details": {
+        "summary": "El Pionjär utför installation av bredband och nätverk i Älvängen med omnejd. Kontakta El Pionjär för en bedömning av just ert behov.",
+        "includes": [
+          "Genomgång av behov",
+          "Dragning av nätverkskablar",
+          "Montering av uttag",
+          "Test av anslutning"
+        ],
+        "priceFactors": [
+          "Antal uttag",
+          "Kabeldragning",
+          "Fastighetens skick"
+        ]
+      }
+    },
+    {
+      "title": "Golvvärme",
+      "text": "Installation av golvvärme.",
+      "icon": "drop",
+      "details": {
+        "summary": "El Pionjär utför installation av golvvärme i Älvängen med omnejd. Kontakta El Pionjär för en bedömning av just ert behov.",
+        "includes": [
+          "Genomgång av rum och behov",
+          "Installation av golvvärme",
+          "Inkoppling mot el",
+          "Test av systemet"
+        ],
+        "priceFactors": [
+          "Rummets storlek",
+          "Typ av golv",
+          "Om golvet ska rivas",
+          "Termostat och styrning"
+        ]
+      }
+    },
+    {
+      "title": "Solpaneler",
+      "text": "Solpaneler från design till installation.",
+      "icon": "house",
+      "details": {
+        "summary": "El Pionjär utför solpaneler från design till installation i Älvängen med omnejd. Kontakta El Pionjär för en bedömning av just ert behov.",
+        "includes": [
+          "Genomgång av tak och elsystem",
+          "Förslag på anläggning",
+          "Montering av paneler",
+          "Inkoppling mot elsystemet"
+        ],
+        "priceFactors": [
+          "Anläggningens storlek",
+          "Takets typ och skick",
+          "Elsystemets förutsättningar",
+          "Eventuell batterilagring"
+        ],
+        "good": [
+          "Kontrollera nätägarens regler för anslutning av solceller."
+        ],
+        "rot": false
+      }
+    }
+  ],
+  "usps": [
+    "Över 20 års erfarenhet",
+    "Kostnadsfri offert",
+    "Elektriker i Ale"
+  ],
+  "about": {
+    "heading": "Elektriker i Älvängen",
+    "text": [
+      "El Pionjär AB är ett elinstallationsföretag med över 20 års branscherfarenhet enligt sajten.",
+      "Företaget beskriver att det varit med i stora projekt, bland annat Göteborgs tågtunnlar."
+    ]
+  },
+  "formHint": "T.ex. vad som ska göras (elinstallation, golvvärme, solpaneler), typ av fastighet och önskad tidpunkt...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ3yigfzL1T0YRayZKByqEHsA",
+  "theme": "charcoal",
+  "assumed": [
+    "Texterna bygger på elpionjar.se – omformulerade, bekräfta",
+    "Upptagningsområde (Älvängen, Ale, Alingsås, Göteborg)",
+    "Att Göteborgs tågtunnlar-projektet kan nämnas utåt",
+    "Att ROT gäller för golvvärme och elinstallation",
+    "Grundår och antal anställda visas inte",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning (meta description) och huvudrubrik (h1) samt strukturerad företagsinformation (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "elektriker"
+}

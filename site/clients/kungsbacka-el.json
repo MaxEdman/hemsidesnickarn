@@ -1,0 +1,183 @@
+{
+  "rot": true,
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-16",
+  "slug": "kungsbacka-el",
+  "trade": "Elektriker",
+  "schemaType": "Electrician",
+  "name": "Kungsbacka El AB",
+  "tagline": "Elfirma i Kungsbacka – service, laddboxar, smarta hem och solceller",
+  "intro": "Kungsbacka El AB är en lokal elfirma i Kungsbacka med erfarenhet och stort engagemang enligt sajten. Företaget arbetar för företag, privatpersoner och bostadsrättsföreningar.",
+  "phone": "0300-296 96",
+  "email": "info@kungsbackael.se",
+  "address": {
+    "street": "Smörhålevägen 5",
+    "postcode": "434 42",
+    "city": "Kungsbacka"
+  },
+  "orgNr": "559097-8127",
+  "serviceArea": [
+    "Kungsbacka",
+    "Göteborg",
+    "Varberg"
+  ],
+  "services": [
+    {
+      "title": "Service",
+      "text": "Serviceinstallation, felsökning och elreparationer.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Kungsbacka El utför serviceinstallation, felsökning och elreparationer i Kungsbacka med omnejd. Kontakta Kungsbacka El för en bedömning av just ert behov.",
+        "includes": [
+          "Installation av nya elsystem",
+          "Uppgradering av befintliga elinstallationer",
+          "Felsökning av elproblem",
+          "Reparation av kablar och ledningar"
+        ],
+        "priceFactors": [
+          "Typ av fel",
+          "Hur lätt felet är att hitta",
+          "Om delar behöver bytas",
+          "Om det är akut"
+        ]
+      }
+    },
+    {
+      "title": "Laddbox & installation",
+      "text": "Installation av laddbox och tillhörande elinstallation.",
+      "icon": "bolt",
+      "details": {
+        "summary": "Kungsbacka El utför installation av laddbox och tillhörande elinstallation i Kungsbacka med omnejd. Kontakta Kungsbacka El för en bedömning av just ert behov.",
+        "includes": [
+          "Genomgång av elsystemet",
+          "Montering av laddbox",
+          "Kabeldragning",
+          "Test av laddningen"
+        ],
+        "priceFactors": [
+          "Val av laddbox",
+          "Avstånd till elcentral",
+          "Behov av ny gruppcentral",
+          "Antal laddpunkter"
+        ],
+        "good": [
+          "Kontrollera att elsystemet klarar den effekt laddboxen kräver."
+        ]
+      }
+    },
+    {
+      "title": "Smarta hem",
+      "text": "Smarta ellösningar och hemautomation.",
+      "icon": "house",
+      "details": {
+        "summary": "Kungsbacka El utför smarta ellösningar och hemautomation i Kungsbacka med omnejd. Kontakta Kungsbacka El för en bedömning av just ert behov.",
+        "includes": [
+          "Genomgång av önskemål",
+          "Installation av styrning",
+          "Inkoppling och inställning",
+          "Genomgång av hur ni använder systemet"
+        ],
+        "priceFactors": [
+          "Omfattning av automationen",
+          "Valda system",
+          "Nybyggnation eller befintlig bostad"
+        ]
+      }
+    },
+    {
+      "title": "Solceller & energilagring",
+      "text": "Solceller och energilagring.",
+      "icon": "roof",
+      "details": {
+        "summary": "Kungsbacka El utför solceller och energilagring i Kungsbacka med omnejd. Kontakta Kungsbacka El för en bedömning av just ert behov.",
+        "includes": [
+          "Genomgång av tak och elsystem",
+          "Förslag på anläggning",
+          "Installation",
+          "Inkoppling mot elsystemet"
+        ],
+        "priceFactors": [
+          "Anläggningens storlek",
+          "Takets typ och skick",
+          "Elsystemets förutsättningar",
+          "Eventuell batterilagring"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Besiktning",
+      "text": "Besiktning av elanläggningar.",
+      "icon": "shield",
+      "details": {
+        "summary": "Kungsbacka El utför besiktning av elanläggningar i Kungsbacka med omnejd. Kontakta Kungsbacka El för en bedömning av just ert behov.",
+        "includes": [
+          "Genomgång av anläggningen",
+          "Kontroll av elcentral och installationer",
+          "Noteringar av brister",
+          "Dokumentation"
+        ],
+        "priceFactors": [
+          "Anläggningens storlek",
+          "Ålder och skick",
+          "Typ av fastighet"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Konsultation",
+      "text": "Konsultation och rådgivning inom el.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Kungsbacka El utför konsultation och rådgivning inom el i Kungsbacka med omnejd. Kontakta Kungsbacka El för en bedömning av just ert behov.",
+        "includes": [
+          "Genomgång av behov",
+          "Rådgivning om lösningar",
+          "Förslag på nästa steg"
+        ],
+        "priceFactors": [
+          "Frågans omfattning",
+          "Tidsåtgång",
+          "Typ av fastighet"
+        ],
+        "rot": false
+      }
+    }
+  ],
+  "usps": [
+    "Företag, privat och bostadsrättsförening",
+    "Lokal elfirma i Kungsbacka",
+    "Kontakt direkt via telefon"
+  ],
+  "about": {
+    "heading": "Elfirma i Kungsbacka",
+    "text": [
+      "Kungsbacka El AB är en lokal elfirma med lång erfarenhet och stort engagemang enligt sajten.",
+      "Företaget beskriver att det tror på bra kommunikation, ordentligt utförda jobb och att hålla det man lovar."
+    ]
+  },
+  "formHint": "T.ex. vad som ska göras (service, laddbox, solceller), typ av fastighet och önskad tidpunkt...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ01fR00LvsyMRv0dBV1QGK9U",
+  "theme": "slate",
+  "assumed": [
+    "Texterna bygger på kungsbackael.se – omformulerade, bekräfta",
+    "Upptagningsområde (Kungsbacka, Göteborg, Varberg)",
+    "Vilka tjänster som omfattas av ROT",
+    "Grundår och antal anställda visas inte",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning (meta description) och strukturerad företagsinformation (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "elektriker"
+}

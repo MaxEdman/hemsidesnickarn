@@ -1,0 +1,185 @@
+{
+  "rot": true,
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-16",
+  "slug": "ez-elteknik",
+  "trade": "Elektriker",
+  "schemaType": "Electrician",
+  "name": "EZ Elteknik AB",
+  "tagline": "Elinstallationer och elektrikerlösningar i Göteborg",
+  "intro": "EZ Elteknik AB är ett elinstallationsföretag i Västra Frölunda som utför elinstallationer, service, projekt, smart belysning, batterilagring och laddboxar för privatpersoner och företag.",
+  "phone": "0729-14 05 76",
+  "email": "info@ezel.se",
+  "address": {
+    "street": "August Barks gata 11",
+    "postcode": "421 32",
+    "city": "Västra Frölunda"
+  },
+  "orgNr": "559438-7101",
+  "serviceArea": [
+    "Västra Frölunda",
+    "Göteborg",
+    "Mölndal"
+  ],
+  "services": [
+    {
+      "title": "Elinstallationer",
+      "text": "Elinstallationer i bostäder, kontor och kommersiella fastigheter.",
+      "icon": "bolt",
+      "details": {
+        "summary": "EZ Elteknik utför elinstallationer i bostäder, kontor och kommersiella fastigheter i Västra Frölunda med omnejd. Kontakta EZ Elteknik för en bedömning av just ert behov.",
+        "includes": [
+          "Genomgång av önskemål",
+          "Dragning av kablar",
+          "Montering av uttag, brytare och belysning",
+          "Arbete i elcentral",
+          "Kontroll av utfört arbete"
+        ],
+        "priceFactors": [
+          "Typ av installation",
+          "Antal uttag och belysningspunkter",
+          "Fastighetens skick",
+          "Åtkomst till kabelvägar"
+        ]
+      }
+    },
+    {
+      "title": "Service och underhåll",
+      "text": "Regelbunden elservice och underhåll så att anläggningen fungerar.",
+      "icon": "wrench",
+      "details": {
+        "summary": "EZ Elteknik utför regelbunden elservice och underhåll så att anläggningen fungerar i Västra Frölunda med omnejd. Kontakta EZ Elteknik för en bedömning av just ert behov.",
+        "includes": [
+          "Kontroll av befintlig anläggning",
+          "Felsökning",
+          "Byte av slitna delar",
+          "Åtgärdslista efter besök"
+        ],
+        "priceFactors": [
+          "Anläggningens storlek och ålder",
+          "Typ av fel",
+          "Om arbetet är akut",
+          "Behov av reservdelar"
+        ]
+      }
+    },
+    {
+      "title": "Små och större projekt",
+      "text": "Allt från nytt uttag och byte av elcentral till renovering av hus eller lägenhet.",
+      "icon": "hammer",
+      "details": {
+        "summary": "EZ Elteknik utför allt från nytt uttag och byte av elcentral till renovering av hus eller lägenhet i Västra Frölunda med omnejd. Kontakta EZ Elteknik för en bedömning av just ert behov.",
+        "includes": [
+          "Genomgång av projektet",
+          "Planering av arbetet",
+          "Installation",
+          "Kontroll och överlämning"
+        ],
+        "priceFactors": [
+          "Projektets omfattning",
+          "Fastighetens skick",
+          "Tidplan",
+          "Material"
+        ]
+      }
+    },
+    {
+      "title": "Smart belysning",
+      "text": "Smart belysning med Plejd för hem och verksamheter.",
+      "icon": "house",
+      "details": {
+        "summary": "EZ Elteknik utför smart belysning med Plejd för hem och verksamheter i Västra Frölunda med omnejd. Kontakta EZ Elteknik för en bedömning av just ert behov.",
+        "includes": [
+          "Genomgång av önskemål",
+          "Installation av Plejd-produkter",
+          "Inställning av scenarion och scheman",
+          "Genomgång av hur ni styr belysningen"
+        ],
+        "priceFactors": [
+          "Antal belysningspunkter",
+          "Nybyggnation eller renovering",
+          "Valda produkter"
+        ]
+      }
+    },
+    {
+      "title": "Batterier",
+      "text": "Installation av batterilagring, till exempel tillsammans med solceller.",
+      "icon": "bolt",
+      "details": {
+        "summary": "EZ Elteknik utför installation av batterilagring, till exempel tillsammans med solceller i Västra Frölunda med omnejd. Kontakta EZ Elteknik för en bedömning av just ert behov.",
+        "includes": [
+          "Genomgång av behov",
+          "Installation av batteri",
+          "Anslutning mot elsystemet",
+          "Genomgång av drift"
+        ],
+        "priceFactors": [
+          "Batteriets storlek",
+          "Befintlig elanläggning",
+          "Om solceller finns",
+          "Placering"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Laddboxar för elbilar",
+      "text": "Installation av laddstationer för hem och företag.",
+      "icon": "bolt",
+      "details": {
+        "summary": "EZ Elteknik utför installation av laddstationer för hem och företag i Västra Frölunda med omnejd. Kontakta EZ Elteknik för en bedömning av just ert behov.",
+        "includes": [
+          "Genomgång av elsystemet",
+          "Montering av laddbox",
+          "Dragning av kabel",
+          "Test av laddningen"
+        ],
+        "priceFactors": [
+          "Val av laddbox",
+          "Avstånd till elcentral",
+          "Behov av ny gruppcentral",
+          "Antal laddpunkter"
+        ],
+        "good": [
+          "Kontrollera att elsystemet klarar den effekt laddboxen kräver."
+        ]
+      }
+    }
+  ],
+  "usps": [
+    "Privat och företag",
+    "Certifierade elektriker enligt sajten",
+    "Elinstallation i Göteborg"
+  ],
+  "about": {
+    "heading": "Elektriker i Västra Frölunda",
+    "text": [
+      "EZ Elteknik AB är ett elinstallationsföretag med många års erfarenhet enligt sajten. Företaget arbetar med både privatpersoner och företag.",
+      "Sajten beskriver att arbetet följer gällande säkerhetsföreskrifter och att säkerhet är en prioritet."
+    ]
+  },
+  "formHint": "T.ex. vad som ska göras (installation, laddbox, belysning), typ av fastighet och önskad tidpunkt...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJsU9AGPAIro0RuXnBB34lbjU",
+  "theme": "forest",
+  "assumed": [
+    "Texterna bygger på ezel.se – omformulerade, bekräfta",
+    "Upptagningsområde (Västra Frölunda, Göteborg, Mölndal)",
+    "Telefonnumret 0729-14 05 76 är Linus nummer på sajten (Google anger 031-13 03 20)",
+    "Att Batterier utförs utan ROT",
+    "Grundår och antal anställda visas inte",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning (meta description) och huvudrubrik (h1) på startsidan."
+  },
+  "searchTerm": "elektriker"
+}

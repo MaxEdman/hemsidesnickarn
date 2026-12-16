@@ -1,0 +1,191 @@
+{
+  "rot": true,
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-16",
+  "slug": "brobergs-el-vvs",
+  "trade": "Elektriker & VVS",
+  "schemaType": "Electrician",
+  "name": "Brobergs El & VVS AB",
+  "tagline": "El- och VVS-installationer i Frillesås – längs västkusten mellan Falkenberg och Göteborg",
+  "intro": "Brobergs El & VVS AB i Frillesås är behörig elinstallatör och auktoriserad Säker Vatten-installatör. Företaget startades 2007 och arbetar främst längs västkusten mellan Falkenberg och Göteborg.",
+  "phone": "0702-58 35 11",
+  "email": "info@brobergsel.se",
+  "address": {
+    "street": "Löftaåvägen 8",
+    "postcode": "439 62",
+    "city": "Frillesås"
+  },
+  "founded": 2007,
+  "serviceArea": [
+    "Frillesås",
+    "Kungsbacka",
+    "Varberg",
+    "Falkenberg",
+    "Göteborg"
+  ],
+  "services": [
+    {
+      "title": "Elinstallation",
+      "text": "Elinstallationer i nybyggnation, ombyggnad och befintliga byggnader.",
+      "icon": "bolt",
+      "details": {
+        "summary": "Brobergs El & VVS utför elinstallationer i nybyggnation, ombyggnad och befintliga byggnader i Frillesås med omnejd. Kontakta Brobergs El & VVS för en bedömning av just ert behov.",
+        "includes": [
+          "Genomgång av önskemål och förutsättningar",
+          "Dragning av kablar och rör",
+          "Montering av uttag, brytare och belysning",
+          "Installation i elcentral",
+          "Kontroll av utfört arbete"
+        ],
+        "priceFactors": [
+          "Byggnadens storlek och typ",
+          "Antal uttag och belysningspunkter",
+          "Nybyggnation eller befintlig byggnad",
+          "Åtkomst till kabelvägar"
+        ]
+      }
+    },
+    {
+      "title": "Elöversyn",
+      "text": "Elöversyn exempelvis inför husköp eller försäljning, med dokumenterad information om elens skick.",
+      "icon": "shield",
+      "details": {
+        "summary": "Brobergs El & VVS utför elöversyn exempelvis inför husköp eller försäljning, med dokumenterad information om elens skick i Frillesås med omnejd. Kontakta Brobergs El & VVS för en bedömning av just ert behov.",
+        "includes": [
+          "Genomgång av elcentral och synliga installationer",
+          "Kontroll av jordfelsbrytare",
+          "Notering av brister och synpunkter",
+          "Dokumenterad sammanställning"
+        ],
+        "priceFactors": [
+          "Husets storlek",
+          "Elanläggningens ålder",
+          "Hur mycket som är åtkomligt"
+        ],
+        "good": [
+          "En elöversyn kan ge köpare och säljare ett bättre underlag inför en affär."
+        ]
+      }
+    },
+    {
+      "title": "Belysning & LED",
+      "text": "Belysning och ljussättning, oftast med energisnål LED.",
+      "icon": "house",
+      "details": {
+        "summary": "Brobergs El & VVS utför belysning och ljussättning, oftast med energisnål LED i Frillesås med omnejd. Kontakta Brobergs El & VVS för en bedömning av just ert behov.",
+        "includes": [
+          "Förslag på ljussättning",
+          "Montering av armaturer",
+          "Byte till LED",
+          "Anpassning av strömbrytare och dimmer"
+        ],
+        "priceFactors": [
+          "Antal armaturer",
+          "Typ av belysning",
+          "Om ny dragning behövs"
+        ],
+        "good": [
+          "LED drar normalt mindre el än äldre ljuskällor."
+        ]
+      }
+    },
+    {
+      "title": "VVS-installation",
+      "text": "VVS-installationer av auktoriserad Säker Vatten-installatör.",
+      "icon": "pipe",
+      "details": {
+        "summary": "Brobergs El & VVS utför VVS-installationer av auktoriserad Säker Vatten-installatör i Frillesås med omnejd. Kontakta Brobergs El & VVS för en bedömning av just ert behov.",
+        "includes": [
+          "Genomgång av önskemål",
+          "Installation av rör och vattenburna system",
+          "Anslutning till befintligt system",
+          "Kontroll och dokumentation"
+        ],
+        "priceFactors": [
+          "Typ av installation",
+          "Byggnadens skick",
+          "Material",
+          "Omfattning"
+        ],
+        "good": [
+          "Säker Vatten är branschens regelverk för vattenskadesäkra installationer."
+        ]
+      }
+    },
+    {
+      "title": "Värmepumpar & värmeanläggningar",
+      "text": "Installation av värmepumpar och värmeanläggningar.",
+      "icon": "drop",
+      "details": {
+        "summary": "Brobergs El & VVS utför installation av värmepumpar och värmeanläggningar i Frillesås med omnejd. Kontakta Brobergs El & VVS för en bedömning av just ert behov.",
+        "includes": [
+          "Genomgång av fastighetens värmebehov",
+          "Installation av värmepump eller värmeanläggning",
+          "Inkoppling mot el och befintligt system",
+          "Genomgång av drift"
+        ],
+        "priceFactors": [
+          "Typ av värmepump",
+          "Fastighetens storlek och skick",
+          "Befintligt värmesystem",
+          "Placering av inne- och utedel"
+        ]
+      }
+    },
+    {
+      "title": "Nybyggnation & ombyggnad",
+      "text": "El- och VVS-installation vid nybyggnation, tillbyggnad och ombyggnad.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Brobergs El & VVS utför el- och VVS-installation vid nybyggnation, tillbyggnad och ombyggnad i Frillesås med omnejd. Kontakta Brobergs El & VVS för en bedömning av just ert behov.",
+        "includes": [
+          "Genomgång av ritningar",
+          "Planering tillsammans med övriga hantverkare",
+          "Installation av el och VVS",
+          "Kontroll och överlämning"
+        ],
+        "priceFactors": [
+          "Projektets storlek",
+          "Tidplan",
+          "Omfattning av el och VVS"
+        ],
+        "rot": false
+      }
+    }
+  ],
+  "usps": [
+    "Behörig elinstallatör",
+    "Auktoriserad Säker Vatten-installatör",
+    "Startade 2007"
+  ],
+  "about": {
+    "heading": "El och VVS från Frillesås",
+    "text": [
+      "Brobergs El & VVS AB startades i april 2007 av Robert och Annelie Broberg. Sedan 2015 är företaget även auktoriserad VVS-installatör.",
+      "Företaget utför elinstallationer, elöversyn, VVS-installationer och värmepumpar, och arbetar främst längs västkusten mellan Falkenberg och Göteborg."
+    ]
+  },
+  "formHint": "T.ex. vad som ska göras (el, VVS, värmepump), typ av fastighet och önskad tidpunkt...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJL4Zn-FrZT0YR_oyJ8b3UJaU",
+  "theme": "navy",
+  "assumed": [
+    "Texterna bygger på brobergsel.se – omformulerade, bekräfta",
+    "Upptagningsområde (Frillesås, Kungsbacka, Varberg, Falkenberg, Göteborg)",
+    "Tjänsten Nybyggnation & ombyggnad är sammanfattad från sajtens bygg-avsnitt",
+    "Antal anställda visas inte",
+    "Om ROT-avdrag gäller för alla tjänster",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "outdated",
+    "note": "Er nuvarande sajt har © 2022 i sidfoten och startsidan saknar en huvudrubrik (h1)."
+  },
+  "searchTerm": "elektriker"
+}

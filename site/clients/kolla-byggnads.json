@@ -1,0 +1,147 @@
+{
+  "rot": true,
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-16",
+  "slug": "kolla-byggnads",
+  "trade": "Byggfirma",
+  "schemaType": "GeneralContractor",
+  "name": "Kolla Byggnads AB",
+  "tagline": "Bygg och snickeri i Kungsbacka – från snickarjobb till totalentreprenad",
+  "intro": "Kolla Byggnads AB är ett byggföretag i Kungsbacka som utför nybyggnation, renovering, om- och tillbyggnad för privatpersoner, företag och industri.",
+  "phone": "0300-128 06",
+  "email": "lars.lonner@kollabygg.se",
+  "address": {
+    "street": "Kabelgatan 2 S",
+    "postcode": "434 37",
+    "city": "Kungsbacka"
+  },
+  "serviceArea": [
+    "Kungsbacka",
+    "Göteborg",
+    "Varberg"
+  ],
+  "services": [
+    {
+      "title": "Nybyggnation",
+      "text": "Nybyggnation från friggebodar och stugor till totalentreprenader.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Kolla Byggnads utför nybyggnation från friggebodar och stugor till totalentreprenader i Kungsbacka med omnejd. Kontakta Kolla Byggnads för en bedömning av just ert behov.",
+        "includes": [
+          "Genomgång av önskemål och ritningar",
+          "Planering av arbetet",
+          "Byggnation",
+          "Kontroll och överlämning"
+        ],
+        "priceFactors": [
+          "Byggnadens storlek",
+          "Grundläggning",
+          "Material och standard",
+          "Tidplan"
+        ],
+        "good": [
+          "Kontrollera om byggnaden kräver bygglov eller anmälan hos kommunen."
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Om- och tillbyggnad",
+      "text": "Ombyggnationer och tillbyggnader, till exempel extra rum.",
+      "icon": "house",
+      "details": {
+        "summary": "Kolla Byggnads utför ombyggnationer och tillbyggnader, till exempel extra rum i Kungsbacka med omnejd. Kontakta Kolla Byggnads för en bedömning av just ert behov.",
+        "includes": [
+          "Genomgång av ritningar",
+          "Rivning och förberedelser",
+          "Byggnation",
+          "Ytskikt och avslut"
+        ],
+        "priceFactors": [
+          "Tillbyggnadens storlek",
+          "Befintlig byggnads skick",
+          "Material",
+          "Tidplan"
+        ],
+        "good": [
+          "Större tillbyggnader kan kräva bygglov."
+        ]
+      }
+    },
+    {
+      "title": "Renovering",
+      "text": "Renoveringar som kök, badrum och altan.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Kolla Byggnads utför renoveringar som kök, badrum och altan i Kungsbacka med omnejd. Kontakta Kolla Byggnads för en bedömning av just ert behov.",
+        "includes": [
+          "Genomgång av önskemål",
+          "Rivning",
+          "Snickeriarbete",
+          "Avslut och städning"
+        ],
+        "priceFactors": [
+          "Rummets storlek",
+          "Omfattning och standard",
+          "Befintligt skick",
+          "Material"
+        ]
+      }
+    },
+    {
+      "title": "Snickeriarbeten",
+      "text": "Snickeriarbeten från mindre jobb till större projekt.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Kolla Byggnads utför snickeriarbeten från mindre jobb till större projekt i Kungsbacka med omnejd. Kontakta Kolla Byggnads för en bedömning av just ert behov.",
+        "includes": [
+          "Genomgång av önskemål",
+          "Mätning och planering",
+          "Utförande",
+          "Kontroll av resultat"
+        ],
+        "priceFactors": [
+          "Typ av arbete",
+          "Material",
+          "Omfattning",
+          "Åtkomst"
+        ]
+      }
+    }
+  ],
+  "usps": [
+    "Privat, företag och industri",
+    "Byggföretag i Kungsbacka",
+    "Personlig service"
+  ],
+  "about": {
+    "heading": "Byggföretag i Kungsbacka",
+    "text": [
+      "Kolla Byggnads AB utför bygg- och snickerijobb i Kungsbacka med omnejd för privatpersoner, företag och industri.",
+      "Företaget beskriver att det har många återvändande kunder och lämnar gärna referenser."
+    ]
+  },
+  "formHint": "T.ex. vad som ska byggas eller renoveras, typ av fastighet och önskad tidpunkt...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJA9UD-ZLoT0YRe0tJ5lDLBuY",
+  "theme": "terracotta",
+  "assumed": [
+    "Texterna bygger på kollabygg.se – omformulerade, bekräfta",
+    "Upptagningsområde (Kungsbacka, Göteborg, Varberg)",
+    "Vilka tjänster som omfattas av ROT",
+    "E-postadressen lars.lonner@kollabygg.se är den enda som sajten publicerar",
+    "Grundår och antal anställda visas inte",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "outdated",
+    "note": "Er nuvarande sajt har © 2021 i sidfoten."
+  },
+  "searchTerm": "snickare"
+}
