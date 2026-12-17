@@ -1,0 +1,182 @@
+{
+  "slug": "gn-bygg",
+  "trade": "Bygg och måleri",
+  "schemaType": "GeneralContractor",
+  "name": "GN Bygg & Renovering",
+  "tagline": "Bygg, måleri och renovering i Askim och Göteborg – med garanti på arbetet",
+  "intro": "GN Bygg & Renovering utför måleri och byggarbete åt privatpersoner, bostadsrättsföreningar och företag. Kök, badrum, måleri, golv och snickeri – med en och samma kontakt genom hela projektet.",
+  "phone": "072-332 22 37",
+  "email": "info@gnbyggrenovering.se",
+  "orgNr": "559487-8307",
+  "address": {
+    "street": "Stora Åvägen 21",
+    "postcode": "436 34",
+    "city": "Askim"
+  },
+  "serviceArea": [
+    "Askim",
+    "Göteborg",
+    "Mölndal"
+  ],
+  "services": [
+    {
+      "title": "Köksrenovering",
+      "text": "Rivning, renovering, bygg och målning.",
+      "icon": "hammer",
+      "details": {
+        "summary": "GN Bygg & Renovering hjälper till med köksrenovering i Askim och Göteborg, från rivning till färdigt kök. En köksrenovering består av flera moment som med fördel samordnas av en kontakt.",
+        "includes": [
+          "Planering och offert",
+          "Rivning av befintligt kök",
+          "Uppfräschning av golv och fönster",
+          "Målning och spackling",
+          "Montering"
+        ],
+        "priceFactors": [
+          "Köksets storlek",
+          "Omfattning av rivning och ombyggnad",
+          "Val av material",
+          "Om el och VVS ska byggas om"
+        ],
+        "good": [
+          "El- och VVS-arbeten ska utföras av behöriga yrkesutövare."
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Badrumsrenovering",
+      "text": "Från rivning till färdigt badrum.",
+      "icon": "tile",
+      "details": {
+        "summary": "GN Bygg & Renovering renoverar badrum i Askim och Göteborg, med tätskikt, golvvärme, kakel och inredning. Ett badrum kräver rätt ordning på momenten för att bli tätt.",
+        "includes": [
+          "Rivning",
+          "Tätskikt",
+          "Golvvärme",
+          "Kakel och klinker",
+          "Inredning"
+        ],
+        "priceFactors": [
+          "Badrummets storlek",
+          "Skick på underlaget",
+          "Val av kakel och inredning",
+          "Om golvvärme ingår"
+        ],
+        "good": [
+          "Tätskikt ska utföras och dokumenteras enligt branschens regler."
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Måleri",
+      "text": "Invändigt och utvändigt, spackling och tapetsering.",
+      "icon": "roller",
+      "details": {
+        "summary": "GN Bygg & Renovering utför invändigt och utvändigt måleri i Askim och Göteborg. Ett bra målningsresultat bygger till stor del på förarbetet.",
+        "includes": [
+          "Spackling av väggar och tak",
+          "Målning av väggar, tak och golv",
+          "Fönster- och dörrmålning",
+          "Tapetsering",
+          "Fasadmålning"
+        ],
+        "priceFactors": [
+          "Ytans storlek och skick",
+          "Antal lager och färgval",
+          "Om ytan behöver tvättas eller skrapas",
+          "Åtkomst och höjd"
+        ],
+        "good": [
+          "Bra förarbete och rätt grundfärg ger längre hållbarhet."
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Golvrenovering",
+      "text": "Golvslipning och läggning.",
+      "icon": "brush",
+      "details": {
+        "summary": "GN Bygg & Renovering slipar upp gamla golv och lägger nya i Askim och Göteborg. Många trägolv kan slipas om och ger då ett nytt utseende.",
+        "includes": [
+          "Golvslipning",
+          "Läggning av golv",
+          "Läggning av klinker och kakel",
+          "Flytspackling"
+        ],
+        "priceFactors": [
+          "Golvets yta och skick",
+          "Typ av golv",
+          "Om flytspackel behövs",
+          "Möblerade eller tomma rum"
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Snickeri och bygg",
+      "text": "Tillbyggnad, altan, dörrar och fönster.",
+      "icon": "hammer",
+      "details": {
+        "summary": "GN Bygg & Renovering utför snickeri och byggarbeten i Askim och Göteborg, från platsbyggda hyllor till tillbyggnader. Större ombyggnationer kan kräva bygglov eller anmälan.",
+        "includes": [
+          "Bygga väggar",
+          "Altan",
+          "Byte av innerdörrar och ytterdörrar",
+          "Byte av fönster",
+          "Platsbyggda hyllor och garderober"
+        ],
+        "priceFactors": [
+          "Projektets storlek",
+          "Material",
+          "Om bygglov krävs",
+          "Konstruktionens komplexitet"
+        ],
+        "good": [
+          "Kontrollera alltid med kommunen om bygglov eller anmälan krävs."
+        ],
+        "rot": true
+      }
+    }
+  ],
+  "usps": [
+    "Garanti på utfört arbete",
+    "En kontakt genom hela projektet",
+    "Nöjd kund-garanti"
+  ],
+  "about": {
+    "heading": "Göteborgsbaserad byggfirma",
+    "text": [
+      "GN Bygg & Renovering utför måleri och byggarbete åt privatpersoner och företag i Göteborgsområdet.",
+      "Företaget lämnar garanti på sina arbeten och erbjuder gratis konsultation."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. vad du vill renovera, ungefärlig yta och när du vill att jobbet görs...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJS9pcrbDzT0YRfnlm-caWZFk",
+  "theme": "terracotta",
+  "assumed": [
+    "Texterna bygger på gnbyggrenovering.se – omformulerade, bekräfta",
+    "Upptagningsområde (Askim, Göteborg, Mölndal)",
+    "Sajten visar e-post info@gnbyggrenovering.se och info@gnmaleri.se – vilken ska användas?",
+    "Bilder och referensjobb kan läggas till",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning (meta description) och strukturerad företagsinformation (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "byggfirma",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-17"
+}

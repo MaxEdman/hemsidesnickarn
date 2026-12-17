@@ -1,0 +1,201 @@
+{
+  "slug": "vvs-i-boras",
+  "trade": "Rörmokare",
+  "schemaType": "Plumber",
+  "name": "VVS i Borås",
+  "tagline": "Rörmokare, badrum och värmepumpar i Borås – certifierade rörläggare enligt VVSYN",
+  "intro": "Vi erbjuder installation, service och renovering inom VVS i Borås och Västra Götaland, åt privatpersoner, företag, bostadsrättsföreningar och fastighetsägare. Kostnadsfri offert och jourtjänst vid akuta problem.",
+  "phone": "076-446 11 09",
+  "email": "info@vvsiboras.se",
+  "orgNr": "559524-9664",
+  "address": {
+    "street": "Östra Högåsvägen 12",
+    "postcode": "507 70",
+    "city": "Gånghester"
+  },
+  "serviceArea": [
+    "Borås",
+    "Göteborg",
+    "Kungälv",
+    "Västra Götaland"
+  ],
+  "services": [
+    {
+      "title": "Rörmokare",
+      "text": "Allt från droppande kranar till stambyten.",
+      "icon": "wrench",
+      "details": {
+        "summary": "VVS i Borås hjälper till med rörmokararbeten i Borås med omnejd, från små reparationer till större installationer. Rätt utfört rörarbete skyddar huset mot fuktskador.",
+        "includes": [
+          "Felsökning av läckor och droppande kranar",
+          "Byte av blandare, WC-stolar och avstängningsventiler",
+          "Installation av tvätt- och diskmaskinsanslutningar",
+          "Byte av rör och stamdelar",
+          "Provtryckning och kontroll efter arbetet"
+        ],
+        "priceFactors": [
+          "Arbetets omfattning och tid",
+          "Material och fabrikat",
+          "Om rören är åtkomliga eller ligger bakom väggar",
+          "Om arbetet sker akut eller planerat"
+        ],
+        "good": [
+          "Stäng av vattnet vid huvudkranen om du upptäcker en läcka – ring sedan rörmokare.",
+          "Små läckor som ignoreras kan ge dolda fuktskador."
+        ],
+        "faq": [
+          {
+            "q": "Behöver jag en certifierad rörläggare?",
+            "a": "Ja, för arbeten på vatten- och avloppsinstallationer rekommenderas branschcertifierad personal. VVS i Borås anger att deras rörläggare är certifierade enligt VVSYN."
+          }
+        ]
+      }
+    },
+    {
+      "title": "VVS-jour",
+      "text": "Akut vattenläcka eller stopp – snabb insats.",
+      "icon": "drop",
+      "details": {
+        "summary": "VVS i Borås erbjuder jourtjänst vid akuta VVS-problem i Borås med omnejd. Vid vattenläckor och stopp prioriteras snabb insats för att begränsa skadorna.",
+        "includes": [
+          "Akut läckagesökning",
+          "Tillfällig avstängning och säkring",
+          "Åtgärd av stopp i avlopp",
+          "Felsökning vid värmeproblem",
+          "Rådgivning om fortsatt åtgärd"
+        ],
+        "priceFactors": [
+          "Tid på dygnet",
+          "Typ av problem",
+          "Hur snabbt åtgärd krävs",
+          "Material som behöver bytas"
+        ],
+        "good": [
+          "Notera var huvudkranen sitter så att du snabbt kan stänga av vattnet.",
+          "Kontakta ditt försäkringsbolag vid en större vattenskada."
+        ]
+      }
+    },
+    {
+      "title": "Avloppsrensning",
+      "text": "Rensning och spolning av avlopp, golvbrunn och stammar.",
+      "icon": "pipe",
+      "details": {
+        "summary": "VVS i Borås rensar och spolar avlopp, golvbrunnar och stammar i Borås med omnejd. Återkommande stopp tyder ofta på ett underliggande problem som bör utredas.",
+        "includes": [
+          "Mekanisk rensning av avlopp",
+          "Spolning av golvbrunnar och stammar",
+          "Kontroll av vattenlås",
+          "Råd för att förebygga nya stopp"
+        ],
+        "priceFactors": [
+          "Var i fastigheten stoppet sitter",
+          "Hur ofta problemet återkommer",
+          "Rörens skick och dimension",
+          "Åtkomlighet"
+        ],
+        "good": [
+          "Häll inte fett eller kaffesump i avloppet."
+        ]
+      }
+    },
+    {
+      "title": "Badrumsrenovering",
+      "text": "Komplett badrum från planering till färdigt rum.",
+      "icon": "tile",
+      "details": {
+        "summary": "VVS i Borås utför badrumsrenoveringar i Borås med omnejd, med tydlig offert innan arbetet startar. Ett badrum består av flera moment som ska ske i rätt ordning, från rivning till tätskikt och installationer.",
+        "includes": [
+          "Planering och offert",
+          "Rivning av befintligt badrum",
+          "Tätskikt i våtzon",
+          "Rör- och VVS-installation",
+          "Montering av badrumsinredning"
+        ],
+        "priceFactors": [
+          "Badrummets storlek",
+          "Skick på rör, golv och väggar under ytskiktet",
+          "Val av kakel, inredning och armaturer",
+          "Om golvvärme ingår"
+        ],
+        "good": [
+          "Tätskiktet är den viktigaste delen – det ska utföras av behörig personal och dokumenteras.",
+          "Flera moment kan ge ROT-avdrag för privatpersoner."
+        ],
+        "faq": [
+          {
+            "q": "Hur lång tid tar en badrumsrenovering?",
+            "a": "Ett vanligt badrum tar ofta ett par veckor, men det beror på omfattningen och på eventuella dolda skador som upptäcks vid rivning."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Värmepump och bergvärme",
+      "text": "Installation och service av värmepumpar och bergvärme.",
+      "icon": "bolt",
+      "details": {
+        "summary": "VVS i Borås installerar och servar luft-luft-, luft-vatten- och bergvärmepumpar i Borås med omnejd. En värmepump kan sänka uppvärmningskostnaden, men rätt typ beror på huset.",
+        "includes": [
+          "Genomgång av husets behov",
+          "Förslag på lämplig typ av värmepump",
+          "Installation och driftsättning",
+          "Genomgång av skötsel",
+          "Service och felsökning"
+        ],
+        "priceFactors": [
+          "Typ av värmepump",
+          "Husets storlek och nuvarande värmesystem",
+          "Borrning vid bergvärme",
+          "Installationens komplexitet"
+        ],
+        "good": [
+          "Låt en fackman dimensionera pumpen – en för liten pump ger dålig besparing."
+        ],
+        "rot": true
+      }
+    }
+  ],
+  "usps": [
+    "Certifierade rörläggare (VVSYN)",
+    "Auktoriserad Bosch-återförsäljare",
+    "Kostnadsfri offert"
+  ],
+  "about": {
+    "heading": "VVS i Borås – lokal VVS-partner",
+    "text": [
+      "VVS i Borås drivs av VVS & Byggservice i Borås AB och erbjuder installation, service och renovering inom VVS i Västra Götaland. På sin sida anger företaget att de är certifierade rörläggare enligt VVSYN.",
+      "Företaget arbetar åt privatpersoner, företag, bostadsrättsföreningar och fastighetsägare och lämnar kostnadsfri offert."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. vilken typ av VVS-arbete det gäller, var någonstans och om det är akut...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJpfCaTUMLUEYRH4XXWA_J9jU",
+  "theme": "slate",
+  "certifications": [
+    "Certifierade rörläggare enligt VVSYN (enligt företaget)",
+    "Auktoriserad Bosch-återförsäljare (enligt företaget)"
+  ],
+  "assumed": [
+    "Texterna bygger på vvsiboras.se – omformulerade, bekräfta",
+    "Upptagningsområde (Borås, Göteborg, Kungälv)",
+    "Telefon: sajten visar både 070- och 076-nummer – vilket ska visas?",
+    "Bilder, referensjobb och öppettider (mån–fre 07–16) kan läggas till",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning (meta description) på startsidan och strukturerad företagsinformation om er verksamhet.",
+    "schema": false
+  },
+  "searchTerm": "rörmokare",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-17"
+}

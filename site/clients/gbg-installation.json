@@ -1,0 +1,180 @@
+{
+  "slug": "gbg-installation",
+  "trade": "Elektriker",
+  "schemaType": "Electrician",
+  "name": "GBG Installation",
+  "tagline": "Elektriker i Göteborg – el, VVS, värme och kyla, laddstolpar och solceller",
+  "intro": "GBG Installation utför elinstallationer, felsökning, värmepumpar, laddstationer för elbil samt solceller och batterilagring åt industrier, företag, privatpersoner och bostadsrättsföreningar i Göteborg.",
+  "phone": "031-13 65 50",
+  "email": "info@gbginstallation.se",
+  "orgNr": "559486-8159",
+  "address": {
+    "street": "Frölunda Smedjegata 4",
+    "postcode": "421 32",
+    "city": "Västra Frölunda"
+  },
+  "serviceArea": [
+    "Mölndal",
+    "Göteborg",
+    "Västra Frölunda"
+  ],
+  "services": [
+    {
+      "title": "Elinstallationer",
+      "text": "Från mindre jobb i hemmet till större fastighetsprojekt.",
+      "icon": "bolt",
+      "details": {
+        "summary": "GBG Installation utför elinstallationer i Göteborg med omnejd, för både hem och kommersiella fastigheter. Elarbeten ska alltid utföras av behörig elinstallatör.",
+        "includes": [
+          "Installation av uttag, belysning och armaturer",
+          "Gruppcentraler och elcentraler",
+          "Utökning och ombyggnad av befintlig el",
+          "Dokumentation och egenkontroll",
+          "Felsökning"
+        ],
+        "priceFactors": [
+          "Arbetets omfattning",
+          "Befintlig elanläggnings skick",
+          "Material",
+          "Om arbetet sker i bostad eller lokal"
+        ],
+        "good": [
+          "Elarbeten får bara utföras av behöriga elinstallatörer."
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Felsökning och reparation",
+      "text": "Hittar och åtgärdar fel på elen.",
+      "icon": "wrench",
+      "details": {
+        "summary": "GBG Installation felsöker och reparerar elfel i Göteborg med omnejd. Återkommande jordfelsbrytare som löser ut eller strömlösa uttag bör alltid undersökas.",
+        "includes": [
+          "Felsökning med mätinstrument",
+          "Åtgärd av trasiga uttag och kablar",
+          "Byte av jordfelsbrytare och säkringar",
+          "Kontroll av jordning",
+          "Rapport om vad som åtgärdats"
+        ],
+        "priceFactors": [
+          "Typ av fel",
+          "Hur lång tid felsökningen tar",
+          "Material som byts",
+          "Akut eller planerat"
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Värmepumpar, värme och kyla",
+      "text": "Luft/vatten- och luft/luft-pumpar.",
+      "icon": "drop",
+      "details": {
+        "summary": "GBG Installation installerar värmepumpar (luft/vatten och luft/luft) och kylsystem i Göteborg med omnejd. Rätt pump beror på husets storlek och nuvarande värmesystem.",
+        "includes": [
+          "Genomgång av behov",
+          "Förslag på lämplig värmepump",
+          "Installation och elanslutning",
+          "Driftsättning och genomgång",
+          "Service"
+        ],
+        "priceFactors": [
+          "Typ av värmepump",
+          "Husets storlek",
+          "Befintligt värmesystem",
+          "Elarbetets omfattning"
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Laddstationer",
+      "text": "Laddstolpar för elbil hemma och på arbetsplatsen.",
+      "icon": "shield",
+      "details": {
+        "summary": "GBG Installation installerar laddstolpar för elbil i Göteborg med omnejd, hemma och på arbetsplatsen. En laddstation kräver ofta en kontroll av elcentralens kapacitet.",
+        "includes": [
+          "Kontroll av elcentral och kapacitet",
+          "Installation av laddbox eller laddstolpe",
+          "Eventuell förstärkning av matning",
+          "Provning och driftsättning",
+          "Genomgång av hur den används"
+        ],
+        "priceFactors": [
+          "Antal laddpunkter",
+          "Avstånd till elcentralen",
+          "Elanläggningens kapacitet",
+          "Typ av laddbox"
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Solceller och batterilager",
+      "text": "Solceller och energilagring.",
+      "icon": "roof",
+      "details": {
+        "summary": "GBG Installation installerar solceller och batterilager i Göteborg med omnejd. Solceller minskar behovet av köpt el men kräver att taket och elanläggningen är lämpliga.",
+        "includes": [
+          "Genomgång av tak och elanläggning",
+          "Förslag på anläggningens storlek",
+          "Montering av paneler och växelriktare",
+          "Elinstallation och anslutning",
+          "Eventuellt batterilager"
+        ],
+        "priceFactors": [
+          "Anläggningens storlek",
+          "Takets typ och riktning",
+          "Om batterilager ingår",
+          "Elanläggningens skick"
+        ],
+        "good": [
+          "Anläggningen ska anmälas till elnätsföretaget."
+        ]
+      }
+    }
+  ],
+  "usps": [
+    "Certifierade elektriker, VVS- och kyltekniker",
+    "Kostnadsfri offert",
+    "Snabb respons"
+  ],
+  "about": {
+    "heading": "Elektriker i Göteborg med bred kompetens",
+    "text": [
+      "GBG Installation erbjuder elinstallationer och elektrikerarbeten i Göteborg, och arbetar även med värmepumpar, laddstolpar, solceller och batterilager.",
+      "Företaget arbetar åt industrier, företag, privatpersoner, bostadsrättsföreningar och samfälligheter."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. vilket elarbete det gäller, var någonstans och när du vill att det görs...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJhwHw2MbzT0YRkQfPISPlGT8",
+  "theme": "navy",
+  "certifications": [
+    "Certifierade elektriker (enligt företaget)"
+  ],
+  "assumed": [
+    "Texterna bygger på gbginstallation.se – omformulerade, bekräfta",
+    "Adress: sajten anger Frölunda Smedjegata 4, 421 32 Västra Frölunda, Google anger 431 44 Mölndal – vilken ska visas?",
+    "Upptagningsområde (Göteborg, Mölndal)",
+    "Bolagsformen: org.nr 559486-8159 visas på sajten",
+    "Referensbilder kan läggas till",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning (meta description) och strukturerad företagsinformation (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "elektriker",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-17"
+}

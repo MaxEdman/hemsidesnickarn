@@ -75,3 +75,8 @@ date,company,domain,place_id,reason
 2026-12-16,Huskvarna Plattsättning AB,hvaplatt.se,,site down (503) at check
 2026-12-16,Electro Control i Göteborg AB,electrocontrol.se,,no honest pitch after re-check; no info@ email
 2026-12-16,Martinssons Måleri & Bygg AB,martinssonsmaleri.se,,no honest pitch after re-check (only missing meta description)
+2026-12-17,K-RÖR AB,krorab.se,,no honest pitch after re-check (meta description h1 and schema all present)
+2026-12-17,Emils Elservice AB,emilselservice.se,,no honest pitch after re-check (modern site with description schema h1)
+2026-12-17,Filuni AB,filuni.se,,AB status unverified on own site
+2026-12-17,Magnus Roth Elentreprenad Stenungsund AB,mrelentreprenad.se,,email on other domain (elentr.se) not verified on own site
+2026-12-17,HS Rörentreprenad AB,hsror.se,,email on other domain (jsentreprenad.com)

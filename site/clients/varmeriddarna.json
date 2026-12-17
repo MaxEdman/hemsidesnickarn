@@ -1,0 +1,163 @@
+{
+  "slug": "varmeriddarna",
+  "trade": "Värmepumpar och kyla",
+  "schemaType": "HVACBusiness",
+  "name": "Värmeriddarna",
+  "tagline": "Värmepumpar, service och kyla i Lerum och Alingsås – med 35 års erfarenhet",
+  "intro": "Vi installerar och servar värmepumpar och kylanläggningar för villor, bostadsrättsföreningar och företag i Lerum och Alingsås. Vi arbetar med alla märken, bland annat IVT, NIBE, Thermia, CTC och Bosch.",
+  "phone": "0302-242 60",
+  "email": "info@varmeriddarna.se",
+  "orgNr": "556805-0461",
+  "founded": 1988,
+  "address": {
+    "street": "Idas väg 3",
+    "postcode": "443 61",
+    "city": "Stenkullen"
+  },
+  "serviceArea": [
+    "Lerum",
+    "Alingsås",
+    "Stenkullen"
+  ],
+  "services": [
+    {
+      "title": "Nyinstallation av värmepump",
+      "text": "Bergvärme, luft-vatten, luft-luft och frånluft.",
+      "icon": "bolt",
+      "details": {
+        "summary": "Värmeriddarna installerar värmepumpar i Lerum och Alingsås, med fokus på IVT:s värmepumpar. Rätt val av värmepump beror på husets storlek, nuvarande värmesystem och hur man bor.",
+        "includes": [
+          "Genomgång av husets behov",
+          "Förslag på typ av värmepump",
+          "Installation och driftsättning",
+          "Genomgång av skötsel",
+          "Bortforsling av gammal utrustning vid behov"
+        ],
+        "priceFactors": [
+          "Typ av värmepump (bergvärme, luft-vatten, luft-luft, frånluft)",
+          "Husets storlek och värmebehov",
+          "Befintligt värmesystem",
+          "Installationens omfattning"
+        ],
+        "good": [
+          "Luft-luft-värmepumpar är enklast att installera, bergvärme ger ofta störst besparing men kräver borrning."
+        ],
+        "faq": [
+          {
+            "q": "Vilken värmepump passar mitt hus?",
+            "a": "Det beror på husets storlek, nuvarande värmesystem och tillgång till tomt. Värmeriddarna går gärna igenom behovet innan ni väljer."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Service & reparation",
+      "text": "Alla märken: IVT, NIBE, Thermia, CTC, Bosch m.fl.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Värmeriddarna servar och reparerar värmepumpar av alla märken i Lerum och Alingsås. Regelbunden service håller driftkostnaden nere och förlänger livslängden.",
+        "includes": [
+          "Felsökning",
+          "Kontroll av driftvärden och köldmedia",
+          "Rengöring och funktionskontroll",
+          "Reparation och byte av delar",
+          "Råd om fortsatt skötsel"
+        ],
+        "priceFactors": [
+          "Märke och modell",
+          "Typ av fel",
+          "Pumpens ålder",
+          "Om delar behöver beställas"
+        ],
+        "good": [
+          "Låt en behörig tekniker hantera köldmedia."
+        ]
+      }
+    },
+    {
+      "title": "Kyla",
+      "text": "Luftkonditionering för privat och kommersiell kyla.",
+      "icon": "drop",
+      "details": {
+        "summary": "Värmeriddarna installerar luftkonditionering för privatbostäder och företag i Lerum och Alingsås, och arbetar även med kommersiell kyla. Företaget har sitt ursprung i kylanläggningar.",
+        "includes": [
+          "Genomgång av kylbehovet",
+          "Förslag på utrustning",
+          "Installation och driftsättning",
+          "Genomgång av skötsel",
+          "Service"
+        ],
+        "priceFactors": [
+          "Lokalens storlek",
+          "Antal inomhusenheter",
+          "Privat eller kommersiell anläggning",
+          "Installationens komplexitet"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Radiatorsystem",
+      "text": "Helkonvertering till vattenburet värmesystem.",
+      "icon": "pipe",
+      "details": {
+        "summary": "Värmeriddarna konverterar hela värmesystem till vattenburet i Lerum och Alingsås. Ett vattenburet system gör det möjligt att koppla på exempelvis en luft-vatten- eller bergvärmepump.",
+        "includes": [
+          "Genomgång av befintligt värmesystem",
+          "Dragning av rör och montering av radiatorer",
+          "Anslutning till värmekälla",
+          "Trycksättning och injustering"
+        ],
+        "priceFactors": [
+          "Husets storlek",
+          "Antal radiatorer",
+          "Befintliga rörledningar",
+          "Val av värmekälla"
+        ],
+        "rot": true
+      }
+    }
+  ],
+  "usps": [
+    "Sedan slutet av 1980-talet",
+    "Alla märken – IVT, NIBE, Thermia, CTC, Bosch",
+    "Del av IVT:s återförsäljarnät"
+  ],
+  "about": {
+    "heading": "Ditt lokala klimatteam sedan slutet av 80-talet",
+    "text": [
+      "Verksamheten startade i slutet av 1980-talet under namnet Riddar Kyl i Riddarsten i Lerums kommun. Från början arbetade man främst med kylanläggningar men kom snart in på service och reparation av värmepumpar.",
+      "Företaget samarbetar med IVT och finns i dag i nya lokaler på Idas väg 3 i Stenkullen, samt med kontor och utställning i Alingsås."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. vilken typ av värmepump du har eller funderar på, husets storlek och vad du behöver hjälp med...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJt9LpcMpXRUYRra1CWNgsvOg",
+  "theme": "forest",
+  "certifications": [
+    "Del av IVT:s nät av certifierade återförsäljare (enligt företaget)"
+  ],
+  "assumed": [
+    "Texterna bygger på varmeriddarna.se – omformulerade, bekräfta",
+    "Grundår 1988 är en uppskattning av 'slutet på 80-talet' – bekräfta",
+    "Upptagningsområde (Lerum, Alingsås)",
+    "Kontoret i Alingsås (Stråhles Allé 1, 0322-20 99 66) visas inte som separat adress",
+    "Referensbilder kan läggas till",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning (meta description) och huvudrubrik (h1) på startsidan.",
+    "schema": true
+  },
+  "searchTerm": "värmepump",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-17"
+}

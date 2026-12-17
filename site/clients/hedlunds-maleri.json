@@ -1,0 +1,155 @@
+{
+  "slug": "hedlunds-maleri",
+  "trade": "Målare",
+  "schemaType": "HousePainter",
+  "name": "A Hedlunds Måleri",
+  "tagline": "Målare i Borås – invändigt, utvändigt och tapetsering för hem och företag",
+  "intro": "Hedlunds Måleri hjälper privatpersoner och företag i Borås att lyfta sina fastigheter, med specialkompetens inom epoxi, dekorationsmålning, brandskydd, utvändig betongmålning och fönsterrenovering.",
+  "phone": "033-22 27 50",
+  "email": "info@hedlundsmaleri.se",
+  "orgNr": "556301-4082",
+  "address": {
+    "street": "Kilsundsgatan 7",
+    "postcode": "504 68",
+    "city": "Borås"
+  },
+  "serviceArea": [
+    "Borås"
+  ],
+  "services": [
+    {
+      "title": "Invändigt måleri",
+      "text": "Väggar, tak och snickerier med precision.",
+      "icon": "roller",
+      "details": {
+        "summary": "Hedlunds Måleri utför invändigt måleri i Borås, på väggar, tak och snickerier. Ett jämnt slutresultat beror på förarbetet och rätt färg för rummet.",
+        "includes": [
+          "Skyddstäckning av golv och möbler",
+          "Spackling och slipning",
+          "Målning av väggar och tak",
+          "Målning av lister, dörrar och snickerier",
+          "Städning efter arbetet"
+        ],
+        "priceFactors": [
+          "Ytans storlek och skick",
+          "Antal rum och takhöjd",
+          "Färgval och antal lager",
+          "Om möbler ska flyttas"
+        ],
+        "good": [
+          "Ljusa färger kan behöva fler lager vid kraftig färgändring."
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Utvändigt måleri",
+      "text": "Skydda fasaden mot väder och vind.",
+      "icon": "brush",
+      "details": {
+        "summary": "Hedlunds Måleri målar fasader och utvändiga ytor i Borås. Regelbunden ommålning skyddar träet mot väder och fukt.",
+        "includes": [
+          "Tvättning och skrapning",
+          "Spackling och lagning",
+          "Grundmålning där det behövs",
+          "Målning med utomhusfärg",
+          "Fönsterrenovering"
+        ],
+        "priceFactors": [
+          "Fasadens yta och höjd",
+          "Nuvarande skick",
+          "Typ av underlag (trä, puts, betong)",
+          "Ställningsbehov"
+        ],
+        "good": [
+          "Bästa tiden för utvändig målning är torra perioder under vår till höst."
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Tapetsering",
+      "text": "Ger hemmet karaktär.",
+      "icon": "wallpaper",
+      "details": {
+        "summary": "Hedlunds Måleri tapetserar i Borås, åt både privatpersoner och företag. Ett jämnt underlag är avgörande för att tapeten ska se bra ut.",
+        "includes": [
+          "Förberedelse av väggar",
+          "Spackling vid behov",
+          "Tapetsering",
+          "Efterkontroll"
+        ],
+        "priceFactors": [
+          "Antal rum och väggyta",
+          "Tapetens typ och mönster",
+          "Väggarnas skick",
+          "Om gammal tapet ska tas bort"
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Måleri för företag",
+      "text": "För byggfirmor och fastighetsägare.",
+      "icon": "shield",
+      "details": {
+        "summary": "Hedlunds Måleri samarbetar med byggfirmor och fastighetsägare i Borås och utför spackling, målning, tapetsering och ytbehandling i bostäder och kommersiella fastigheter.",
+        "includes": [
+          "Besök och genomgång av projektet",
+          "Spackling och ytbehandling",
+          "Målning och tapetsering",
+          "Epoxi- och dekorationsmålning",
+          "Brandskyddsmålning"
+        ],
+        "priceFactors": [
+          "Projektets storlek",
+          "Typ av lokal",
+          "Tidsplan",
+          "Specialbehandlingar"
+        ],
+        "rot": false
+      }
+    }
+  ],
+  "usps": [
+    "Certifierade enligt ISO 14001",
+    "Svanenmärkta produkter",
+    "Kostnadsfritt besök"
+  ],
+  "about": {
+    "heading": "Det personliga valet för målning i Borås",
+    "text": [
+      "Hedlunds Måleri har bas i Borås och hjälper både privatpersoner och företag. Företaget arbetar med öppen kommunikation och hållbara materialval.",
+      "De har flera servicebilar för små snabba jobb och uppger att de använder främst Svanenmärkta produkter."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. vad som ska målas, ungefärlig yta och när du vill att jobbet görs...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ0wPKwU6nWkYRpHI_KS0nB0E",
+  "theme": "charcoal",
+  "certifications": [
+    "ISO 14001 (enligt företaget)"
+  ],
+  "assumed": [
+    "Texterna bygger på hedlundsmaleri.se – omformulerade, bekräfta",
+    "Upptagningsområde (Borås)",
+    "Sajten visar två mobilnummer (070-208 76 79, 072-700 21 22) – vi visar växeln 033-22 27 50 från Google",
+    "Bilder och referensjobb kan läggas till",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning (meta description) och strukturerad företagsinformation om er verksamhet (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "målare",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-17"
+}
