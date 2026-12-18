@@ -1,0 +1,149 @@
+{
+  "rot": false,
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-18",
+  "slug": "plat-tak-boras",
+  "trade": "Plåtslagare",
+  "schemaType": "RoofingContractor",
+  "name": "Plåt & Tak i Borås",
+  "tagline": "Plåtslagare i Borås – byggnadsplåtslageri, vattenavrinning och bandtäckning",
+  "intro": "Plåt & Tak i Borås är ett plåtslageri med över 60 års historia som hjälper privatpersoner och företag i Borås med omnejd med byggnadsplåtslageri, takavvattning och bandtäckning av tak.",
+  "phone": "033-13 35 45",
+  "email": "info@plat-tak.se",
+  "orgNr": "556159-5991",
+  "address": {
+    "street": "Kilsundsgatan 7",
+    "postcode": "504 68",
+    "city": "Borås"
+  },
+  "serviceArea": [
+    "Borås"
+  ],
+  "services": [
+    {
+      "title": "Byggnadsplåtslageri",
+      "text": "Plåtbeslagningar av yttertak, fasadplåt, fönsterbleck och lister.",
+      "icon": "roof",
+      "details": {
+        "summary": "Plåt & Tak i Borås utför byggnadsplåtslageri i Borås med omnejd, från beslagning av yttertak till plåtarbeten på fasader. Byggnadsplåtslageri är ett hantverk där exakta mått och tätt utförda detaljer avgör hur länge arbetet håller.",
+        "includes": [
+          "Besiktning och mätning på plats",
+          "Beslagning av yttertak och takfot",
+          "Plåtarbeten på fasader",
+          "Fönsterbleck och lister",
+          "Skorstensbeklädnad och takkupor"
+        ],
+        "good": [
+          "Plåt som rostar eller släpper i skarvarna bör åtgärdas innan fukt når underlaget.",
+          "Rätt utförda anslutningar mot skorsten och takfönster är där de flesta läckor uppstår."
+        ],
+        "faq": [
+          {
+            "q": "Vad är byggnadsplåtslageri?",
+            "a": "Det är plåtarbeten på byggnader, till exempel beslagning av tak, plåtfasader, fönsterbleck och takavvattning. Plåt & Tak i Borås utför sådana arbeten i Borås med omnejd."
+          }
+        ],
+        "priceFactors": [
+          "Byggnadens form och antal detaljer",
+          "Val av material (t.ex. stål, aluminium, koppar)",
+          "Åtkomst och höjd",
+          "Om gammal plåt ska rivas först"
+        ]
+      }
+    },
+    {
+      "title": "Vattenavrinning",
+      "text": "Hängrännor, stuprör och rännkrokar som leder bort vattnet från fastigheten.",
+      "icon": "drop",
+      "details": {
+        "summary": "Plåt & Tak i Borås monterar hängrännor och stuprör i Borås med omnejd, så att regn och smältvatten leds bort från tak och fasad. Fungerande takavvattning skyddar husets grund och fasad mot fuktskador.",
+        "includes": [
+          "Genomgång av takets avvattning",
+          "Hängrännor och rännkrokar",
+          "Stuprör och utkastare",
+          "Anslutning till dagvattensystem",
+          "Byte av skadade delar"
+        ],
+        "good": [
+          "Rännor bör rensas från löv och barr minst en gång per år.",
+          "Läckande skarvar eller rännor som hänger snett är tecken på att något behöver åtgärdas."
+        ],
+        "priceFactors": [
+          "Takets längd och form",
+          "Antal stuprör och anslutningar",
+          "Val av material och färg",
+          "Åtkomst, t.ex. behov av ställning"
+        ]
+      }
+    },
+    {
+      "title": "Bandtäckning",
+      "text": "Bandtäckta tak i flera färger och bredder – ett underhållsfritt och snyggt tak.",
+      "icon": "shield",
+      "details": {
+        "summary": "Plåt & Tak i Borås bandtäcker tak i Borås med omnejd. Bandtäckning ger ett tätt plåttak med hög hållbarhet och lågt underhållsbehov, och finns i flera färger och bredder.",
+        "includes": [
+          "Besiktning av taket och underlaget",
+          "Underlagsduk och nödvändiga trädetaljer",
+          "Bandtäckning med stående falsar",
+          "Takfot, nock och genomföringar",
+          "Bortforsling av rivet material"
+        ],
+        "good": [
+          "Bandtäckta tak är mer underhållsfria än många andra takslag.",
+          "Ett tak med låg lutning kräver särskilt noggrann utförande av falsarna."
+        ],
+        "faq": [
+          {
+            "q": "Hur länge håller ett bandtäckt tak?",
+            "a": "Ett korrekt lagt plåttak kan hålla i flera decennier. Livslängden beror på material, lutning och hur väl taket underhålls."
+          }
+        ],
+        "priceFactors": [
+          "Takets yta och lutning",
+          "Valt material och färg",
+          "Om gammalt takmaterial ska rivas",
+          "Antal genomföringar och takkupor"
+        ]
+      }
+    }
+  ],
+  "usps": [
+    "Över 60 år i branschen",
+    "Medlemmar i Plåtslageriernas Riksförbund",
+    "Kostnadsfri offert"
+  ],
+  "about": {
+    "heading": "Plåtslageri i Borås med över 60 års erfarenhet",
+    "text": [
+      "Plåt & Tak i Borås har funnits i över 60 år och drivs i dag av tre delägare tillsammans med fyra anställda. Företaget vänder sig både till privatpersoner och företag.",
+      "De följer branschens riktlinjer och är medlemmar i Plåtslageriernas Riksförbund. Alla som hör av sig får en offert utan kostnad."
+    ]
+  },
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ0wPKwU6nWkYR-mzzkg1sEBc",
+  "theme": "slate",
+  "certifications": [
+    "Medlem i Plåtslageriernas Riksförbund (enligt företaget)"
+  ],
+  "assumed": [
+    "Texterna bygger på plat-tak.se – omformulerade, bekräfta",
+    "Upptagningsområde (Borås)",
+    "Vi visar växeln 033-13 35 45 och info@plat-tak.se",
+    "Bilder och referensjobb kan läggas till",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning (meta description), har den generiska sidtiteln \"Hem\" och saknar strukturerad företagsinformation om er verksamhet (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "plåtslagare",
+  "formHint": "T.ex. vilken typ av plåtarbete, takets ungefärliga yta och när du vill att jobbet görs..."
+}

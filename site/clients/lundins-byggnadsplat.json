@@ -1,0 +1,159 @@
+{
+  "rot": false,
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-18",
+  "slug": "lundins-byggnadsplat",
+  "trade": "Plåtslagare",
+  "schemaType": "RoofingContractor",
+  "name": "Lundins Byggnadsplåt",
+  "tagline": "Familjeägd plåtslagare i Göteborg sedan 1978 – taktäckning, zinkarbeten och garnering",
+  "intro": "Lundins Byggnadsplåt är ett familjeföretag som sedan 1978 utför byggnadsplåtslageri åt byggfirmor, bostadsrättsföreningar och privatpersoner i Göteborg.",
+  "phone": "031-28 05 88",
+  "email": "info@lundinsbyggnadsplat.se",
+  "orgNr": "556309-4381",
+  "address": {
+    "street": "Södra Långebergsgatan 26B",
+    "postcode": "421 32",
+    "city": "Västra Frölunda"
+  },
+  "serviceArea": [
+    "Västra Frölunda",
+    "Göteborg",
+    "Askim",
+    "Sisjön"
+  ],
+  "founded": 1978,
+  "services": [
+    {
+      "title": "Taktäckning",
+      "text": "Bandtäckning av tak och skorstenar med plåt, koppar, zink eller aluminium.",
+      "icon": "roof",
+      "details": {
+        "summary": "Lundins Byggnadsplåt utför taktäckning med plåt i Västra Frölunda och Göteborg, på både större fastigheter och mindre hus. Bandtäckta plåttak är hållbara och kräver lite underhåll när de är rätt utförda.",
+        "includes": [
+          "Mätning och materialval",
+          "Underlag och underlagsduk",
+          "Bandtäckning av tak",
+          "Beklädnad av skorstenar",
+          "Takhuvar och takavvattning"
+        ],
+        "good": [
+          "Koppar och zink ger ett tak med lång livslängd men kostar mer än stålplåt.",
+          "Plåtdetaljer runt skorsten och takfönster bör kontrolleras regelbundet."
+        ],
+        "priceFactors": [
+          "Takets yta och lutning",
+          "Material (plåt, koppar, zink, aluminium)",
+          "Antal detaljer som skorstenar och takkupor",
+          "Åtkomst och takhöjd"
+        ]
+      }
+    },
+    {
+      "title": "Zinkarbeten",
+      "text": "Takarbeten med zinkad plåt för hållbarhet och bra utseende.",
+      "icon": "shield",
+      "details": {
+        "summary": "Lundins Byggnadsplåt utför takarbeten med zinkad plåt i Västra Frölunda och Göteborg. Zinkad plåt skyddas mot rost och passar för både tak och detaljer på fasader.",
+        "includes": [
+          "Besiktning och mått",
+          "Tillverkning av plåtdetaljer efter önskemål",
+          "Montering av zinkplåt",
+          "Anslutningar och tätning",
+          "Efterkontroll"
+        ],
+        "good": [
+          "Specialtillverkade plåtdetaljer anpassas efter just ert hus."
+        ],
+        "priceFactors": [
+          "Mängd och typ av plåtdetaljer",
+          "Takets form och tillgänglighet",
+          "Om plåtdetaljer ska specialtillverkas"
+        ]
+      }
+    },
+    {
+      "title": "Garnering",
+      "text": "Plåtbeklädnad av utbyggnader, fasadpartier, fönsterbleck och takfötter på hus och stugor.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Lundins Byggnadsplåt garnerar utbyggnader och detaljer på hus och stugor i Västra Frölunda och Göteborg. Garnering skyddar utsatta kanter och anslutningar mot väder och fukt.",
+        "includes": [
+          "Mätning på plats",
+          "Tillverkning av plåtgarnering",
+          "Fönsterbleck och takfotsbeslag",
+          "Montering och tätning",
+          "Städning efter arbetet"
+        ],
+        "good": [
+          "Skadade fönsterbleck är en vanlig orsak till fuktskador i fönsterkarmar."
+        ],
+        "priceFactors": [
+          "Antal och storlek på detaljer",
+          "Material och färg",
+          "Åtkomst och höjd"
+        ]
+      }
+    },
+    {
+      "title": "Takavvattning och skorstensbeklädnad",
+      "text": "Hängrännor, stuprör, takhuvar och beklädnad av skorstenar.",
+      "icon": "drop",
+      "details": {
+        "summary": "Lundins Byggnadsplåt monterar hängrännor och stuprör samt klär skorstenar i Västra Frölunda och Göteborg. Ordentlig takavvattning leder bort vatten från tak och fasad.",
+        "includes": [
+          "Hängrännor och stuprör",
+          "Rännkrokar och utkastare",
+          "Beklädnad av skorsten",
+          "Takhuvar",
+          "Takfotsplåt"
+        ],
+        "priceFactors": [
+          "Takets längd och höjd",
+          "Antal stuprör",
+          "Material och färg",
+          "Om byggställning behövs"
+        ]
+      }
+    }
+  ],
+  "usps": [
+    "Familjeföretag sedan 1978",
+    "Fem personer i teamet",
+    "Arbetar med ID06"
+  ],
+  "about": {
+    "heading": "Plåtslageri i Göteborg sedan 1978",
+    "text": [
+      "Lundins Byggnadsplåt grundades 1978 och är ett familjeföretag där flera bröder arbetar tillsammans. I dag är de fem personer i företaget.",
+      "Kunderna är större och mindre byggfirmor, bostadsrättsföreningar och privatpersoner. Företaget är medlem i Plåt&Ventföretagen och arbetar med ID06."
+    ]
+  },
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJJSd2SIryT0YRp0JnmVZ-Dd8",
+  "theme": "charcoal",
+  "certifications": [
+    "Medlem i Plåt&Ventföretagen (enligt företaget)",
+    "ID06"
+  ],
+  "assumed": [
+    "Texterna bygger på lundinsbyggnadsplat.se – omformulerade, bekräfta",
+    "Upptagningsområde (Göteborg)",
+    "Sajten anger två adresser (Västra Frölunda och Askim) – vi visar Västra Frölunda och växeln 031-28 05 88",
+    "Bilder och referensjobb kan läggas till",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning (meta description) och huvudrubrik (h1) på startsidan samt strukturerad företagsinformation om er verksamhet (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "plåtslagare",
+  "formHint": "T.ex. vilken typ av plåtarbete, ungefärlig storlek och när du vill att jobbet görs..."
+}

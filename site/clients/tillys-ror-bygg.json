@@ -1,0 +1,164 @@
+{
+  "rot": true,
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-18",
+  "slug": "tillys-ror-bygg",
+  "trade": "Rörmokare",
+  "schemaType": "Plumber",
+  "name": "Tillys Rör & Byggteam",
+  "tagline": "VVS och bygg i Sävedalen – service, badrum och renovering i tredje generationen",
+  "intro": "Tillys är ett VVS-företag i tredje generationen som i dag även utför bygg- och renoveringsarbeten för privatpersoner, företag och föreningar i Storgöteborg.",
+  "phone": "031-26 13 30",
+  "email": "info@tillys.nu",
+  "orgNr": "556450-3141",
+  "address": {
+    "street": "Göteborgsvägen 85",
+    "postcode": "433 63",
+    "city": "Sävedalen"
+  },
+  "serviceArea": [
+    "Sävedalen",
+    "Partille",
+    "Göteborg",
+    "Mölndal",
+    "Lerum",
+    "Kungälv"
+  ],
+  "hours": "Mån–fre 07–16",
+  "services": [
+    {
+      "title": "Servicearbeten VVS",
+      "text": "Reparation av läckande rör, byte av blandare, stamledningar och värmesystem.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Tillys Rör & Byggteam utför servicearbeten inom vatten, avlopp och värme i Sävedalen och Storgöteborg. Företagets serviceavdelning tar sig an allt från mindre reparationer till byte av stamledningar och uppvärmningssystem.",
+        "includes": [
+          "Reparation av läckande rörledningar",
+          "Byte av blandare och armaturer",
+          "Byte av stamledningar",
+          "Arbeten på värmesystem",
+          "Felsökning vid akuta problem"
+        ],
+        "good": [
+          "Vid en vattenläcka: stäng huvudkranen först och ring sedan.",
+          "Ett litet dropp kan över tid ge stora fuktskador, så åtgärda det tidigt."
+        ],
+        "faq": [
+          {
+            "q": "Gör Tillys akuta jobb?",
+            "a": "Tillys Rör & Byggteam beskriver att de har snabb service vid akuta problem. Ring för att höra vad som går att lösa samma dag."
+          }
+        ],
+        "priceFactors": [
+          "Typ och omfattning av problemet",
+          "Om arbetet är akut",
+          "Åtkomst till rör och installationer",
+          "Material och delar som behövs"
+        ]
+      }
+    },
+    {
+      "title": "Badrum",
+      "text": "Nybyggnation och renovering av badrum – från rivning av rörsystem till färdig montering.",
+      "icon": "drop",
+      "details": {
+        "summary": "Tillys Rör & Byggteam bygger och renoverar badrum i Sävedalen och Storgöteborg, med VVS som utgångspunkt. I ett badrum samverkar VVS-montör, snickare, plattsättare och elektriker, och Tillys kan samordna arbetet.",
+        "includes": [
+          "Rivning av befintliga rörsystem",
+          "Nytt rörsystem och golvvärme",
+          "Tätskikt och kakel via samordning",
+          "Montering av sanitetsporslin och blandare",
+          "Slutbesiktning av installationen"
+        ],
+        "good": [
+          "Ett badrum ska ha ett godkänt tätskikt – välj ett företag som dokumenterar våtrumsarbetet.",
+          "Planera tidigt: leveranstider på inredning kan påverka tidplanen."
+        ],
+        "priceFactors": [
+          "Badrummets storlek",
+          "Om stammar eller golvbrunn ska bytas",
+          "Val av kakel, inredning och armaturer",
+          "Omfattning av el- och byggarbeten"
+        ]
+      }
+    },
+    {
+      "title": "Bygg och renovering",
+      "text": "Renoverings- och ombyggnadsarbeten som totalentreprenad.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Tillys Rör & Byggteam utför renoverings- och ombyggnadsarbeten i Sävedalen och Storgöteborg och är vana vid att driva projekt som totalentreprenör. Det ger en kontaktperson genom hela projektet.",
+        "includes": [
+          "Planering och kalkyl",
+          "Rivning och ombyggnad",
+          "Samordning av olika hantverkare",
+          "Byggarbeten och ytskikt",
+          "Slutbesiktning och överlämning"
+        ],
+        "priceFactors": [
+          "Projektets storlek",
+          "Omfattning av rörarbeten och våtrum",
+          "Material och standard",
+          "Behov av bygglov eller anmälan"
+        ]
+      }
+    },
+    {
+      "title": "Rör och VVS",
+      "text": "Vatten-, avlopps- och värmesystem för villor, fastigheter och företag.",
+      "icon": "pipe",
+      "details": {
+        "summary": "Tillys Rör & Byggteam utför VVS-arbeten med avlopp-, vatten- och värmesystem i Sävedalen och Storgöteborg. Företaget har en VVS-historia som går tillbaka till 1960-talet.",
+        "includes": [
+          "Vatten- och avloppsinstallationer",
+          "Värmesystem",
+          "Byte av ledningar",
+          "Installation vid ny- och ombyggnad",
+          "Kontroll och injustering"
+        ],
+        "priceFactors": [
+          "Systemets storlek och typ",
+          "Befintliga rörs skick",
+          "Åtkomst",
+          "Material"
+        ]
+      }
+    }
+  ],
+  "usps": [
+    "VVS i tredje generationen",
+    "Snabb service vid akuta problem",
+    "Tillys Rör sedan 1960-talet"
+  ],
+  "about": {
+    "heading": "VVS och bygg i Storgöteborg",
+    "text": [
+      "Tillys är ett VVS-företag i tredje generationen, grundat av farfar Harry och drivet vidare av Leif Tilly. VVS är bakgrunden och navet i det de gör.",
+      "I dag utför de både service- och byggarbeten för privatpersoner, företag och föreningar i Storgöteborg."
+    ]
+  },
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ9ffCqSD0T0YRtBtr-PPjEaM",
+  "theme": "forest",
+  "assumed": [
+    "Texterna bygger på tillys.nu – omformulerade, bekräfta",
+    "Upptagningsområde (utgår från Sävedalen enligt sajten)",
+    "Öppettider mån–fre 07–16 enligt sajten",
+    "ROT-avdrag gäller för arbete hos privatpersoner – bekräfta",
+    "Bilder och referensjobb kan läggas till",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning (meta description), har den generiska sidtiteln \"Hem\" och saknar strukturerad företagsinformation om er verksamhet (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "rörmokare",
+  "formHint": "T.ex. vad som behöver åtgärdas och om det är akut..."
+}

@@ -1,0 +1,139 @@
+{
+  "rot": true,
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-18",
+  "slug": "mipab",
+  "trade": "Målare",
+  "schemaType": "HousePainter",
+  "name": "Mipab",
+  "tagline": "Målare i Partille och Storgöteborg – nyproduktion, underhåll och service sedan 1995",
+  "intro": "Mipab (Modernt Interiörmåleri i Partille) är ett måleriföretag som sedan 1995 utför målningsarbeten i Storgöteborg, från nyproduktion och underhåll till snabba servicejobb.",
+  "phone": "031-44 24 30",
+  "email": "info@mipab.se",
+  "orgNr": "556508-6641",
+  "address": {
+    "street": "Eckens väg 12",
+    "postcode": "433 33",
+    "city": "Partille"
+  },
+  "serviceArea": [
+    "Partille",
+    "Göteborg",
+    "Mölndal",
+    "Härryda"
+  ],
+  "founded": 1995,
+  "services": [
+    {
+      "title": "Nyproduktion",
+      "text": "Invändigt och utvändigt måleri i villor, flerbostadshus och lokaler.",
+      "icon": "roller",
+      "details": {
+        "summary": "Mipab utför invändiga och utvändiga måleriarbeten vid nyproduktion i Partille och Storgöteborg, i villor, flerbostadshus och lokaler. Uppdragsgivarna är allt från stora byggaktörer till privatpersoner.",
+        "includes": [
+          "Spackling och slipning",
+          "Målning av väggar och tak",
+          "Målning av snickerier",
+          "Utvändig målning",
+          "Våtrumsarbeten"
+        ],
+        "good": [
+          "Vid nyproduktion är det viktigt att målarna kommer in i rätt skede, när byggfukten har torkat ut."
+        ],
+        "priceFactors": [
+          "Byggnadens yta och antal rum",
+          "Önskad ytfinish",
+          "Tidplan och samordning med övriga entreprenörer",
+          "Utvändigt eller invändigt"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Ombyggnation och underhåll",
+      "text": "Målning vid ombyggnad, lägenhetsreparationer och fasadmålning.",
+      "icon": "brush",
+      "details": {
+        "summary": "Mipab utför målningsarbeten vid ombyggnad och underhåll i Partille och Storgöteborg, stora som små. Det kan gälla lokaler, lägenhetsreparationer eller fasadmålning, och Mipab arbetar även med kulturmärkta hus.",
+        "includes": [
+          "Besiktning och kostnadsförslag",
+          "Förberedelse och skyddstäckning",
+          "Målning och tapetsering",
+          "Fasadmålning",
+          "Dekorationsmåleri"
+        ],
+        "good": [
+          "Regelbundet underhåll av målade ytor är billigare än att vänta tills underlaget skadas."
+        ],
+        "priceFactors": [
+          "Ytans storlek och skick",
+          "Förarbete som skrapning och spackling",
+          "Utvändigt eller invändigt",
+          "Behov av ställning eller lift"
+        ]
+      }
+    },
+    {
+      "title": "Servicearbeten",
+      "text": "Snabba målnings- och tapetseringsuppdrag med servicebil.",
+      "icon": "wallpaper",
+      "details": {
+        "summary": "Mipab har servicebilar som utför kortare målningsuppdrag med kort varsel i Partille och Storgöteborg. Det kan vara att måla om ett kök, tapetsera en fondvägg eller bättra efter en vattenskada.",
+        "includes": [
+          "Omläggning av enstaka rum",
+          "Tapetsering av fondvägg",
+          "Efterarbete efter vattenskada",
+          "Bättringsmålning",
+          "Måleri hos både privatpersoner och företag"
+        ],
+        "priceFactors": [
+          "Antal rum och ytor",
+          "Förarbete",
+          "Material och tapet",
+          "Hur snabbt arbetet ska utföras"
+        ],
+        "rot": true
+      }
+    }
+  ],
+  "usps": [
+    "Sedan 1995",
+    "ISO 9001 och ISO 14001 (enligt företaget)",
+    "Medlem i Måleriföretagen"
+  ],
+  "about": {
+    "heading": "Måleri i Storgöteborg sedan 1995",
+    "text": [
+      "Mipab bildades 1995 och är huvudsakligen verksamma i Storgöteborg. Enligt företaget har de ett 30-tal anställda.",
+      "Kunderna är allt från stora aktörer och allmännyttiga bostadsbolag till bostadsrättsföreningar och privatpersoner. Företaget är miljö- och kvalitetscertifierat enligt ISO 14001 och ISO 9001 och medlem i Måleriföretagen."
+    ]
+  },
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJY_U-joX2T0YRBnv6KViG5C8",
+  "theme": "navy",
+  "certifications": [
+    "ISO 9001 (enligt företaget)",
+    "ISO 14001 (enligt företaget)",
+    "Medlem i Måleriföretagen (enligt företaget)"
+  ],
+  "assumed": [
+    "Texterna bygger på mipab.se – omformulerade, bekräfta",
+    "Upptagningsområde (Storgöteborg enligt sajten)",
+    "ROT-avdrag gäller för arbete hos privatpersoner – bekräfta",
+    "Bilder och referensjobb kan läggas till",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt har den korta sidtiteln \"Mipab\" utan information om vad ni gör, saknar sökbeskrivning (meta description) och strukturerad företagsinformation om er verksamhet (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "målare",
+  "formHint": "T.ex. vad som ska målas, ungefärlig yta och när du vill att jobbet görs..."
+}

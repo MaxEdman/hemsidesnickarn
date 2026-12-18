@@ -1,0 +1,164 @@
+{
+  "rot": true,
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-18",
+  "slug": "partille-mur-puts",
+  "trade": "Murare",
+  "schemaType": "GeneralContractor",
+  "name": "Partille Mur och Puts",
+  "tagline": "Murare och putsare i Partille – fasader, skorstenar och öppna spisar",
+  "intro": "Partille Mur och Puts utför mur- och putsarbeten från mindre tegel- och putsreparationer till större ny- och ombyggnationer, och tar även byggservicearbeten.",
+  "phone": "0707-27 27 30",
+  "email": "lukas@partillemurochputs.se",
+  "orgNr": "559392-0274",
+  "address": {
+    "street": "Timmerslätt 19 D",
+    "postcode": "433 46",
+    "city": "Partille"
+  },
+  "serviceArea": [
+    "Partille",
+    "Göteborg",
+    "Mölndal",
+    "Härryda"
+  ],
+  "founded": 2007,
+  "services": [
+    {
+      "title": "Murade fasader",
+      "text": "Nymurning och renovering av tegelfasader, omfogning och fasadfogning.",
+      "icon": "tile",
+      "details": {
+        "summary": "Partille Mur och Puts murar och renoverar tegelfasader i Partille med omnejd. En välmurad och välfogad fasad skyddar huset mot fukt och håller i generationer.",
+        "includes": [
+          "Besiktning av fasaden",
+          "Nymurning av tegelfasad",
+          "Omfogning och fasadfogning",
+          "Byte av skadat tegel",
+          "Rengöring efter arbetet"
+        ],
+        "good": [
+          "Sprickor och lösa fogar släpper in fukt och bör åtgärdas i tid.",
+          "Omfogning är ofta billigare än att mura om hela fasaden."
+        ],
+        "faq": [
+          {
+            "q": "Hur vet jag om fasaden behöver omfogas?",
+            "a": "Smulande fog, sprickor eller fuktfläckar på insidan är tecken på att fogen behöver ses över. Partille Mur och Puts kan göra en bedömning på plats."
+          }
+        ],
+        "priceFactors": [
+          "Fasadens yta och höjd",
+          "Skick på befintlig fog och tegel",
+          "Behov av ställning",
+          "Valt tegel och fogfärg"
+        ]
+      }
+    },
+    {
+      "title": "Putsade fasader",
+      "text": "Putsning och renovering av putsade fasader, främst med mineraliska putssystem.",
+      "icon": "house",
+      "details": {
+        "summary": "Partille Mur och Puts putsar och renoverar putsade fasader i Partille med omnejd, och arbetar främst med mineraliska putssystem. Mineralisk puts är diffusionsöppen och passar många äldre och nyare hus.",
+        "includes": [
+          "Besiktning och provknackning av befintlig puts",
+          "Förberedelse av underlag",
+          "Putsning med mineraliskt putssystem",
+          "Renovering av skadad puts",
+          "Slutbehandling"
+        ],
+        "good": [
+          "Hål i putsen eller sprickor bör lagas innan vatten tränger in bakom ytskiktet."
+        ],
+        "priceFactors": [
+          "Fasadens yta och skick",
+          "Putssystem och finish",
+          "Om gammal puts ska knackas bort",
+          "Ställning och åtkomst"
+        ]
+      }
+    },
+    {
+      "title": "Skorstenar och öppna spisar",
+      "text": "Murning och renovering av skorstenar samt traditionellt murade spisar.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Partille Mur och Puts murar och renoverar skorstenar och bygger traditionellt murade spisar i Partille med omnejd. En skorsten utsätts för väder och värme och behöver ses över med jämna mellanrum.",
+        "includes": [
+          "Besiktning av skorsten",
+          "Omfogning och renovering",
+          "Nymurning",
+          "Traditionellt murade spisar, med eller utan insats",
+          "Anslutningar mot tak"
+        ],
+        "good": [
+          "Eldning i eldstad kräver att skorstenen är godkänd av sotare."
+        ],
+        "priceFactors": [
+          "Skorstenens höjd och skick",
+          "Åtkomst och behov av ställning",
+          "Typ av spis och insats"
+        ]
+      }
+    },
+    {
+      "title": "Grunder och ny-, om- och tillbyggnad",
+      "text": "Murade och putsade grunder samt arbeten i bl.a. lättbetong och leca.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Partille Mur och Puts utför grundarbeten och mur- och byggarbeten vid ny-, om- och tillbyggnader i Partille med omnejd, bland annat i lättbetong och leca. Företaget utför även byggarbeten i kombination med murning.",
+        "includes": [
+          "Murade och putsade grunder",
+          "Väggar i lättbetong och leca",
+          "Tillbyggnader och ombyggnader",
+          "Byggservicearbeten",
+          "Samordning med övriga hantverkare"
+        ],
+        "priceFactors": [
+          "Byggnadens storlek och utformning",
+          "Material",
+          "Markförhållanden",
+          "Omfattning av övriga byggarbeten"
+        ],
+        "rot": false
+      }
+    }
+  ],
+  "usps": [
+    "Etablerade 2007",
+    "F-skatt och ansvarsförsäkring",
+    "3 års byggaranti (enligt företaget)"
+  ],
+  "about": {
+    "heading": "Mur- och putsarbeten i Partille sedan 2007",
+    "text": [
+      "Partille Mur och Puts etablerades i januari 2007 och utför det mesta inom mur och puts, från små reparationer till större projekt.",
+      "Enligt företaget har de F-skatt och ansvarsförsäkring och lämnar alltid 3 års byggaranti. Offert är kostnadsfri."
+    ]
+  },
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJZV_NEjL3T0YRaOWm2jfs544",
+  "theme": "terracotta",
+  "assumed": [
+    "Texterna bygger på murochputs.se – omformulerade, bekräfta",
+    "Upptagningsområde utöver Partille (Göteborg, Mölndal, Härryda)",
+    "Kontaktadressen lukas@partillemurochputs.se är den som sajten visar",
+    "ROT-avdrag gäller för arbete hos privatpersoner – bekräfta",
+    "Bilder och referensjobb kan läggas till",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning (meta description), huvudrubrik (h1) på startsidan och strukturerad företagsinformation om er verksamhet (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "murare",
+  "formHint": "T.ex. vad som ska muras eller putsas, ungefärlig yta och när du vill att jobbet görs..."
+}
