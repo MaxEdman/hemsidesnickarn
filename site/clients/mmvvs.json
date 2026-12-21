@@ -1,0 +1,132 @@
+{
+  "rot": true,
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-21",
+  "slug": "mmvvs",
+  "trade": "VVS",
+  "schemaType": "Plumber",
+  "name": "MMVVS",
+  "tagline": "VVS-partner i Alingsås och Västsverige – värme, vatten och sanitet",
+  "intro": "MMVVS är ett VVS-företag i Alingsås som utför installationer inom värme, vatten och sanitet, från villor till större entreprenader.",
+  "phone": "070-091 77 53",
+  "email": "mats.johansson@mmvvs.com",
+  "address": {
+    "street": "Tokebackavägen 18b",
+    "postcode": "441 39",
+    "city": "Alingsås"
+  },
+  "serviceArea": [
+    "Alingsås"
+  ],
+  "services": [
+    {
+      "title": "Villor",
+      "text": "VVS-installationer i villor.",
+      "icon": "house",
+      "details": {
+        "summary": "MMVVS utför VVS-installationer i villor i Alingsås och Västsverige, inom värme, vatten och sanitet. Arbetet följer kundens önskemål och krav.",
+        "includes": [
+          "Installation av vatten och avlopp",
+          "Värmesystem",
+          "Sanitetsinstallationer",
+          "Badrum och kök",
+          "Felsökning vid problem"
+        ],
+        "priceFactors": [
+          "Husets storlek och ålder",
+          "Typ av installation",
+          "Om befintliga rör kan återanvändas",
+          "Material och produktval"
+        ],
+        "good": [
+          "Vid större VVS-arbeten är det bra att planera tillsammans med övriga hantverkare."
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Entreprenader",
+      "text": "VVS-entreprenader från projektering till slutförande.",
+      "icon": "pipe",
+      "details": {
+        "summary": "MMVVS arbetar med olika typer av VVS-entreprenader i Alingsås och Västsverige. Enligt företaget sköter de arbetet från projektstadiet till slutförande.",
+        "includes": [
+          "Planering och projektstyrning",
+          "Installation av värme, vatten och sanitet",
+          "Arbetsledning på plats",
+          "Samordning med övriga entreprenörer",
+          "Slutförande och överlämning"
+        ],
+        "priceFactors": [
+          "Projektets omfattning och tidplan",
+          "Typ av byggnad",
+          "Ritningar och krav från beställaren",
+          "Antal montörer som behövs"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Service",
+      "text": "Servicearbeten inom VVS.",
+      "icon": "wrench",
+      "details": {
+        "summary": "MMVVS utför servicearbeten inom VVS i Alingsås och Västsverige. Det kan handla om att åtgärda fel eller byta delar i befintliga installationer.",
+        "includes": [
+          "Felsökning",
+          "Byte av kranar och blandare",
+          "Åtgärd av läckage",
+          "Service på värmesystem",
+          "Åtgärder efter besiktning"
+        ],
+        "priceFactors": [
+          "Typ av fel",
+          "Material och reservdelar",
+          "Akut eller planerat arbete"
+        ],
+        "good": [
+          "Åtgärda små läckor tidigt – de kan ge fuktskador över tid."
+        ],
+        "rot": true
+      }
+    }
+  ],
+  "usps": [
+    "Värme, vatten och sanitet",
+    "Entreprenad, villa och service",
+    "Erfarna montörer (enligt företaget)"
+  ],
+  "about": {
+    "heading": "VVS-företag med bred kompetens",
+    "text": [
+      "MMVVS är ett VVS-företag som utför installationer inom värme, vatten och sanitet i Alingsås och Västsverige.",
+      "Enligt företaget har de kunskapen och resurserna för flera typer av entreprenader och sköter allt från projektstadiet till slutförande."
+    ]
+  },
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ--cR3KFSRUYRn3ZhRzriUuI",
+  "theme": "charcoal",
+  "certifications": [],
+  "assumed": [
+    "Texterna bygger på mmvvs.com – omformulerade, bekräfta",
+    "Upptagningsområde (Västsverige enligt sajten)",
+    "Kontakt via Mats Johansson – ange gärna gemensam adress",
+    "Företagets fullständiga namn och org.nr – bekräfta",
+    "ROT-avdrag för VVS-arbete hos privatpersoner – bekräfta",
+    "Bilder och referensjobb kan läggas till",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "outdated",
+    "note": "Er nuvarande sajt har en sidfot som fortfarande säger © 2022 och saknar sökbeskrivning (meta description).",
+    "schema": false
+  },
+  "searchTerm": "rörmokare",
+  "formHint": "T.ex. vad som ska installeras eller vilket fel det gäller..."
+}

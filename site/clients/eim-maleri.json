@@ -1,0 +1,167 @@
+{
+  "rot": true,
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-21",
+  "slug": "eim-maleri",
+  "trade": "Målare",
+  "schemaType": "HousePainter",
+  "name": "EIM Måleri",
+  "tagline": "Målare i Göteborg med omnejd – invändig och utvändig målning, spackling och tapetsering",
+  "intro": "EIM Måleri AB är ett lokalt måleriföretag i Göteborg som utför invändig och utvändig målning, spackling och tapetsering, med fokus på noggrant förarbete.",
+  "phone": "073-775 13 03",
+  "email": "info@eimmaleri.se",
+  "orgNr": "559440-5663",
+  "address": {
+    "street": "Långströmsgatan 16 B",
+    "postcode": "418 70",
+    "city": "Göteborg"
+  },
+  "serviceArea": [
+    "Göteborg"
+  ],
+  "services": [
+    {
+      "title": "Invändig målning",
+      "text": "Målning av väggar, tak, trappor och snickerier hemma eller på kontoret.",
+      "icon": "roller",
+      "details": {
+        "summary": "EIM Måleri målar väggar, tak, trappor och snickerier invändigt i Göteborg, i bostäder och på kontor. Resultatet blir jämnt och stilrent när underarbetet är gjort ordentligt.",
+        "includes": [
+          "Skydd av golv och möbler",
+          "Spackling och slipning",
+          "Målning av väggar och tak",
+          "Målning av trappor och snickerier",
+          "Städning efter avslutat arbete"
+        ],
+        "priceFactors": [
+          "Antal rum och ytor",
+          "Väggarnas skick och behov av förarbete",
+          "Val av färg och kulör",
+          "Höjd, trappor och svåråtkomliga ytor"
+        ],
+        "good": [
+          "Bra förarbete är det som avgör hur slutresultatet håller över tid."
+        ],
+        "faq": [
+          {
+            "q": "Kan man få ROT-avdrag på målning?",
+            "a": "Ja, privatpersoner kan få ROT-avdrag på arbetskostnaden för målning i sin bostad. Fråga EIM Måleri om hur det går till."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Utvändig målning",
+      "text": "Fasader, fönster och dörrar med väderbeständiga färger.",
+      "icon": "house",
+      "details": {
+        "summary": "EIM Måleri målar fasader, fönster och dörrar utvändigt i Göteborg med färger som tål väder och vind. Regelbunden målning skyddar träet och ger huset ett fräschare utseende.",
+        "includes": [
+          "Tvätt och skrapning av gamla ytor",
+          "Grundmålning där det behövs",
+          "Målning av fasad",
+          "Målning av fönster och dörrar",
+          "Bättringar av träverk"
+        ],
+        "priceFactors": [
+          "Husets storlek och skick",
+          "Behov av ställning eller lift",
+          "Typ av färg och antal strykningar",
+          "Väder och årstid"
+        ],
+        "good": [
+          "Utvändig målning görs helst under torra, milda perioder."
+        ],
+        "faq": [
+          {
+            "q": "Hur ofta behöver ett hus målas om?",
+            "a": "Det beror på material, väderstreck och tidigare behandling. Be EIM Måleri bedöma husets skick så får du ett konkret svar."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Spackling och dekorationsmålning",
+      "text": "Bredspackling samt dekorationsmålning som kalkfärg och betongkänsla.",
+      "icon": "brush",
+      "details": {
+        "summary": "EIM Måleri utför bredspackling och dekorationsmålning i Göteborg, till exempel med kalkfärg, betongkänsla och stucco. Det passar när en vägg ska bli ett särskilt inslag i rummet.",
+        "includes": [
+          "Bredspackling av väggar och tak",
+          "Slipning och underarbete",
+          "Kalkfärg",
+          "Betongkänsla",
+          "Stucco och andra specialtekniker"
+        ],
+        "priceFactors": [
+          "Ytans storlek och skick",
+          "Vald teknik och antal lager",
+          "Tidsåtgång för förarbete"
+        ],
+        "good": [
+          "Specialtekniker kräver ett jämnt underarbete för att få rätt uttryck."
+        ]
+      }
+    },
+    {
+      "title": "Tapetsering",
+      "text": "Professionell uppsättning av tapeter med snygga skarvar.",
+      "icon": "wallpaper",
+      "details": {
+        "summary": "EIM Måleri sätter upp tapeter i Göteborg, i hem och på kontor, med fokus på snygga skarvar. Tapetsering går ofta hand i hand med spackling och målning av övriga ytor.",
+        "includes": [
+          "Förberedelse av väggen",
+          "Uppmätning och tillskärning",
+          "Uppsättning av tapet",
+          "Skarvar och avslut",
+          "Målning av angränsande ytor"
+        ],
+        "priceFactors": [
+          "Antal väggar och rumshöjd",
+          "Typ av tapet och mönsterpassning",
+          "Befintlig tapet som ska tas bort"
+        ]
+      }
+    }
+  ],
+  "usps": [
+    "Gratis hembesök och rådgivning (enligt företaget)",
+    "Garanti på utfört arbete (enligt företaget)",
+    "ROT-avdrag direkt på fakturan",
+    "Godkänd för F-skatt"
+  ],
+  "about": {
+    "heading": "Måleri i Göteborg med fokus på noggrannhet",
+    "text": [
+      "EIM Måleri AB är ett lokalt måleriföretag i Göteborg med omnejd som utför invändig och utvändig målning, spackling och tapetsering.",
+      "Enligt företaget börjar ett uppdrag med ett kostnadsfritt hembesök och rådgivning om kulörer och material, följt av en tydlig offert."
+    ]
+  },
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJR8Sn-aqLT0YRfUcsb-VaBcs",
+  "theme": "terracotta",
+  "certifications": [
+    "Godkänd för F-skatt (enligt företaget)"
+  ],
+  "assumed": [
+    "Texterna bygger på eimmaleri.se – omformulerade, bekräfta",
+    "Upptagningsområde (Göteborg med omnejd enligt sajten)",
+    "Garanti och gratis hembesök är företagets egna uppgifter",
+    "ROT-avdrag gäller för arbete hos privatpersoner – bekräfta",
+    "Bilder och referensjobb kan läggas till",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar en tydlig huvudrubrik (h1) på startsidan och strukturerad företagsinformation (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "målare",
+  "formHint": "T.ex. vad som ska målas, ungefärlig yta och när du vill att jobbet görs..."
+}

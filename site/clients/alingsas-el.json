@@ -1,0 +1,168 @@
+{
+  "rot": true,
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-21",
+  "slug": "alingsas-el",
+  "trade": "Elektriker",
+  "schemaType": "Electrician",
+  "name": "Alingsås El & Teknik",
+  "tagline": "Elinstallationer, styr och regler och solenergi i Alingsås med omnejd",
+  "intro": "Alingsås El & Teknik AB är ett installationsföretag inom el och styrning som startades hösten 2013 och arbetar med allt från traditionell elinstallation till automation.",
+  "phone": "0322-121 26",
+  "email": "anders@elotek.se",
+  "orgNr": "556945-7897",
+  "address": {
+    "street": "Ängsvaktaregatan 9A",
+    "postcode": "441 38",
+    "city": "Alingsås"
+  },
+  "serviceArea": [
+    "Alingsås"
+  ],
+  "founded": 2013,
+  "services": [
+    {
+      "title": "Elinstallation",
+      "text": "Traditionell elinstallation för privatpersoner, företag och industri.",
+      "icon": "bolt",
+      "details": {
+        "summary": "Alingsås El & Teknik utför elinstallationer i Alingsås med omnejd, för både privatpersoner, företag, industrier och offentlig förvaltning. Arbetet omfattar traditionell elinstallation upp till större anläggningar.",
+        "includes": [
+          "Nyinstallation av el",
+          "Ombyggnation och tillägg",
+          "Byte av elcentral",
+          "Belysning och uttag",
+          "Dokumentation och egenkontroll"
+        ],
+        "priceFactors": [
+          "Byggnadens storlek och typ",
+          "Antal uttag, grupper och armaturer",
+          "Om befintlig installation behöver bytas",
+          "Tillgänglighet och tidplan"
+        ],
+        "good": [
+          "Elinstallationer ska utföras av ett registrerat elinstallationsföretag."
+        ],
+        "faq": [
+          {
+            "q": "Hur kontrollerar jag att ett elföretag är registrerat?",
+            "a": "Du kan slå upp företaget i Elsäkerhetsverkets register Kolla elföretaget."
+          }
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Styr och regler",
+      "text": "Automation, styrning och svagström för fastigheter och industri.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Alingsås El & Teknik arbetar med styr och regler, svagström, nätverk och automation i Alingsås med omnejd. Det handlar om att få tekniken i en anläggning att samverka och fungera pålitligt.",
+        "includes": [
+          "Styrsystem och automation",
+          "Svagström och nätverk",
+          "Felsökning i styrsystem",
+          "Ändringar i befintliga anläggningar",
+          "Ställverk"
+        ],
+        "priceFactors": [
+          "Anläggningens omfattning",
+          "Antal styrpunkter och system",
+          "Behov av programmering och idrifttagning"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Elservice och felsökning",
+      "text": "Service, felsökning och underhåll av elanläggningar.",
+      "icon": "shield",
+      "details": {
+        "summary": "Alingsås El & Teknik utför elservice och felsökning i Alingsås med omnejd. Har något slutat fungera hjälper de till att hitta felet och åtgärda det.",
+        "includes": [
+          "Felsökning av elfel",
+          "Byte av uttag och strömbrytare",
+          "Jordfelsbrytare och säkringar",
+          "Kontroll av befintlig installation",
+          "Åtgärder efter besiktning"
+        ],
+        "priceFactors": [
+          "Typ av fel och hur svårt det är att hitta",
+          "Material som behöver bytas",
+          "Om arbetet är akut eller kan planeras"
+        ],
+        "good": [
+          "Återkommande utlösta säkringar kan tyda på ett fel som bör undersökas."
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Solenergi och billaddare",
+      "text": "Installation av solceller och laddbox för elbil.",
+      "icon": "house",
+      "details": {
+        "summary": "Alingsås El & Teknik installerar solenergi och billaddare i Alingsås med omnejd. Det kan vara en laddbox på uppfarten eller en anläggning som producerar egen el.",
+        "includes": [
+          "Genomgång av elsystemet",
+          "Installation av laddbox",
+          "Installation av solcellsanläggning",
+          "Anslutning och uppkoppling",
+          "Information om drift och skötsel"
+        ],
+        "priceFactors": [
+          "Laddboxens eller anläggningens storlek",
+          "Avstånd till elcentralen",
+          "Om elcentralen behöver förstärkas",
+          "Takets utformning vid solceller"
+        ],
+        "good": [
+          "Elcentralen behöver ha tillräcklig kapacitet för en laddbox."
+        ],
+        "rot": true
+      }
+    }
+  ],
+  "usps": [
+    "Sedan 2013",
+    "Privat, företag, industri och offentlig sektor",
+    "Finns i Alingsås med omnejd"
+  ],
+  "about": {
+    "heading": "Installationsföretag inom el och styrning",
+    "text": [
+      "Alingsås El & Teknik AB startades hösten 2013 och arbetar med traditionell elinstallation samt allt från ställverk till svagström, nätverk och automation.",
+      "Enligt företaget läggs fokus på väl fungerande rutiner och kostnadsmedvetenhet, så att kunden ska känna sig trygg."
+    ]
+  },
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJq6qq6mdNRUYRjXhNLqEC_-c",
+  "theme": "forest",
+  "certifications": [
+    {
+      "name": "Registrerat elinstallationsföretag (enligt företaget, se Elsäkerhetsverkets register)",
+      "url": "https://www.elsakerhetsverket.se/"
+    }
+  ],
+  "assumed": [
+    "Texterna bygger på elotek.se – omformulerade, bekräfta",
+    "Upptagningsområde (Alingsås med omnejd enligt sajten)",
+    "E-postadress: vi har använt en av de publicerade (anders@elotek.se) – ange gärna en gemensam adress",
+    "ROT-avdrag för elarbete hos privatpersoner – bekräfta",
+    "Bilder och referensjobb kan läggas till",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning (meta description), en tydlig huvudrubrik (h1) på startsidan och strukturerad företagsinformation (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "elektriker",
+  "formHint": "T.ex. vad som ska installeras eller vilket fel det gäller..."
+}

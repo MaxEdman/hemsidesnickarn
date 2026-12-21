@@ -80,3 +80,10 @@ date,company,domain,place_id,reason
 2026-12-17,Filuni AB,filuni.se,,AB status unverified on own site
 2026-12-17,Magnus Roth Elentreprenad Stenungsund AB,mrelentreprenad.se,,email on other domain (elentr.se) not verified on own site
 2026-12-17,HS Rörentreprenad AB,hsror.se,,email on other domain (jsentreprenad.com)
+2026-12-21,T-Byggen Sverige AB,t-byggen.se,ChIJAQAAAH07RUYRbJQ2fiU4toc,large company (~130 staff)
+2026-12-21,Väst-El,vast-el.se,ChIJ-VuImv0JUEYRGSQYvb5OIQ4,AB status unverified
+2026-12-21,Celander Göteborg AB,celander.se,ChIJV1QdrSLyT0YRSTlSVeeEHj0,no honest pitch after re-check
+2026-12-21,VT Bygg AB,vtbygg.com,ChIJE4d4CWRvRUYRN0-t4kJokJc,no honest pitch after re-check (schema/description present)
+2026-12-21,Patriks Måleri i Fritsla AB,patriksmaleri.se,ChIJAQBw2MToT0YRSQ3OMNK5a1Q,site blocked automated fetch – could not re-verify
+2026-12-21,Simonsens Plåtslageri AB,simonsensplat.se,ChIJz_DulN1cRUYRksqcTwZU8P8,site unreachable – could not re-verify
+2026-12-21,Alafors Plåtslageri O Försäljn,alaforsplatab.se,ChIJr7T6YVtcRUYR1bWHqZQK4sI,site unreachable – could not re-verify

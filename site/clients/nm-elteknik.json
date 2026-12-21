@@ -1,0 +1,135 @@
+{
+  "rot": true,
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-21",
+  "slug": "nm-elteknik",
+  "trade": "Elektriker",
+  "schemaType": "Electrician",
+  "name": "NM Elteknik",
+  "tagline": "Elinstallationer och servicearbeten i Göteborg – för både företag och privatpersoner",
+  "intro": "NM Elteknik AB är ett elföretag i Göteborg som utför elinstallationer, servicearbeten och belysning, för både företag och privatpersoner.",
+  "phone": "0738-20 00 49",
+  "email": "niclas@nmelteknik.se",
+  "orgNr": "559142-1630",
+  "serviceArea": [
+    "Göteborg"
+  ],
+  "services": [
+    {
+      "title": "Elinstallationer",
+      "text": "Nyinstallationer och ominstallationer i bostad och lokal.",
+      "icon": "bolt",
+      "details": {
+        "summary": "NM Elteknik utför nyinstallationer och ominstallationer av el i Göteborg. De kan anlitas både för nya projekt och när en befintlig installation ska göras om.",
+        "includes": [
+          "Nyinstallation av el",
+          "Ominstallation i befintliga lokaler",
+          "Uttag, strömbrytare och armaturer",
+          "Byte av elcentral",
+          "Dokumentation och egenkontroll"
+        ],
+        "priceFactors": [
+          "Ytans storlek och antal rum",
+          "Antal uttag och grupper",
+          "Om befintliga ledningar kan återanvändas",
+          "Tidplan och tillgänglighet"
+        ],
+        "good": [
+          "Elinstallationer ska utföras av ett registrerat elinstallationsföretag."
+        ],
+        "faq": [
+          {
+            "q": "Hur kontrollerar jag att ett elföretag är registrerat?",
+            "a": "Du kan slå upp företaget i Elsäkerhetsverkets register Kolla elföretaget."
+          }
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Servicearbeten",
+      "text": "Felsökning och underhåll för företag och privatpersoner.",
+      "icon": "wrench",
+      "details": {
+        "summary": "NM Elteknik utför felsökning och underhåll av elanläggningar i Göteborg, för både företag och privatpersoner. Att åtgärda fel i tid hjälper till att hålla anläggningen säker.",
+        "includes": [
+          "Felsökning av elfel",
+          "Underhåll och översyn",
+          "Byte av komponenter",
+          "Kontroll av befintlig anläggning",
+          "Åtgärder efter besiktning"
+        ],
+        "priceFactors": [
+          "Typ av fel och hur svårt det är att hitta",
+          "Material som behöver bytas",
+          "Akut eller planerat arbete"
+        ],
+        "good": [
+          "Små fel är ofta lättare och billigare att åtgärda innan de växer."
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Belysning",
+      "text": "Belysning för hem, butik och kontor.",
+      "icon": "house",
+      "details": {
+        "summary": "NM Elteknik hjälper till med belysning i Göteborg, för både bostäder och kommersiella lokaler. Rätt ljus kan förbättra både trivsel och arbetsmiljö.",
+        "includes": [
+          "Planering av belysning",
+          "Installation av armaturer",
+          "Dimring och styrning",
+          "Utomhusbelysning",
+          "Byte till energisnåla lösningar"
+        ],
+        "priceFactors": [
+          "Antal armaturer och typ",
+          "Om nya ledningar behöver dras",
+          "Styrning och dimring",
+          "Takhöjd och åtkomst"
+        ],
+        "rot": true
+      }
+    }
+  ],
+  "usps": [
+    "Servar företag och privatpersoner",
+    "Egna projekt inom elinstallation",
+    "Godkända för F-skatt"
+  ],
+  "about": {
+    "heading": "Elföretag i Göteborg",
+    "text": [
+      "NM Elteknik AB är ett elföretag i Göteborg som arbetar med elinstallationer, servicearbeten och belysning.",
+      "Enligt företaget vill de bygga långsiktiga relationer genom god planering, proffsigt utförande och en öppen dialog."
+    ]
+  },
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJIRjrn62PT0YR3OFYChvdw7I",
+  "theme": "slate",
+  "certifications": [
+    "Godkända för F-skatt (enligt företaget)"
+  ],
+  "assumed": [
+    "Texterna bygger på nmelteknik.se – omformulerade, bekräfta",
+    "Gatuadress saknas på sajten – lämnad tom",
+    "Kontakt via Niclas Fjordsten (VD) – ange gärna gemensam adress",
+    "ROT-avdrag för elarbete hos privatpersoner – bekräfta",
+    "Bilder och referensjobb kan läggas till",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar en tydlig huvudrubrik (h1) på startsidan och strukturerad företagsinformation (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "elektriker",
+  "formHint": "T.ex. vad som ska installeras eller vilket fel det gäller..."
+}

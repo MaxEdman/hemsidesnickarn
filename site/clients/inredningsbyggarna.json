@@ -1,0 +1,151 @@
+{
+  "rot": true,
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-21",
+  "slug": "inredningsbyggarna",
+  "trade": "Snickare",
+  "schemaType": "GeneralContractor",
+  "name": "Inredningsbyggarna",
+  "tagline": "Kök och inredningssnickerier i Kungälv – egen tillverkning, mätning och montering",
+  "intro": "Inredningsbyggarna i Kungälv AB tillverkar kök och inredningssnickerier och mäter, tillverkar och monterar utan mellanhänder. Enligt företaget har de över 35 år i branschen.",
+  "phone": "0303-24 90 00",
+  "email": "info@inredningsbyggarna.se",
+  "address": {
+    "street": "Växelgatan 2",
+    "postcode": "442 40",
+    "city": "Kungälv"
+  },
+  "serviceArea": [
+    "Kungälv"
+  ],
+  "hours": "Mån–fre 07.00–16.00",
+  "services": [
+    {
+      "title": "Kök och köksluckor",
+      "text": "Måttanpassade köksluckor som passar de flesta stommar.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Inredningsbyggarna tillverkar måttanpassade köksluckor och kök i Kungälv. Luckorna kan anpassas till befintliga stommar, och företaget hjälper även till med planering och köksritning.",
+        "includes": [
+          "Planering och köksritning",
+          "Mätning på plats",
+          "Tillverkning av måttanpassade luckor",
+          "Montering",
+          "Bänkskivor, handtag och beslag"
+        ],
+        "priceFactors": [
+          "Köksets storlek och antal skåp",
+          "Typ av lucka och finish",
+          "Bänkskiva och beslag",
+          "Om stommar byts eller behålls"
+        ],
+        "good": [
+          "Köksluckor kan bytas även om stommarna behålls, om de är i gott skick."
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Specialsnickerier och inredning",
+      "text": "Skåp, garderober, badrumsmöbler och förvaring.",
+      "icon": "house",
+      "details": {
+        "summary": "Inredningsbyggarna tillverkar specialsnickerier och inredning i Kungälv, som skåp, garderober och badrumsmöbler. Allt tillverkas efter mått.",
+        "includes": [
+          "Måttanpassade skåp och garderober",
+          "Badrumsmöbler",
+          "Förvaringslösningar",
+          "Träbearbetning",
+          "Montering på plats"
+        ],
+        "priceFactors": [
+          "Mått och komplexitet",
+          "Material och finish",
+          "Antal enheter",
+          "Montering och eventuell anpassning"
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Corian och bänkskivor",
+      "text": "Tillverkning i Corian samt bänkskivor.",
+      "icon": "tile",
+      "details": {
+        "summary": "Inredningsbyggarna är Corian-producent och tillverkar bänkskivor i Kungälv. Det passar kök, badrum och offentliga miljöer.",
+        "includes": [
+          "Uppmätning",
+          "Tillverkning efter mått",
+          "Montering",
+          "Diskbänkar och blandare",
+          "Anpassning till miljön"
+        ],
+        "priceFactors": [
+          "Skivans storlek och form",
+          "Materialval",
+          "Antal utskärningar",
+          "Montering"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Dörrrenovering och sprutmålning",
+      "text": "Renovering av innerdörrar och sprutmålning.",
+      "icon": "brush",
+      "details": {
+        "summary": "Inredningsbyggarna renoverar innerdörrar och utför sprutmålning i Kungälv. Det kan ge luckor och dörrar en ny, jämn yta.",
+        "includes": [
+          "Genomgång av dörrar",
+          "Slipning och förbehandling",
+          "Sprutmålning",
+          "Montering",
+          "Bostadsanpassningar"
+        ],
+        "priceFactors": [
+          "Antal dörrar eller luckor",
+          "Skick och förarbete",
+          "Kulör och typ av färg"
+        ],
+        "rot": true
+      }
+    }
+  ],
+  "usps": [
+    "Över 35 år i branschen (enligt företaget)",
+    "Egen tillverkning – utan mellanhänder",
+    "Kunder: privat, fastighetsbolag och offentligt"
+  ],
+  "about": {
+    "heading": "Inredningssnickerier i Kungälv",
+    "text": [
+      "Inredningsbyggarna i Kungälv AB är specialister på kök och inredningssnickerier med egen tillverkning.",
+      "Enligt företaget mäter, tillverkar och monterar de utan mellanhänder och har över 35 år i branschen. Kunderna är privatpersoner, fastighetsbolag, kommuner och arkitekter."
+    ]
+  },
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJaYiZvd5gRUYRArwXj_YwA1s",
+  "theme": "navy",
+  "certifications": [],
+  "assumed": [
+    "Texterna bygger på inredningsbyggarna.se – omformulerade, bekräfta",
+    "Upptagningsområde (Kungälv med omnejd)",
+    "Öppettider enligt sajten – bekräfta",
+    "ROT-avdrag gäller för arbete hos privatpersoner – bekräfta",
+    "Bilder och referensjobb kan läggas till",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar en tydlig huvudrubrik (h1) på startsidan och strukturerad företagsinformation (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "snickare",
+  "formHint": "T.ex. kök, skåp eller dörrar du vill ha hjälp med..."
+}
