@@ -1,0 +1,148 @@
+{
+  "slug": "nilssons-hantverk",
+  "trade": "Målare och kakelsättare",
+  "schemaType": "HousePainter",
+  "name": "Nilssons Hantverk",
+  "tagline": "Kakel, klinker, måleri och badrum i Göteborg med omnejd",
+  "intro": "Lokalt hantverksföretag i Partille som utför kakel, klinker, måleri och renoveringar åt privatpersoner och företag – från idé till färdigt resultat.",
+  "phone": "070-722 41 09",
+  "email": "info@nilssonshantverk.se",
+  "address": {
+    "street": "Solnedgången 10",
+    "postcode": "433 34",
+    "city": "Partille"
+  },
+  "serviceArea": [
+    "Partille",
+    "Göteborg",
+    "Mölndal",
+    "Härryda",
+    "Lerum"
+  ],
+  "services": [
+    {
+      "title": "Kakel & klinker",
+      "text": "Plattsättning av kakel och klinker med fokus på kvalitet.",
+      "icon": "tile",
+      "details": {
+        "summary": "Nilssons Hantverk AB sätter kakel och klinker i bostäder och lokaler i Partille och Göteborg med omnejd. Ett bra plattsättningsarbete börjar med ett plant, rätt förberett underlag.",
+        "includes": [
+          "Kontroll och förberedelse av underlag",
+          "Planering av läggmönster och fogbild",
+          "Läggning av kakel eller klinker",
+          "Fogning",
+          "Silikonering och slutstädning"
+        ],
+        "good": [
+          "Stora format kräver ett ännu planare underlag."
+        ],
+        "faq": [
+          {
+            "q": "Kan man lägga klinker på befintligt golv?",
+            "a": "Ibland, men det beror på underlagets skick och höjdskillnader. Det bedöms på plats."
+          }
+        ],
+        "priceFactors": [
+          "Ytans storlek",
+          "Platt- eller klinkerformat och läggmönster",
+          "Skick på underlaget",
+          "Antal hörn, avslut och detaljer"
+        ]
+      }
+    },
+    {
+      "title": "Måleri",
+      "text": "Invändig och utvändig målning för privatpersoner och företag.",
+      "icon": "roller",
+      "details": {
+        "summary": "Nilssons Hantverk AB målar invändigt och utvändigt åt privatpersoner och företag i Partille och Göteborg med omnejd. Ett hållbart målningsresultat beror till stor del på förarbetet.",
+        "includes": [
+          "Skydd av golv och möbler",
+          "Spackling och slipning",
+          "Grundning vid behov",
+          "Målning av väggar, tak och snickerier",
+          "Efterarbete och städning"
+        ],
+        "good": [
+          "Målning av fasad kräver torrt väder och lämplig temperatur."
+        ],
+        "priceFactors": [
+          "Ytans storlek och skick",
+          "Antal strykningar och kulörbyte",
+          "Höjd och åtkomst",
+          "Typ av färg"
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Badrum & våtrum",
+      "text": "Badrumsrenovering med fokus på kvalitet, säkerhet och hållbara lösningar.",
+      "icon": "drop",
+      "details": {
+        "summary": "Nilssons Hantverk AB renoverar badrum och våtrum i Partille och Göteborg med omnejd. I ett våtrum är tätskikt och korrekt utförande avgörande för att undvika fuktskador.",
+        "includes": [
+          "Rivning av befintliga ytor",
+          "Kontroll av underlag",
+          "Tätskikt",
+          "Kakel och klinker",
+          "Slutbesiktning av arbetet"
+        ],
+        "good": [
+          "Tätskiktet är det viktigaste i ett våtrum – be alltid om dokumentation av utfört arbete."
+        ],
+        "faq": [
+          {
+            "q": "Hur lång tid tar en badrumsrenovering?",
+            "a": "Det varierar med omfattning, men räkna ofta med flera veckor för en komplett renovering inklusive torktider."
+          }
+        ],
+        "priceFactors": [
+          "Badrummets storlek",
+          "Omfattning (ytskikt eller totalrenovering)",
+          "Val av material",
+          "Om rör, el eller golvvärme berörs av andra yrkesgrupper"
+        ],
+        "rot": true
+      }
+    }
+  ],
+  "usps": [
+    "Kakel, måleri och renovering",
+    "För både privatpersoner och företag",
+    "Kostnadsfri offert"
+  ],
+  "about": {
+    "heading": "Lokalt hantverksföretag i Partille",
+    "text": [
+      "Nilssons Hantverk AB är ett lokalt hantverksföretag med fokus på kvalitet och kundnöjdhet. Vi arbetar med kakel, klinker, måleri och renovering.",
+      "Vi arbetar strukturerat och håller en tydlig kommunikation med kunden från planering till färdigt resultat."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. vad som ska göras (badrum, målning...), ungefärlig yta och önskad tidpunkt...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJl25ukZD2T0YRWM7h9rlMqZk",
+  "theme": "terracotta",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "assumed": [
+    "Texterna bygger på nilssonshantverk.se – omformulerade, bekräfta",
+    "Upptagningsområde (Partille, Göteborg, Mölndal, Härryda, Lerum)",
+    "Antal år i branschen och certifieringar (t.ex. branschregler för våtrum) – inget angivet på sajten",
+    "E-post: info@ visas",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning på startsidan och strukturerad företagsinformation (schema.org) om företaget.",
+    "schema": false
+  },
+  "searchTerm": "målare",
+  "updated": "2026-12-22"
+}

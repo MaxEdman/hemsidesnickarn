@@ -1,0 +1,181 @@
+{
+  "slug": "inhab-maleri",
+  "trade": "Målare",
+  "schemaType": "HousePainter",
+  "name": "Inhab Måleri",
+  "tagline": "Måleri för industri, bostadsrättsföreningar och privatpersoner i Göteborg",
+  "intro": "Inhab Måleri utför måleriarbeten åt företag, offentlig verksamhet, bostadsrättsföreningar och privatpersoner. Vi arbetar med fasader, väggar, golv samt rostskydds- och brandskyddsmålning.",
+  "phone": "0766-12 16 22",
+  "email": "thomas@inhab.se",
+  "orgNr": "556550-1623",
+  "founded": 2011,
+  "address": {
+    "street": "Ovädersgatan 8B",
+    "postcode": "418 34",
+    "city": "Göteborg"
+  },
+  "serviceArea": [
+    "Göteborg",
+    "Mölndal",
+    "Partille",
+    "Kungsbacka",
+    "Härryda"
+  ],
+  "services": [
+    {
+      "title": "Invändig målning och tapetsering",
+      "text": "Målning och tapetsering av lägenheter, trapphus, loftgångar och garage.",
+      "icon": "roller",
+      "details": {
+        "summary": "Inhab Måleri målar och tapetserar inomhusmiljöer i Göteborg – allt från lägenheter till trapphus, loftgångar och garage. Ett jämnt resultat bygger på noggrant förarbete.",
+        "includes": [
+          "Skydd av golv och inredning",
+          "Spackling och slipning",
+          "Grundning",
+          "Målning eller tapetsering",
+          "Slutstädning och genomgång"
+        ],
+        "good": [
+          "Trapphus och allmänna utrymmen planeras ofta i etapper för att störa så lite som möjligt."
+        ],
+        "priceFactors": [
+          "Ytans storlek och skick",
+          "Antal lägenheter eller utrymmen",
+          "Typ av ytskikt",
+          "Tillträde och tidsplan"
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Utvändig målning",
+      "text": "Fasadtvätt, fasadmålning, takmålning och fönstermålning.",
+      "icon": "brush",
+      "details": {
+        "summary": "Inhab Måleri utför fasadtvätt, fasadmålning, takmålning och fönstermålning i Göteborg med omnejd. Alla projekt startar med en behovsanalys eftersom underlaget avgör vilken färg och metod som passar.",
+        "includes": [
+          "Behovsanalys av underlag",
+          "Tvätt av ytan",
+          "Skrap, spackling och lagning",
+          "Grundning och målning",
+          "Slutkontroll"
+        ],
+        "good": [
+          "Utvändig målning görs helst under torr och varm årstid."
+        ],
+        "priceFactors": [
+          "Fasadens storlek och höjd",
+          "Skick på befintlig färg",
+          "Ställning eller lift",
+          "Val av färgtyp"
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Våtrumssystem",
+      "text": "Målning och ytskikt i våtrum utförda enligt certifierat system.",
+      "icon": "drop",
+      "details": {
+        "summary": "Inhab Måleri utför arbeten i våtrum med certifierat våtrumssystem i Göteborg med omnejd. I våtrum är rätt utförande extra viktigt för att skydda byggnaden mot fukt.",
+        "includes": [
+          "Kontroll av underlag",
+          "Förbehandling",
+          "Våtrumssystem enligt tillverkarens anvisningar",
+          "Slutkontroll"
+        ],
+        "good": [
+          "Be om dokumentation av utförda våtrumsarbeten."
+        ],
+        "priceFactors": [
+          "Rummets storlek",
+          "Typ av system",
+          "Skick på underlaget"
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Brandskydds- och rostskyddsmålning",
+      "text": "Brandskydd för stål, balkar och bärande konstruktioner samt rostskydd av utsatt stål.",
+      "icon": "shield",
+      "details": {
+        "summary": "Inhab Måleri utför brandskyddsmålning av stål, balkar och bärande konstruktioner samt rostskyddsmålning av stål som är utsatt för rostangrepp, åt företag och fastighetsägare i Göteborg med omnejd.",
+        "includes": [
+          "Genomgång av krav och underlag",
+          "Förbehandling av stålet",
+          "Applicering av brandskyddsfärg eller rostskydd",
+          "Skikttjockleksmätning och kontroll"
+        ],
+        "good": [
+          "Krav på brandskydd bestäms av byggnadens brandskyddsdokumentation."
+        ],
+        "priceFactors": [
+          "Konstruktionens storlek och åtkomst",
+          "Krav på brandklass",
+          "Stålets skick vid start",
+          "Miljö (inomhus/utomhus)"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Serviceavtal och totalentreprenad",
+      "text": "Ramavtal med löpande arbete mot slutkund och totalentreprenad vid målningsuppdrag.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Inhab Måleri har ramavtal och löpande serviceavtal samt åtar sig totalentreprenad vid målningsuppdrag i Göteborg med omnejd, för företag, bostadsrättsföreningar och offentlig verksamhet.",
+        "includes": [
+          "Gemensam genomgång av behov",
+          "Tidsplan",
+          "Löpande uppföljning",
+          "Rapportering och fakturering"
+        ],
+        "priceFactors": [
+          "Uppdragets omfattning",
+          "Antal objekt",
+          "Avtalstyp (löpande eller fast pris)"
+        ],
+        "rot": false
+      }
+    }
+  ],
+  "usps": [
+    "Sedan 2011",
+    "16 medarbetare",
+    "Våtrumscertifierade"
+  ],
+  "about": {
+    "heading": "Målerifirma i Göteborg sedan 2011",
+    "text": [
+      "Inhab Måleri har sedan starten 2011 vuxit till en verksamhet med 16 medarbetare. Vi målar väggar, fasader och golv och utför även rostskydds- och brandskyddsmålning.",
+      "Våra medarbetare är välutbildade hantverkare med lång erfarenhet, och vi utför jobben enligt avtalad tidplan."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. typ av objekt (lägenhet, fasad, trapphus), ungefärlig yta och önskad tidpunkt...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJHbWvji2NT0YR5tDH7VfNoHc",
+  "theme": "slate",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "assumed": [
+    "Texterna bygger på inhabmaleri.se – omformulerade, bekräfta",
+    "Upptagningsområde (Göteborg, Mölndal, Partille, Kungsbacka, Härryda)",
+    "ROT-avdrag gäller bara privatpersoner – bekräfta vad som erbjuds",
+    "E-post: thomas@inhab.se visas – finns en gemensam adress?",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning på startsidan och strukturerad företagsinformation (schema.org) om företaget.",
+    "schema": false
+  },
+  "searchTerm": "målare",
+  "updated": "2026-12-22"
+}

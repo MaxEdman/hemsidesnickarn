@@ -1,0 +1,182 @@
+{
+  "slug": "boras-platslageri",
+  "trade": "Plåtslagare",
+  "schemaType": "RoofingContractor",
+  "name": "Borås Plåtslageri",
+  "tagline": "Plåtarbeten, tegeltak och fasader i Borås och Västsverige",
+  "intro": "Borås Plåtslageri AB är det lilla byggbolaget med den stora kompetensen – 16 personer som utför plåtslageri, tak, tätskikt och fasadarbeten åt privatpersoner, företag och bostadsrättsföreningar.",
+  "phone": "033-10 33 43",
+  "email": "info@borasplatslageri.se",
+  "address": {
+    "street": "Johannelundsgatan 34",
+    "postcode": "506 40",
+    "city": "Borås"
+  },
+  "serviceArea": [
+    "Borås",
+    "Göteborg",
+    "Jönköping",
+    "Ulricehamn",
+    "Varberg"
+  ],
+  "services": [
+    {
+      "title": "Band- och skivtäckning",
+      "text": "Hållbar plåttäckning av tak.",
+      "icon": "roof",
+      "details": {
+        "summary": "Borås Plåtslageri AB utför band- och skivtäckning av tak i Borås och Västra Götaland. Plåttak är ett lätt och hållbart takmaterial som med rätt utförande håller många decennier.",
+        "includes": [
+          "Besiktning av tak och underlag",
+          "Underlagspapp och ventilation",
+          "Läggning av plåtbanor eller skivor",
+          "Infästning och falsning",
+          "Anslutningar mot skorsten och genomföringar"
+        ],
+        "good": [
+          "Bra ventilation under plåttaket är viktigt för att undvika kondens."
+        ],
+        "faq": [
+          {
+            "q": "Hur länge håller ett plåttak?",
+            "a": "Ett korrekt lagt plåttak håller ofta flera decennier. Takets underhåll och plåtens kvalitet spelar roll."
+          }
+        ],
+        "priceFactors": [
+          "Takets yta och lutning",
+          "Plåttyp och kulör",
+          "Antal genomföringar",
+          "Om gammal taktäckning ska rivas"
+        ]
+      }
+    },
+    {
+      "title": "Tegeltak",
+      "text": "Läggning och omläggning av tegeltak.",
+      "icon": "house",
+      "details": {
+        "summary": "Borås Plåtslageri AB lägger och renoverar tegeltak i Borås och Västra Götaland. Ett tegeltak kräver ett bra underarbete, men kan hålla i över 40 år när det läggs och sköts rätt.",
+        "includes": [
+          "Besiktning av taket",
+          "Byte av underlagstäckning vid behov",
+          "Läggning av läkt och tegelpannor",
+          "Plåtdetaljer: vindskivor, skorstensinklädnad, hängrännor",
+          "Rengöring och slutkontroll"
+        ],
+        "good": [
+          "Tegelpannor blir ofta vackrare med åldern men taket behöver ses över regelbundet."
+        ],
+        "priceFactors": [
+          "Takets yta och lutning",
+          "Pannor – nya eller återanvända",
+          "Skick på underlag",
+          "Antal detaljer och genomföringar"
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Garneringar av tak och fasad",
+      "text": "Plåtgarneringar som skyddar anslutningar och kanter.",
+      "icon": "shield",
+      "details": {
+        "summary": "Borås Plåtslageri AB tillverkar och monterar plåtgarneringar på tak och fasader i Borås med omnejd – till exempel vindskivor, fotplåtar och inklädnader.",
+        "includes": [
+          "Mätning på plats",
+          "Tillverkning av plåtdetaljer",
+          "Montering",
+          "Tätning av anslutningar"
+        ],
+        "good": [
+          "Välgjorda garneringar skyddar mot att vatten tränger in vid kanter och anslutningar."
+        ],
+        "priceFactors": [
+          "Antal löpmeter och detaljer",
+          "Plåttyp och kulör",
+          "Åtkomst och höjd"
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Fasadarbeten",
+      "text": "Fasadbeklädnad och fasadarbeten.",
+      "icon": "brush",
+      "details": {
+        "summary": "Borås Plåtslageri AB utför fasadarbeten i Borås och Västra Götaland, till exempel beklädnad och renovering av fasader.",
+        "includes": [
+          "Genomgång av fasad och underlag",
+          "Reglar och vindskydd vid behov",
+          "Montering av fasadmaterial",
+          "Detaljer och avslut",
+          "Slutkontroll"
+        ],
+        "priceFactors": [
+          "Fasadens yta och höjd",
+          "Material",
+          "Ställningsbehov",
+          "Skick på befintlig fasad"
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Bygg & konstruktion",
+      "text": "Bygg- och konstruktionsarbeten.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Borås Plåtslageri AB utför bygg- och konstruktionsarbeten i Borås och Västra Götaland tillsammans med sina tak- och fasadarbeten, så att allt kan levereras av samma företag.",
+        "includes": [
+          "Genomgång av underlag",
+          "Planering och tidplan",
+          "Utförande",
+          "Slutkontroll"
+        ],
+        "priceFactors": [
+          "Projektets omfattning",
+          "Material",
+          "Åtkomst och tidplan"
+        ],
+        "rot": false
+      }
+    }
+  ],
+  "usps": [
+    "16 personer i arbetsgruppen",
+    "Plåtslagare, snickare och tätskiktsmontörer",
+    "Privat, företag och bostadsrättsföreningar"
+  ],
+  "about": {
+    "heading": "Det lilla byggbolaget med den stora kompetensen",
+    "text": [
+      "Borås Plåtslageri AB har 16 personer fördelade på plåtslagare, snickare, tätskikts- och pappmontörer.",
+      "Vi utför jobb både i och utanför Borås, bland annat i Göteborg, Jönköping och andra platser i Västra Götaland, Halland och Bohuslän."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. typ av tak eller fasad, ungefärlig yta, ort och önskad tidpunkt...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ_ymKUC2nWkYR1L-cuuM45L0",
+  "theme": "charcoal",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "assumed": [
+    "Texterna bygger på borasplatslageri.se – omformulerade, bekräfta",
+    "Upptagningsområde: sajten nämner Borås, Göteborg, Jönköping, Västra Götaland, Halland och Bohuslän – vilka ska visas?",
+    "ROT-avdrag per tjänst antaget – bekräfta",
+    "E-post: info@ visas",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning på startsidan och strukturerad företagsinformation (schema.org) om företaget.",
+    "schema": false
+  },
+  "searchTerm": "plåtslagare",
+  "updated": "2026-12-22"
+}

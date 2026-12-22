@@ -1,0 +1,199 @@
+{
+  "slug": "billdals-betong-bygg",
+  "trade": "Byggföretag",
+  "schemaType": "GeneralContractor",
+  "name": "Billdals Betong & Bygg",
+  "tagline": "Betong, grunder och snickeri i Billdal och södra Göteborg",
+  "intro": "Familjeföretag söder om Göteborg med över ett decennium i branschen. Vi grundlägger, gjuter, gräver och snickrar – från husgrunder och murar till altaner – åt både privatpersoner och företag.",
+  "phone": "0765-83 03 35",
+  "email": "info@billdalsbetongochbygg.se",
+  "orgNr": "559121-5479",
+  "address": {
+    "street": "Årekärrsvägen 103",
+    "postcode": "427 40",
+    "city": "Billdal"
+  },
+  "serviceArea": [
+    "Billdal",
+    "Göteborg",
+    "Kungsbacka",
+    "Mölndal",
+    "Härryda"
+  ],
+  "services": [
+    {
+      "title": "Betong",
+      "text": "Platsgjuten armerad betong: murar, stödmurar, väggar, trappor och poolkonstruktioner.",
+      "icon": "house",
+      "details": {
+        "summary": "Billdals Betong & Bygg AB utför platsgjuten armerad betong i Billdal och södra Göteborg – bland annat murar, stödmurar, betongtrappor och poolkonstruktioner. Platsgjuten betong formas efter just er tomt och ger en stark, långlivad konstruktion.",
+        "includes": [
+          "Genomgång av ritning och förutsättningar på plats",
+          "Formsättning och armering",
+          "Gjutning",
+          "Avjämning och efterbehandling",
+          "Avformning och uppstädning"
+        ],
+        "good": [
+          "Betong behöver tid att härda – planera in väder och årstid.",
+          "Större konstruktioner kan kräva bygglov eller konstruktionsritning."
+        ],
+        "priceFactors": [
+          "Konstruktionens storlek och utformning",
+          "Markförhållanden och åtkomst",
+          "Armeringsmängd",
+          "Ytfinish (t.ex. slipad eller borstad)"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Husgrunder",
+      "text": "Nya husgrunder samt renovering och förstärkning av befintliga grunder.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Billdals Betong & Bygg AB gjuter nya husgrunder och renoverar eller förstärker befintliga grunder i Billdal med omnejd. En bra grund är förutsättningen för att hela huset ska stå stabilt i decennier.",
+        "includes": [
+          "Markarbete och uppmätning",
+          "Dränering och isolering vid behov",
+          "Armering och formsättning",
+          "Gjutning av platta eller sockel",
+          "Kontroll av nivåer och mått"
+        ],
+        "good": [
+          "Vid fuktproblem i källare eller krypgrund bör grunden och dräneringen ses över tidigt."
+        ],
+        "faq": [
+          {
+            "q": "Behövs bygglov för en ny grund?",
+            "a": "Det beror på vad som ska byggas på grunden. Ett nytt hus eller en större tillbyggnad kräver normalt bygglov – kontrollera med kommunen."
+          }
+        ],
+        "priceFactors": [
+          "Husets storlek och typ av grund",
+          "Markens beskaffenhet",
+          "Behov av grävning, schakt och bortforsling",
+          "Om dränering eller isolering ingår"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Grävning",
+      "text": "Grävning och markarbeten inför bygge, trädgård och anläggning.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Billdals Betong & Bygg AB utför grävning och markarbeten i Billdal med omnejd, till exempel inför husgrund, altan, mur eller trädgårdsanläggning. Rätt förberedd mark är grunden för ett hållbart resultat.",
+        "includes": [
+          "Utsättning och markering",
+          "Schaktning med maskin",
+          "Planering och avjämning av mark",
+          "Bortforsling eller omfördelning av massor",
+          "Återfyllning vid behov"
+        ],
+        "good": [
+          "Kontrollera alltid var el-, vatten- och fibertrådar går innan det grävs (t.ex. via Ledningskollen)."
+        ],
+        "priceFactors": [
+          "Hur mycket massor som ska grävas och forslas bort",
+          "Markens typ (jord, lera, berg)",
+          "Maskinens tillgång till arbetsplatsen",
+          "Ledningar och annat som måste hanteras"
+        ]
+      }
+    },
+    {
+      "title": "Snickeri och altaner",
+      "text": "Altaner, byggprojekt och snickeriarbeten – även köksrenovering.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Billdals Betong & Bygg AB bygger altaner och utför snickeriarbeten och renoveringar i Billdal och södra Göteborg. En altan byggs anpassad efter hemmets stil och tomtens läge, med material som tål svenskt väder.",
+        "includes": [
+          "Planering och måttagning",
+          "Grund eller plintar",
+          "Stomme och trall",
+          "Räcken och trappor",
+          "Slutbesiktning tillsammans med kunden"
+        ],
+        "good": [
+          "En altan över en viss höjd eller nära tomtgräns kan kräva bygglov eller bygganmälan."
+        ],
+        "faq": [
+          {
+            "q": "Behöver man bygglov för en altan?",
+            "a": "Ofta inte, men det beror på höjd, placering och kommunens regler. Kontrollera med kommunen innan bygget startar."
+          }
+        ],
+        "priceFactors": [
+          "Altanens storlek och höjd över mark",
+          "Val av material (tryckimpregnerat, kompositmaterial m.m.)",
+          "Räcken, trappor och extra detaljer",
+          "Markförhållanden"
+        ]
+      }
+    },
+    {
+      "title": "Putsning",
+      "text": "Putsning av fasader och ytor som ger ett skyddande, jämnt resultat.",
+      "icon": "brush",
+      "details": {
+        "summary": "Billdals Betong & Bygg AB utför putsning av fasader och andra ytor i Billdal med omnejd. Putsen skyddar underlaget mot väder och ger en jämn, hållbar yta.",
+        "includes": [
+          "Genomgång av underlag",
+          "Rengöring och förbehandling",
+          "Grundning vid behov",
+          "Putsning i flera skikt",
+          "Slutfinish"
+        ],
+        "good": [
+          "Putsen behöver torka under lämpliga temperaturer – arbetet planeras därefter."
+        ],
+        "priceFactors": [
+          "Ytans storlek och skick",
+          "Typ av puts och finish",
+          "Ställningsbehov",
+          "Förarbete som reparation av underlag"
+        ],
+        "rot": true
+      }
+    }
+  ],
+  "usps": [
+    "Familjeföretag",
+    "Över 20 års samlad erfarenhet",
+    "Privatpersoner och företag"
+  ],
+  "about": {
+    "heading": "Familjeföretag med bas söder om Göteborg",
+    "text": [
+      "Billdals Betong & Bygg AB är ett familjeföretag grundat av Biagio Sansone, som har över 20 års erfarenhet av byggprojekt och betong. Företaget har funnits i över ett decennium.",
+      "Vi erbjuder grävning, platsgjuten armerad betong och snickeri – med särskild expertis inom betongkonstruktioner."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. vad som ska byggas eller gjutas, ungefärlig storlek, adress och önskad tidpunkt...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ7W9OGBvtT0YRoawT5WeAAB4",
+  "theme": "forest",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "assumed": [
+    "Texterna bygger på billdalsbetongochbygg.se – omformulerade, bekräfta",
+    "Upptagningsområde (Billdal, Göteborg, Kungsbacka, Mölndal, Härryda)",
+    "Vilka tjänster som ska ha ROT-avdrag (putsning/snickeri antas, betongarbeten ej)",
+    "E-post: info@ visas",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning på startsidan och strukturerad företagsinformation (schema.org) om företaget.",
+    "schema": false
+  },
+  "searchTerm": "byggfirma",
+  "updated": "2026-12-22"
+}

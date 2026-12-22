@@ -1,0 +1,172 @@
+{
+  "slug": "sjuharads-ror",
+  "trade": "Rörmokare",
+  "schemaType": "Plumber",
+  "name": "Sjuhärads Rör",
+  "tagline": "VVS och värmepumpar i Dalsjöfors, Borås och Sjuhärad",
+  "intro": "VVS-företag från Dalsjöfors, mellan Borås och Ulricehamn. Vi installerar, byter och reparerar VVS och installerar värmepumpar åt både privatkunder och företag.",
+  "phone": "0763-17 50 53",
+  "email": "info@sjuharadsror.se",
+  "address": {
+    "street": "Boråsvägen 5",
+    "postcode": "516 33",
+    "city": "Dalsjöfors"
+  },
+  "serviceArea": [
+    "Dalsjöfors",
+    "Borås",
+    "Ulricehamn",
+    "Vårgårda",
+    "Svenljunga"
+  ],
+  "services": [
+    {
+      "title": "VVS-service",
+      "text": "Reparation och byte av blandare, WC-stolar, varmvattenberedare, radiatorer och mer.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Sjuhärads Rör utför VVS-service i Dalsjöfors, Borås och Sjuhärad – till exempel byte av blandare, WC-stol, varmvattenberedare, radiatorer och ventiler. Små läckor är lätta att åtgärda tidigt men kan orsaka stora fuktskador om de får vara kvar.",
+        "includes": [
+          "Felsökning på plats",
+          "Byte eller reparation av blandare och ventiler",
+          "Byte av WC-stol och varmvattenberedare",
+          "Byte av radiatorer och vattenmätarkonsol",
+          "Provtryckning och kontroll"
+        ],
+        "good": [
+          "Stäng av vattnet vid huvudkranen vid en akut läcka."
+        ],
+        "faq": [
+          {
+            "q": "Vad gör jag vid en vattenläcka?",
+            "a": "Stäng huvudkranen, torka upp vatten och kontakta en rörmokare. Meddela även hemförsäkringen vid större skador."
+          }
+        ],
+        "priceFactors": [
+          "Typ av fel och omfattning",
+          "Vilka delar som behöver bytas",
+          "Åtkomst till rör och installationer",
+          "Om jobbet är akut"
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Värmepumpar",
+      "text": "Rådgivning, energikalkyl och installation av bergvärme, luft/vatten och frånluft.",
+      "icon": "bolt",
+      "details": {
+        "summary": "Sjuhärads Rör rådgivar kring och installerar värmepumpar – bergvärme, luft/vatten och frånluft – i Dalsjöfors, Borås och Sjuhärad. Rätt värmepump beror på husets energibehov, och därför börjar vi med en energikalkyl.",
+        "includes": [
+          "Genomgång av husets behov och energikalkyl",
+          "Val av värmepump",
+          "Installation",
+          "Anslutning mot befintligt värmesystem",
+          "Igångkörning och genomgång"
+        ],
+        "good": [
+          "Husets värmebehov avgör vilken storlek på värmepump som lämpar sig."
+        ],
+        "faq": [
+          {
+            "q": "Vilken värmepump passar mitt hus?",
+            "a": "Det beror på husets energiförbrukning, tomt och befintligt system. En energikalkyl ger underlag för valet."
+          }
+        ],
+        "priceFactors": [
+          "Typ av värmepump",
+          "Husets storlek och energibehov",
+          "Befintligt värmesystem",
+          "Borrning eller markarbete vid bergvärme"
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Renovering",
+      "text": "VVS-installationer vid nybyggnation, tillbyggnad och renovering.",
+      "icon": "pipe",
+      "details": {
+        "summary": "Sjuhärads Rör utför VVS-installationer vid nybyggnation, tillbyggnad och renovering i Dalsjöfors, Borås och Sjuhärad – från idé till färdig installation.",
+        "includes": [
+          "Planering av VVS-lösning",
+          "Rördragning",
+          "Installation av vatten och avlopp",
+          "Montering av sanitetsporslin och blandare",
+          "Provtryckning och slutkontroll"
+        ],
+        "good": [
+          "Planera VVS tidigt i en renovering – det påverkar både golv, väggar och tidplan."
+        ],
+        "priceFactors": [
+          "Projektets omfattning",
+          "Antal våtrum och tappställen",
+          "Skick på befintliga rör",
+          "Samordning med övriga hantverkare"
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Entreprenad",
+      "text": "Planering och utförande av VVS-totalentreprenad.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Sjuhärads Rör tar sig an VVS-totalentreprenader i Dalsjöfors, Borås och Sjuhärad och hjälper till från planering till färdigt utförande.",
+        "includes": [
+          "Genomgång av underlag och ritningar",
+          "Tidplan och kalkyl",
+          "Utförande av VVS-arbeten",
+          "Samordning med övriga entreprenörer",
+          "Slutkontroll och överlämning"
+        ],
+        "priceFactors": [
+          "Projektets storlek",
+          "Antal installationer",
+          "Tidplan",
+          "Samordning med övriga yrkesgrupper"
+        ],
+        "rot": false
+      }
+    }
+  ],
+  "usps": [
+    "Över 10 års erfarenhet",
+    "Privat och företag",
+    "Värmepumpar från NIBE, CTC och Bosch"
+  ],
+  "about": {
+    "heading": "VVS-företag från Dalsjöfors",
+    "text": [
+      "Sjuhärads Rör ägs och drivs av Andreas Bellstam, som har erfarenhet från både små installationer och stora VVS-entreprenader.",
+      "Vi utför alla förekommande typer av VVS-arbeten för privatkunder och företag."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. vad som ska göras (läcka, byte, värmepump), adress och önskad tidpunkt...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJJ1GkBfUmyq8RJIN58GHd8E8",
+  "theme": "navy",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "assumed": [
+    "Texterna bygger på sjuharadsror.se – omformulerade, bekräfta",
+    "Upptagningsområde (Dalsjöfors, Borås, Ulricehamn, Vårgårda, Svenljunga)",
+    "Erfarenhet: sajten anger både över 10 och över 15 år – vilket stämmer?",
+    "Märken (NIBE, CTC, Bosch) hämtade från sajten – bekräfta",
+    "Telefon: 0763-175053 enligt sajten (Google saknar nummer)",
+    "E-post: info@ visas",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "outdated",
+    "note": "Er nuvarande sajt har kvar platshållartext (\"Lorem ipsum\") under Om företaget och saknar sökbeskrivning på startsidan."
+  },
+  "searchTerm": "rörmokare",
+  "updated": "2026-12-22"
+}
