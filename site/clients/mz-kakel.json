@@ -1,0 +1,184 @@
+{
+ "slug": "mz-kakel",
+ "trade": "Plattsättare",
+ "schemaType": "GeneralContractor",
+ "name": "M&Z Kakel Bygg",
+ "tagline": "Kakel, plattsättning och renovering av badrum i Lerum med omnejd",
+ "intro": "M&Z Kakel Bygg AB är certifierade yrkesplattsättare som erbjuder helhetslösningar inom torr- och våtrumsrenoveringar, med måleri, snickeri, rör och el som tillval.",
+ "phone": "073-581 24 67",
+ "email": "info@mzkakel.se",
+ "address": {
+  "street": "Kullgårdsvägen 15 G",
+  "postcode": "443 35",
+  "city": "Lerum"
+ },
+ "serviceArea": [
+  "Lerum",
+  "Göteborg",
+  "Partille",
+  "Alingsås",
+  "Härryda"
+ ],
+ "services": [
+  {
+   "title": "Kakel & plattsättning",
+   "text": "Kakel och klinker för torra och våta utrymmen.",
+   "icon": "tile",
+   "details": {
+    "summary": "M&Z Kakel Bygg sätter kakel och klinker i badrum och andra utrymmen i Lerum och Göteborg med omnejd. Ett bra resultat börjar med ett rätt förberett underlag.",
+    "includes": [
+     "Kontroll och förberedelse av underlag",
+     "Planering av läggmönster",
+     "Läggning av kakel och klinker",
+     "Fogning",
+     "Silikonering och slutstädning"
+    ],
+    "priceFactors": [
+     "Ytans storlek",
+     "Plattornas format och läggmönster",
+     "Underlagets skick",
+     "Antal hörn och avslut"
+    ],
+    "good": [
+     "Stora plattor kräver ett ännu planare underlag.",
+     "I våtrum ska ett godkänt tätskikt finnas under plattorna."
+    ],
+    "faq": [
+     {
+      "q": "Kan man lägga nytt kakel över gammalt?",
+      "a": "Ibland, men det beror på underlagets skick och fuktförhållanden. M&Z Kakel Bygg bedömer det på plats."
+     }
+    ]
+   }
+  },
+  {
+   "title": "Badrumsrenovering",
+   "text": "Totalrenovering av våtrum.",
+   "icon": "drop",
+   "details": {
+    "summary": "M&Z Kakel Bygg renoverar badrum och andra våtrum i Lerum och Göteborg med omnejd. Som helhetsleverantör kan företaget samordna flera moment i ett uppdrag.",
+    "includes": [
+     "Rivning av befintligt badrum",
+     "Tätskikt i våtzon",
+     "Kakel och klinker",
+     "Rör- och elarbeten vid behov",
+     "Slutbesiktning och städning"
+    ],
+    "priceFactors": [
+     "Badrummets storlek",
+     "Skick på golv och väggar",
+     "Val av material",
+     "Om rör och el behöver flyttas"
+    ],
+    "good": [
+     "Ett badrum bör ha ett godkänt tätskikt – det är det viktigaste skyddet mot fuktskador."
+    ]
+   }
+  },
+  {
+   "title": "Måleri & tapetsering",
+   "text": "Målnings- och tapetseringsarbeten.",
+   "icon": "roller",
+   "details": {
+    "summary": "M&Z Kakel Bygg utför målnings- och tapetseringsarbeten i Lerum och Göteborg med omnejd. Bra förarbete avgör hur länge ytskiktet håller.",
+    "includes": [
+     "Spackling och slipning",
+     "Grundmålning",
+     "Målning av tak och väggar",
+     "Tapetsering",
+     "Städning efter arbetet"
+    ],
+    "priceFactors": [
+     "Ytans storlek",
+     "Underlagets skick",
+     "Antal strykningar",
+     "Tapetens typ"
+    ],
+    "good": [
+     "Förarbetet står för en stor del av slutresultatet."
+    ]
+   }
+  },
+  {
+   "title": "Snickeri & markarbeten",
+   "text": "Snickeriarbeten och markarbeten.",
+   "icon": "hammer",
+   "details": {
+    "summary": "M&Z Kakel Bygg utför snickeriarbeten och markarbeten i Lerum och Göteborg med omnejd. Företaget kan ta flera typer av arbeten i ett uppdrag.",
+    "includes": [
+     "Genomgång av arbetet",
+     "Material och inköp",
+     "Utförande",
+     "Anpassning till befintlig miljö",
+     "Slutstädning"
+    ],
+    "priceFactors": [
+     "Arbetets omfattning",
+     "Materialval",
+     "Tillgänglighet",
+     "Tidsåtgång"
+    ]
+   }
+  },
+  {
+   "title": "Rörläggning & el",
+   "text": "VVS-, rörläggnings- och elarbeten.",
+   "icon": "wrench",
+   "details": {
+    "summary": "M&Z Kakel Bygg utför VVS-, rörläggnings- och elarbeten som del av renoveringar i Lerum och Göteborg med omnejd. Elarbeten får bara utföras av behörig elinstallatör.",
+    "includes": [
+     "Rördragning vid ombyggnad",
+     "Montering av blandare och sanitet",
+     "Elarbeten vid renovering",
+     "Samordning med övriga moment",
+     "Test och kontroll"
+    ],
+    "priceFactors": [
+     "Omfattning",
+     "Befintliga ledningars skick",
+     "Antal tappställen och uttag",
+     "Tillgänglighet"
+    ],
+    "rot": true
+   }
+  }
+ ],
+ "usps": [
+  "Certifierade yrkesplattsättare",
+  "Helhetsleverantör för torr- och våtrum",
+  "Kostnadsfri offert"
+ ],
+ "about": {
+  "heading": "Plattsättare i Lerum",
+  "text": [
+   "M&Z Kakel Bygg AB är certifierade yrkesplattsättare som erbjuder professionell kvalitet till konkurrenskraftiga priser.",
+   "Som helhetsleverantör tar företaget totalentreprenad och renovering, och samarbetar nära med erfarna byggherrar."
+  ]
+ },
+ "rot": true,
+ "formHint": "T.ex. typ av arbete (badrum, kakel...), ungefärlig yta och önskad tidpunkt...",
+ "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJIa8GKM9XRUYR7bL7LbeFJ_Y",
+ "theme": "terracotta",
+ "form": {
+  "provider": "none"
+ },
+ "preview": {
+  "enabled": true,
+  "madeBy": "Hemsidesnickarn",
+  "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+ },
+ "assumed": [
+  "Texterna bygger på mzkakel.se – omformulerade, bekräfta",
+  "Upptagningsområde (Lerum, Göteborg, Partille, Alingsås, Härryda)",
+  "Certifiering: sajten anger 'certifierade yrkesplattsättare' – vilken certifiering bekräftas",
+  "Antal år i branschen – inget angivet",
+  "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+ ],
+ "audit": {
+  "website": "ok",
+  "note": "Er nuvarande sajt saknar sökbeskrivning på startsidan och strukturerad företagsinformation (schema.org) om företaget.",
+  "schema": false
+ },
+ "searchTerm": "plattsättare",
+ "updated": "2026-12-23"
+}

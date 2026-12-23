@@ -1,0 +1,156 @@
+{
+ "slug": "holmens-rorgille",
+ "trade": "VVS-installatör",
+ "schemaType": "Plumber",
+ "name": "Holmens Rörgille",
+ "tagline": "Värme, vatten och sanitet för bygg, kommun och bostadsföretag i Göteborg",
+ "intro": "Holmens Rörgille AB är helhetsleverantör inom värme, vatten och sanitet – helentreprenad, stambyte och service åt privatpersoner, företag och kommuner i Göteborg med omnejd.",
+ "phone": "031-21 36 90",
+ "email": "info@holmensrorgille.se",
+ "address": {
+  "street": "Exportgatan 73",
+  "postcode": "422 46",
+  "city": "Hisings Backa"
+ },
+ "serviceArea": [
+  "Hisings Backa",
+  "Göteborg",
+  "Hisingen",
+  "Mölndal",
+  "Partille"
+ ],
+ "services": [
+  {
+   "title": "Nyproduktion & entreprenad",
+   "text": "Helhetslösningar inom VVS och installation för nyproduktion och entreprenader.",
+   "icon": "pipe",
+   "details": {
+    "summary": "Holmens Rörgille utför VVS-installationer i nyproduktion och entreprenader i Hisings Backa och Göteborg. Företaget erbjuder rördragning, lokalanpassningar och stambyte.",
+    "includes": [
+     "Planering och projektering",
+     "Rördragning för värme, vatten och avlopp",
+     "Lokalanpassningar",
+     "Montering av sanitetsporslin och blandare",
+     "Provtryckning och injustering"
+    ],
+    "priceFactors": [
+     "Byggnadens storlek och antal våningar",
+     "Antal tappställen och radiatorer",
+     "Entreprenadform",
+     "Tidplan och tillgänglighet"
+    ],
+    "rot": false
+   }
+  },
+  {
+   "title": "Stambyte",
+   "text": "Byte av stammar i flerbostadshus och fastigheter.",
+   "icon": "pipe",
+   "details": {
+    "summary": "Holmens Rörgille utför stambyte i fastigheter i Hisings Backa och Göteborg. Ett stambyte byter ut de gamla vatten- och avloppsstammarna i huset.",
+    "includes": [
+     "Förberedelse och information till boende",
+     "Rivning av gamla stammar",
+     "Montering av nya stammar",
+     "Återställning efter arbetet",
+     "Tryckprovning och dokumentation"
+    ],
+    "priceFactors": [
+     "Antal lägenheter och våningar",
+     "Stammarnas skick och åtkomlighet",
+     "Om badrum ska renoveras samtidigt",
+     "Tidplan"
+    ],
+    "good": [
+     "Stammar har en teknisk livslängd, ofta uppemot 50 år, men skicket varierar.",
+     "Ett stambyte planeras bäst tillsammans med eventuell badrumsrenovering."
+    ],
+    "rot": false
+   }
+  },
+  {
+   "title": "Service & reparation",
+   "text": "Planerade och akuta servicearbeten på rör, blandare och toaletter.",
+   "icon": "wrench",
+   "details": {
+    "summary": "Holmens Rörgille utför service och reparation av blandare, toalettstolar och rör i Hisings Backa och Göteborg. Företaget tar både planerade och akuta serviceuppdrag.",
+    "includes": [
+     "Felsökning av läckor",
+     "Byte av blandare och toalettstolar",
+     "Reparation av rör",
+     "Planerade serviceuppdrag",
+     "Serviceuppdrag åt fastighetsbolag"
+    ],
+    "priceFactors": [
+     "Felets art och åtkomst",
+     "Behov av reservdelar",
+     "Om det är akut",
+     "Antal åtgärder per besök"
+    ],
+    "good": [
+     "Stäng huvudkranen och kontakta rörmokare om ett rör läcker kraftigt."
+    ]
+   }
+  },
+  {
+   "title": "Konsultation & offert",
+   "text": "Planering, konstruktion och utförande av rörläggningssystem.",
+   "icon": "drop",
+   "details": {
+    "summary": "Holmens Rörgille erbjuder konsultation och offerter för general- och totalentreprenader inom VVS i Göteborg. Företaget hjälper till med planering och optimering av bland annat värmesystem.",
+    "includes": [
+     "Genomgång av projektets förutsättningar",
+     "Planering och konstruktion",
+     "Optimering av värmesystem",
+     "Injustering av klimatkyla",
+     "Offert för general- eller totalentreprenad"
+    ],
+    "priceFactors": [
+     "Projektets omfattning",
+     "Entreprenadform",
+     "Befintliga system",
+     "Tidplan"
+    ],
+    "rot": false
+   }
+  }
+ ],
+ "usps": [
+  "Helhetsleverantör inom värme, vatten och sanitet",
+  "Privatpersoner, företag och kommuner",
+  "Göteborg med omnejd"
+ ],
+ "about": {
+  "heading": "VVS-företag i Hisings Backa",
+  "text": [
+   "Holmens Rörgille AB utför konsultation, installation och reparation inom värme och sanitet för bygg, kommun och bostadsföretag.",
+   "Företaget har lång erfarenhet av helentreprenad, stambyte och service inom VVS."
+  ]
+ },
+ "rot": true,
+ "formHint": "T.ex. typ av arbete (service, stambyte, nyinstallation), plats och när det ska göras...",
+ "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJV5DQHob0T0YRxNQpXW0rw18",
+ "theme": "forest",
+ "form": {
+  "provider": "none"
+ },
+ "preview": {
+  "enabled": true,
+  "madeBy": "Hemsidesnickarn",
+  "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+ },
+ "assumed": [
+  "Texterna bygger på holmensrorgille.se – omformulerade, bekräfta",
+  "Upptagningsområde (Göteborg med omnejd – exakta kommuner antagna)",
+  "Antal år i branschen och certifieringar – inget angivet på sajten",
+  "ROT-avdrag: visas men gäller bara privatpersoner",
+  "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+ ],
+ "audit": {
+  "website": "ok",
+  "note": "Er nuvarande sajt saknar sökbeskrivning på startsidan och strukturerad företagsinformation (schema.org) om företaget.",
+  "schema": false
+ },
+ "searchTerm": "rörmokare",
+ "updated": "2026-12-23"
+}

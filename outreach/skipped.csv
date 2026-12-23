@@ -91,3 +91,18 @@ date,company,domain,place_id,reason
 2026-12-22,ACB Bygg AB,acbbygg.se,,"no honest pitch after re-check (has meta description, only 1 B gap)"
 2026-12-22,Elinväst AB,elinvast.se,,"no honest pitch after re-check (schema markup present)"
 2026-12-22,Radmans Bygg Service AB,radmans.se,,"email only on other domain (radmans.eu) – skipped to be safe"
+2026-12-23,Chemelex Sweden AB,raychemgolvvarme.se,,large international company – not a small local firm
+2026-12-23,Målericentrum Askim AB,malericentrum.se,ChIJU7Px_4nyT0YRjwnZBw7Qb1k,"no honest pitch after re-check (lorem ipsum is in a hidden/template part; site has meta description, schema, viewport)"
+2026-12-23,MFB Byggentreprenader AB,mfbbyggentreprenad.se,ChIJm3sVyHZlRUYRZ9r0yxtfFjo,"no honest pitch after re-check (has description, schema, h1)"
+2026-12-23,Emil Lundgren AB,emillundgren.se,ChIJh0l-b7H0T0YRfmfL4Og27mw,part of VINCI Energies – large group
+2026-12-23,Tak Compagniet Sverige,brabyggare.se,ChIJM3ArKmvzT0YR9DzkfVYDnvA,"email/site belongs to directory (brabyggare.se), not the company"
+2026-12-23,Taras Interior,taras.se,ChIJI86rKIX2T0YRm-02CyO1l0o,manufacturer/kundtjanst – not a tradesperson; AB status not re-confirmed
+2026-12-23,Elterm i Alingsås AB,elterm.se,ChIJ4cxhb2RSRUYRnZn15FMLzmw,part of Bad & Värme chain – franchise
+2026-12-23,Borås Rör & Sanitet,borasror.se,,AB status unverified (no AB in name or org.nr)
+2026-12-23,Jonnys ELservice och Kunskap AB,jelok.se,,schema.org markup present and no email on site
+2026-12-23,Jordnära Elteknik Väst AB,jordnaraelteknik.se,,AB status unverified on own site; no email found on homepage
+2026-12-23,Edvalls Elektriska AB,edvalls.com,,"no honest pitch after re-check (site redirects to edvallselektriska.se, has title and markup)"
+2026-12-23,Dida Bygg AB,didabyggab.se,,no honest pitch after re-check (meta description and schema present)
+2026-12-23,Treson El,tresonel.se,,AB status unverified
+2026-12-23,MR Eltjänst AB,mreltjanst.se,,no honest pitch after re-check (schema present)
+2026-12-23,Westman El AB,westmanel.se,,"not prioritised – 23+ employees, many personal emails"

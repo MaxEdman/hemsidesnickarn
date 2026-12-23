@@ -1,0 +1,171 @@
+{
+ "slug": "holst-elektriska",
+ "trade": "Elektriker",
+ "schemaType": "Electrician",
+ "name": "Holst Elektriska",
+ "tagline": "Elektriker i Göteborg för renovering, service och nyproduktion",
+ "intro": "Holst Elektriska utför el-, tele- och datainstallationer i bostäder, kontor och industri – både vid renovering och nyproduktion, med särskilt intresse för belysning.",
+ "phone": "0703 - 10 05 10",
+ "email": "info@holstelektriska.se",
+ "address": {
+  "street": "Backadalsgatan 39B",
+  "postcode": "422 56",
+  "city": "Hisings Backa"
+ },
+ "serviceArea": [
+  "Hisings Backa",
+  "Göteborg",
+  "Hisingen",
+  "Mölndal",
+  "Partille"
+ ],
+ "services": [
+  {
+   "title": "Elinstallation",
+   "text": "El-, tele- och datainstallationer i bostäder, kontor och industri.",
+   "icon": "bolt",
+   "details": {
+    "summary": "Holst Elektriska utför elinstallationer i bostäder, kontor och industri i Hisings Backa och Göteborg. Arbetet planeras så att installationen blir framtidssäker.",
+    "includes": [
+     "Genomgång av behov och underlag",
+     "Dragning av kablar och rör",
+     "Montering av uttag, strömbrytare och elcentral",
+     "Tele- och datainstallation",
+     "Test och besiktning av anläggningen"
+    ],
+    "priceFactors": [
+     "Antal uttag och armaturer",
+     "Om huset byggs nytt eller renoveras",
+     "Elcentralens skick",
+     "Tillgänglighet till befintliga kabelvägar"
+    ],
+    "good": [
+     "Elarbeten får bara utföras av behörig elinstallatör.",
+     "En framtidssäker installation har ofta extra tomrör och plats i elcentralen."
+    ],
+    "faq": [
+     {
+      "q": "Får jag göra elarbeten själv?",
+      "a": "Enklare arbeten som byte av lampa är tillåtna, men fasta installationer ska utföras av ett registrerat elinstallationsföretag som Holst Elektriska."
+     }
+    ]
+   }
+  },
+  {
+   "title": "Belysning",
+   "text": "Planering och installation av belysning med kunskap och intresse för ljus.",
+   "icon": "bolt",
+   "details": {
+    "summary": "Holst Elektriska planerar och installerar belysning i hem, kontor och lokaler i Hisings Backa och Göteborg. Företaget har ett särskilt stort intresse för belysning.",
+    "includes": [
+     "Genomgång av rummets användning",
+     "Förslag på placering av armaturer",
+     "Installation av tak-, vägg- och spotlights",
+     "Anslutning av dimmer och styrning",
+     "Test och injustering"
+    ],
+    "priceFactors": [
+     "Antal armaturer och typ",
+     "Om nya kabeldragningar krävs",
+     "Dimmer eller styrsystem",
+     "Takets konstruktion"
+    ],
+    "good": [
+     "Flera ljuskällor på olika nivåer ger ett behagligare rum än en enda i taket."
+    ]
+   }
+  },
+  {
+   "title": "Elbilsladdning",
+   "text": "Installation av laddbox för elbil.",
+   "icon": "bolt",
+   "details": {
+    "summary": "Holst Elektriska installerar laddboxar för elbil i Hisings Backa och Göteborg. En laddbox ska dimensioneras efter fastighetens elsystem.",
+    "includes": [
+     "Kontroll av elcentral och säkringsstorlek",
+     "Dragning av matning till laddplatsen",
+     "Montering av laddbox",
+     "Jordfelsbrytare enligt gällande krav",
+     "Test och genomgång"
+    ],
+    "priceFactors": [
+     "Avstånd från elcentralen",
+     "Fastighetens befintliga effektutrymme",
+     "Val av laddbox",
+     "Behov av grävning eller kabelrör"
+    ],
+    "good": [
+     "Ladda över natten fungerar oftast bra med en mindre effekt än maximal."
+    ],
+    "faq": [
+     {
+      "q": "Behöver jag uppgradera huvudsäkringen?",
+      "a": "Det beror på hur mycket effekt fastigheten redan använder. Holst Elektriska kan bedöma det på plats."
+     }
+    ]
+   }
+  },
+  {
+   "title": "Service & renovering",
+   "text": "Service, felsökning och elarbeten vid renovering.",
+   "icon": "wrench",
+   "details": {
+    "summary": "Holst Elektriska utför service, felsökning och elarbeten vid renovering i Hisings Backa och Göteborg. Företaget har erfarenhet av både renoveringar och nyproduktion.",
+    "includes": [
+     "Felsökning av elfel",
+     "Byte av uttag, brytare och säkringar",
+     "Uppdatering av gammal elcentral",
+     "Elarbeten vid ombyggnad",
+     "Dokumentation av utfört arbete"
+    ],
+    "priceFactors": [
+     "Felets art och hur lätt det är att nå",
+     "Anläggningens ålder och skick",
+     "Om arbetet sker akut",
+     "Omfattningen av renoveringen"
+    ],
+    "good": [
+     "Jordfelsbrytare ska finnas i moderna installationer – det skyddar mot livsfarliga strömmar."
+    ]
+   }
+  }
+ ],
+ "usps": [
+  "Många års erfarenhet av el, tele och data",
+  "Försäkrade, F-skatt och ROT-avdrag",
+  "Medlem i Installatörsföretagen"
+ ],
+ "about": {
+  "heading": "Elektriker på Hisingen",
+  "text": [
+   "Holst Elektriska har många års erfarenhet av el-, tele- och datainstallationer i bostäder, kontor och industri.",
+   "Företaget försöker göra så framtidssäkra installationer som möjligt och har ett särskilt stort intresse för belysning. Holst Elektriska är medlem i branschorganisationen Installatörsföretagen."
+  ]
+ },
+ "rot": true,
+ "formHint": "T.ex. vad som ska installeras (belysning, uttag, laddbox...), var och när det ska göras...",
+ "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ4djeAt30T0YRsMXeHaTCTCk",
+ "theme": "slate",
+ "form": {
+  "provider": "none"
+ },
+ "preview": {
+  "enabled": true,
+  "madeBy": "Hemsidesnickarn",
+  "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+ },
+ "assumed": [
+  "Texterna bygger på holstelektriska.se – omformulerade, bekräfta",
+  "Upptagningsområde (Hisings Backa, Göteborg, Hisingen, Mölndal, Partille)",
+  "Tjänsternas indelning (Elbilsladdning och service är antaget utifrån branschen)",
+  "Namn på företaget: 'Holst elektriska i Göteborg AB' enligt Google – visas som Holst Elektriska",
+  "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+ ],
+ "audit": {
+  "website": "ok",
+  "note": "Er nuvarande sajt saknar sökbeskrivning på startsidan och strukturerad företagsinformation (schema.org) om företaget.",
+  "schema": false
+ },
+ "searchTerm": "elektriker",
+ "updated": "2026-12-23"
+}

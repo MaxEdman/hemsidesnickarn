@@ -1,0 +1,183 @@
+{
+ "slug": "sanava-el",
+ "trade": "Elektriker",
+ "schemaType": "Electrician",
+ "name": "Sanava Elentreprenad",
+ "tagline": "Elinstallation, laddboxar och smarta hem i Göteborg med omnejd",
+ "intro": "Sanava Elentreprenad AB är ett bygg- och elinstallationsföretag med över 15 års erfarenhet som hjälper privatpersoner, företag och bostadsrättsföreningar med allt från mindre uppdrag till större projekt.",
+ "phone": "076-226 42 66",
+ "email": "info@sanavael.se",
+ "address": {
+  "street": "Artles torg 1B",
+  "postcode": "433 30",
+  "city": "Partille"
+ },
+ "serviceArea": [
+  "Partille",
+  "Göteborg",
+  "Mölndal",
+  "Lerum",
+  "Kungsbacka"
+ ],
+ "services": [
+  {
+   "title": "Elinstallation",
+   "text": "Elinstallation för hem, företag och bostadsrättsföreningar.",
+   "icon": "bolt",
+   "details": {
+    "summary": "Sanava Elentreprenad utför elinstallationer för privatpersoner, företag och bostadsrättsföreningar i Partille och Göteborg. Arbetet utförs av certifierade elektriker.",
+    "includes": [
+     "Genomgång av behov",
+     "Dragning av kablar",
+     "Montering av uttag, brytare och armaturer",
+     "Uppdatering av elcentral",
+     "Test och dokumentation"
+    ],
+    "priceFactors": [
+     "Antal uttag och armaturer",
+     "Nybygge eller renovering",
+     "Elcentralens skick",
+     "Tillgänglighet"
+    ],
+    "good": [
+     "Fasta elinstallationer ska utföras av behörig elinstallatör."
+    ]
+   }
+  },
+  {
+   "title": "Laddboxar",
+   "text": "Installation av laddbox för elbil.",
+   "icon": "bolt",
+   "details": {
+    "summary": "Sanava Elentreprenad installerar laddboxar för elbil i Partille och Göteborg. Laddboxen anpassas efter fastighetens elsystem.",
+    "includes": [
+     "Kontroll av elcentral och säkringar",
+     "Dragning av matning",
+     "Montering av laddbox",
+     "Jordfelsskydd",
+     "Test och genomgång"
+    ],
+    "priceFactors": [
+     "Avstånd till elcentralen",
+     "Fastighetens effektutrymme",
+     "Val av laddbox",
+     "Behov av grävning"
+    ],
+    "good": [
+     "Ladda över natten fungerar ofta bra med lägre effekt."
+    ],
+    "faq": [
+     {
+      "q": "Vad påverkar hur snabbt jag kan ladda?",
+      "a": "Fastighetens tillgängliga effekt, laddboxens kapacitet och bilens egen laddare. Sanava Elentreprenad bedömer det vid besöket."
+     }
+    ]
+   }
+  },
+  {
+   "title": "Smarta hem",
+   "text": "Styrning av belysning, värme och andra system.",
+   "icon": "bolt",
+   "details": {
+    "summary": "Sanava Elentreprenad installerar smarta hem-lösningar i Partille och Göteborg. Ett smart hem styr till exempel belysning och värme.",
+    "includes": [
+     "Genomgång av önskemål",
+     "Val av system",
+     "Installation av styrenheter",
+     "Programmering",
+     "Genomgång med kunden"
+    ],
+    "priceFactors": [
+     "Antal styrda enheter",
+     "Valt system",
+     "Befintlig installation",
+     "Behov av ny kabeldragning"
+    ]
+   }
+  },
+  {
+   "title": "Service & felsökning",
+   "text": "Felsökning av elfel och serviceuppdrag.",
+   "icon": "wrench",
+   "details": {
+    "summary": "Sanava Elentreprenad felsöker och åtgärdar elfel i Partille och Göteborg. Vid akuta elfel erbjuder företaget utryckning.",
+    "includes": [
+     "Felsökning",
+     "Byte av defekta komponenter",
+     "Kontroll av jordfelsbrytare",
+     "Åtgärd av säkringsproblem",
+     "Rapport om utfört arbete"
+    ],
+    "priceFactors": [
+     "Felets art",
+     "Tillgänglighet",
+     "Tid på dygnet",
+     "Behov av reservdelar"
+    ],
+    "good": [
+     "Om jordfelsbrytaren löser ut upprepade gånger bör felet felsökas av en elektriker."
+    ]
+   }
+  },
+  {
+   "title": "Entreprenad & renoveringslösningar",
+   "text": "Större el- och byggprojekt.",
+   "icon": "hammer",
+   "details": {
+    "summary": "Sanava Elentreprenad driver entreprenader och renoveringsprojekt med el som grund i Partille och Göteborg. Företaget är både bygg- och elinstallationsföretag.",
+    "includes": [
+     "Genomgång av projektet",
+     "Planering",
+     "Utförande",
+     "Samordning av moment",
+     "Slutbesiktning"
+    ],
+    "priceFactors": [
+     "Projektets omfattning",
+     "Entreprenadform",
+     "Tidplan",
+     "Material"
+    ],
+    "rot": false
+   }
+  }
+ ],
+ "usps": [
+  "Över 15 års erfarenhet",
+  "Certifierade elektriker",
+  "Privatpersoner, företag och BRF"
+ ],
+ "about": {
+  "heading": "Elentreprenad i Partille",
+  "text": [
+   "Sanava Elentreprenad AB är ett etablerat bygg- och elinstallationsföretag med över 15 års erfarenhet i branschen.",
+   "Företaget hjälper privatpersoner, företag och bostadsrättsföreningar i Göteborg med omnejd, från mindre uppdrag till större projekt."
+  ]
+ },
+ "rot": true,
+ "formHint": "T.ex. vad som ska göras (laddbox, felsökning, installation...), var och när...",
+ "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJjeP3rzj3T0YRZXmBZ45qWrY",
+ "theme": "navy",
+ "form": {
+  "provider": "none"
+ },
+ "preview": {
+  "enabled": true,
+  "madeBy": "Hemsidesnickarn",
+  "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+ },
+ "assumed": [
+  "Texterna bygger på sanavael.se – omformulerade, bekräfta",
+  "Upptagningsområde (Göteborg-området; sajten listar även Stockholm)",
+  "Garantier, jourtider och priser – inte med på förslaget",
+  "Tjänstetexter om smarta hem är generella",
+  "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+ ],
+ "audit": {
+  "website": "ok",
+  "note": "Er nuvarande sajt saknar sökbeskrivning på startsidan och strukturerad företagsinformation (schema.org) om företaget.",
+  "schema": false
+ },
+ "searchTerm": "elektriker",
+ "updated": "2026-12-23"
+}

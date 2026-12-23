@@ -1,0 +1,182 @@
+{
+ "slug": "tuve-el",
+ "trade": "Elektriker",
+ "schemaType": "Electrician",
+ "name": "Tuve El",
+ "tagline": "Elinstallation, eljour och laddboxar i Göteborg",
+ "intro": "Tuve El AB är ett byggföretag med spetskompetens mot elinstallationer som hjälper företag, fastighetsägare och privatpersoner i Göteborg.",
+ "phone": "0735 - 52 80 05",
+ "email": "info@tuveel.se",
+ "address": {
+  "street": "Brunnehagen 185",
+  "postcode": "417 47",
+  "city": "Göteborg"
+ },
+ "serviceArea": [
+  "Göteborg",
+  "Hisingen",
+  "Mölndal",
+  "Partille",
+  "Kungälv"
+ ],
+ "services": [
+  {
+   "title": "Elinstallation",
+   "text": "Elinstallation, enkla som komplexa uppdrag.",
+   "icon": "bolt",
+   "details": {
+    "summary": "Tuve El utför elinstallationer för företag, fastighetsägare och privatpersoner i Göteborg. Företaget tar både enkla och komplexa uppdrag samt totalentreprenad.",
+    "includes": [
+     "Genomgång av behov",
+     "Dragning av kablar och rör",
+     "Montering av uttag och brytare",
+     "Test och dokumentation",
+     "Samordning vid totalentreprenad"
+    ],
+    "priceFactors": [
+     "Uppdragets omfattning",
+     "Nybygge eller renovering",
+     "Antal uttag och armaturer",
+     "Tillgänglighet"
+    ],
+    "good": [
+     "Fasta elinstallationer ska utföras av ett registrerat elinstallationsföretag."
+    ]
+   }
+  },
+  {
+   "title": "Eljour",
+   "text": "Akut hjälp vid elfel.",
+   "icon": "wrench",
+   "details": {
+    "summary": "Tuve El erbjuder eljour för akuta elproblem i Göteborg. Tjänsten finns för att man inte ska behöva stå utan el längre än nödvändigt.",
+    "includes": [
+     "Kontakt och bedömning",
+     "Felsökning på plats",
+     "Tillfällig eller permanent åtgärd",
+     "Kontroll av säkerhet",
+     "Rapport"
+    ],
+    "priceFactors": [
+     "Tid på dygnet",
+     "Felets art",
+     "Reservdelar",
+     "Tillgänglighet"
+    ],
+    "good": [
+     "Om du känner brandlukt eller ser gnistor: bryt strömmen och ring 112."
+    ]
+   }
+  },
+  {
+   "title": "Belysning",
+   "text": "Belysningslösningar för hem och företag.",
+   "icon": "bolt",
+   "details": {
+    "summary": "Tuve El planerar och installerar belysning för hem och företag i Göteborg. Bra belysning förbättrar både stämning och energieffektivitet.",
+    "includes": [
+     "Genomgång av behov",
+     "Förslag på placering",
+     "Installation av armaturer",
+     "Dimmer eller styrning",
+     "Test"
+    ],
+    "priceFactors": [
+     "Antal armaturer",
+     "Typ av belysning",
+     "Nya kabeldragningar",
+     "Takets konstruktion"
+    ],
+    "good": [
+     "LED-belysning drar mindre ström än äldre ljuskällor."
+    ]
+   }
+  },
+  {
+   "title": "Elcentral",
+   "text": "Byte och uppgradering av elcentral.",
+   "icon": "bolt",
+   "details": {
+    "summary": "Tuve El byter och uppgraderar elcentraler i Göteborg. Elcentralen fördelar elen i hem eller företag och bör vara anpassad efter behovet.",
+    "includes": [
+     "Kontroll av befintlig central",
+     "Montering av ny central",
+     "Jordfelsbrytare och automatsäkringar",
+     "Märkning av grupper",
+     "Provning och dokumentation"
+    ],
+    "priceFactors": [
+     "Centralens storlek",
+     "Antal grupper",
+     "Befintliga ledningars skick",
+     "Behov av uppgradering av huvudsäkring"
+    ],
+    "good": [
+     "Äldre centraler saknar ofta jordfelsbrytare."
+    ]
+   }
+  },
+  {
+   "title": "Golvvärme & laddbox",
+   "text": "Installation av elgolvvärme och laddbox för elbil.",
+   "icon": "bolt",
+   "details": {
+    "summary": "Tuve El installerar golvvärme och laddboxar i Göteborg. Båda kräver att elsystemet är rätt dimensionerat.",
+    "includes": [
+     "Kontroll av elcentral",
+     "Dragning av matning",
+     "Montering av golvvärme eller laddbox",
+     "Termostat eller styrning",
+     "Test"
+    ],
+    "priceFactors": [
+     "Ytans storlek",
+     "Avstånd till elcentralen",
+     "Fastighetens effekt",
+     "Val av produkt"
+    ],
+    "good": [
+     "Golvvärme installeras oftast i samband med renovering av golv."
+    ]
+   }
+  }
+ ],
+ "usps": [
+  "Elinstallation, eljour och belysning",
+  "Företag, fastighetsägare och privatpersoner",
+  "Säker Vatten och Bygg Keramik Rådet via underentreprenörer"
+ ],
+ "about": {
+  "heading": "Elinstallatör i Göteborg",
+  "text": [
+   "Tuve El AB är ett byggföretag med spetskompetens mot elinstallationer. Ambitionen är att vara det självklara valet för den som ska bygga om eller renovera.",
+   "Förutom certifikat från Elsäkerhetsverket erbjuder företaget behörigheter via underentreprenörer, bland annat ID06-registrerade hantverkare."
+  ]
+ },
+ "rot": true,
+ "formHint": "T.ex. vad som ska göras (installation, laddbox, eljour...), var och när...",
+ "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJL1aEmAGyW6oRsFbumtVS-HM",
+ "theme": "charcoal",
+ "form": {
+  "provider": "none"
+ },
+ "preview": {
+  "enabled": true,
+  "madeBy": "Hemsidesnickarn",
+  "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+ },
+ "assumed": [
+  "Texterna bygger på tuveel.se – omformulerade, bekräfta",
+  "Upptagningsområde (Göteborg, Hisingen, Mölndal, Partille, Kungälv)",
+  "Behörigheter anges på sajten som via underentreprenörer – bekräfta formuleringen",
+  "Antal år i branschen – inget angivet",
+  "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+ ],
+ "audit": {
+  "website": "ok",
+  "note": "Er nuvarande sajt saknar sökbeskrivning på startsidan och strukturerad företagsinformation (schema.org) om företaget.",
+  "schema": false
+ },
+ "searchTerm": "elektriker",
+ "updated": "2026-12-23"
+}
