@@ -1,0 +1,173 @@
+{
+  "slug": "hogsbo-plattsattning",
+  "trade": "Plattsättare",
+  "schemaType": "GeneralContractor",
+  "name": "Högsbo Plattsättning",
+  "tagline": "Plattsättning, badhus och keramikfasader i Mölndal med omnejd",
+  "intro": "Sedan 1979 har vi byggt upp specialkompetens inom golv, fasad och plattsättning – från badhus och pooler till badrumsrenoveringar. Alla erforderliga behörighetsbevis finns.",
+  "phone": "031-68 24 00",
+  "email": "info@hpab.com",
+  "founded": 1979,
+  "address": {
+    "street": "Södra Ågatan 10",
+    "postcode": "431 35",
+    "city": "Mölndal"
+  },
+  "serviceArea": [
+    "Mölndal",
+    "Göteborg",
+    "Partille",
+    "Härryda",
+    "Kungsbacka"
+  ],
+  "services": [
+    {
+      "title": "Badhus & pooler",
+      "text": "Plattsättning av bassänger och våtutrymmen med noggrann planering.",
+      "icon": "tile",
+      "details": {
+        "summary": "Högsbo Plattsättning utför plattsättning i badhus, bassänger och pooler i Mölndal med omnejd. Bassängprojekt kräver noggrann planering, och rätt material och utförande ska följas genom hela projektet.",
+        "includes": [
+          "Genomgång av ritningar och materialval",
+          "Tätskikt och underarbeten",
+          "Plattsättning av bassängkar och badgolv",
+          "Fogning och slutkontroll",
+          "Dokumentation av utfört arbete"
+        ],
+        "priceFactors": [
+          "Bassängens storlek och form",
+          "Val av kakel eller klinker",
+          "Underlagets skick",
+          "Krav på tätskikt och dokumentation"
+        ],
+        "good": [
+          "Våtutrymmen kräver ett tätskikt som utförs enligt branschens regler.",
+          "Tidig samordning med övriga entreprenörer sparar tid."
+        ],
+        "faq": [
+          {
+            "q": "Utför ni arbeten åt offentliga beställare?",
+            "a": "Högsbo Plattsättning arbetar med offentliga byggnader och badhus, enligt vad företaget uppger på sin webbplats."
+          }
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Keramikfasader",
+      "text": "Fasader i keramik som tål väder, vind och påfrestning.",
+      "icon": "house",
+      "details": {
+        "summary": "Högsbo Plattsättning monterar keramikfasader i Mölndal med omnejd. Ytskikt och underkonstruktion ska klara korrosion, UV-strålning, vindlaster och klotter.",
+        "includes": [
+          "Planering av underkonstruktion",
+          "Montering av keramiska fasadplattor",
+          "Detaljer vid fönster och hörn",
+          "Kontroll av fästen och infästningar"
+        ],
+        "priceFactors": [
+          "Fasadens yta och höjd",
+          "Typ av keramikplatta",
+          "Behov av ställning eller lift",
+          "Underkonstruktionens utförande"
+        ],
+        "good": [
+          "Keramik är ett slitstarkt fasadmaterial som kräver lite underhåll."
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Badrumsrenovering",
+      "text": "Plattsättning och renovering av badrum – från rivning till färdig yta.",
+      "icon": "drop",
+      "details": {
+        "summary": "Högsbo Plattsättning renoverar badrum i Mölndal med omnejd, med noggrann planering och rätt material. Arbetet omfattar bland annat plattsättning och tillhörande byggarbeten.",
+        "includes": [
+          "Rivning av befintligt badrum",
+          "Underarbeten och tätskikt",
+          "Plattsättning av golv och väggar",
+          "Fogning och silikonering",
+          "Slutbesiktning tillsammans med kunden"
+        ],
+        "priceFactors": [
+          "Badrummets storlek",
+          "Val av kakel och klinker",
+          "Behov av att byta golvbrunn eller ledningar",
+          "Skick på underlag och väggar"
+        ],
+        "good": [
+          "Ett badrum i en bostad bör ha tätskikt utfört av behörig yrkesman – fråga om dokumentation."
+        ],
+        "faq": [
+          {
+            "q": "Går det att få ROT-avdrag på badrumsrenovering?",
+            "a": "Ja, arbetskostnaden vid badrumsrenovering i en bostad kan ge ROT-avdrag. Vilken del som räknas beror på arbetet."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Kakelbutik & plattsättning",
+      "text": "Kakel, klinker och plattsättning – från val av material till färdigt resultat.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Högsbo Plattsättning har en kakelbutik och utför plattsättning i Mölndal med omnejd. Du kan välja material och få arbetet utfört av samma företag.",
+        "includes": [
+          "Hjälp att välja kakel och klinker",
+          "Beräkning av åtgång",
+          "Plattsättning av golv och vägg",
+          "Fogning och avslut"
+        ],
+        "priceFactors": [
+          "Yta som ska läggas",
+          "Materialval",
+          "Mönster och format på plattorna"
+        ]
+      }
+    }
+  ],
+  "usps": [
+    "Sedan 1979",
+    "ISO-certifierade",
+    "Auktoriserade av Byggkeramikrådet"
+  ],
+  "about": {
+    "heading": "Plattsättare i Mölndal sedan 1979",
+    "text": [
+      "Högsbo Plattsättning har sedan 1979 byggt upp spetskompetens inom golv, fasad och plattsättningsentreprenad. Företaget har specialkompetens inom badhus, spa och keramikfasader.",
+      "Enligt egen uppgift är företaget ISO-certifierat, medlem i Byggföretagen och auktoriserat av Byggkeramikrådet."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. typ av arbete (badrum, bassäng, fasad), ungefärlig yta och önskad tidpunkt...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJzeOYiTPyT0YRutVFunrzJzA",
+  "theme": "slate",
+  "certifications": [
+    "ISO-certifierade (enligt egen uppgift)",
+    "Medlem i Byggföretagen",
+    "Auktoriserat företag av Byggkeramikrådet"
+  ],
+  "assumed": [
+    "Texterna bygger på hpab.com – omformulerade, bekräfta",
+    "Upptagningsområde (Mölndal, Göteborg, Partille, Härryda, Kungsbacka)",
+    "Vilken ISO-certifiering som avses – bekräfta",
+    "Vilka tjänster som riktar sig till privatpersoner respektive offentliga beställare",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt har en tom sidtitel och saknar både sökbeskrivning och strukturerad företagsinformation (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "plattsättare",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-24"
+}

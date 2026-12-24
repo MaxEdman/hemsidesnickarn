@@ -1,0 +1,157 @@
+{
+  "slug": "brunnsbo-ror",
+  "trade": "Rörmokare",
+  "schemaType": "Plumber",
+  "name": "Brunnsbo Rör",
+  "tagline": "Din lokala rörläggare i Göteborg – jour, service och entreprenader",
+  "intro": "Med 15 års branscherfarenhet hjälper vi på Brunnsbo Rör AB till med allt från akuta jourproblem till planering och genomförande av entreprenader och VVS-installationer.",
+  "phone": "072-324 14 10",
+  "email": "info@brunnsboror.se",
+  "address": {
+    "street": "Södra Vägen 65",
+    "postcode": "412 54",
+    "city": "Göteborg"
+  },
+  "serviceArea": [
+    "Göteborg",
+    "Mölndal",
+    "Partille",
+    "Kungälv",
+    "Härryda"
+  ],
+  "services": [
+    {
+      "title": "VS-jour",
+      "text": "Akut hjälp vid läckor, stopp och andra VVS-problem.",
+      "icon": "drop",
+      "details": {
+        "summary": "Brunnsbo Rör erbjuder 24-timmars jour för VVS-problem i Göteborg med omnejd. Vid en akut vattenläcka är det viktigt att snabbt stänga av vattnet och ringa en rörmokare.",
+        "includes": [
+          "Akut felsökning",
+          "Åtgärd av läckor och stopp",
+          "Tillfällig eller permanent reparation",
+          "Råd om fortsatta åtgärder"
+        ],
+        "priceFactors": [
+          "Typ av fel",
+          "Tid på dygnet",
+          "Behov av reservdelar och material"
+        ],
+        "good": [
+          "Vid läcka: stäng huvudkranen, om du vet var den sitter, och ring jouren.",
+          "Fota skadan – det underlättar kontakten med försäkringsbolaget."
+        ],
+        "faq": [
+          {
+            "q": "Har ni jour dygnet runt?",
+            "a": "Ja, enligt Brunnsbo Rör erbjuds VS-jour 24 timmar om dygnet."
+          }
+        ]
+      }
+    },
+    {
+      "title": "VS-installationer",
+      "text": "Installation av vatten- och avloppssystem, värme och sanitet.",
+      "icon": "pipe",
+      "details": {
+        "summary": "Brunnsbo Rör utför VVS-installationer i Göteborg med omnejd. Det kan gälla allt från nya badrum till installation av värme och sanitet.",
+        "includes": [
+          "Planering och offert",
+          "Dragning av rör",
+          "Montering av sanitetsporslin och blandare",
+          "Provtryckning och kontroll",
+          "Dokumentation av utfört arbete"
+        ],
+        "priceFactors": [
+          "Byggnadens storlek",
+          "Nyinstallation eller byte",
+          "Val av material och produkter",
+          "Tillgänglighet till befintliga rör"
+        ],
+        "good": [
+          "Arbeten med vatten ska utföras av ett företag med rätt behörighet."
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "VS-service",
+      "text": "Service och underhåll för att undvika dyra överraskningar.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Brunnsbo Rör utför VS-service i Göteborg med omnejd. Regelbunden tillsyn hittar slitage innan det blir en läcka.",
+        "includes": [
+          "Kontroll av installationer",
+          "Åtgärd av mindre fel",
+          "Byte av slitdelar",
+          "Råd om underhåll"
+        ],
+        "priceFactors": [
+          "Antal enheter och fastighetens storlek",
+          "Hur ofta service behövs",
+          "Skick på befintlig installation"
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "VS-entreprenader",
+      "text": "Planering och genomförande av större rörentreprenader.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Brunnsbo Rör utför VS-entreprenader i Göteborg med omnejd, från planering till färdigt resultat. Större projekt kräver god samordning med övriga entreprenörer.",
+        "includes": [
+          "Genomgång av underlag och ritningar",
+          "Planering och tidplan",
+          "Utförande av rörarbeten",
+          "Provtryckning",
+          "Överlämning"
+        ],
+        "priceFactors": [
+          "Projektets storlek",
+          "Antal våningar eller lägenheter",
+          "Krav i förfrågningsunderlag"
+        ],
+        "rot": false
+      }
+    }
+  ],
+  "usps": [
+    "24-timmars VS-jour",
+    "15 års branscherfarenhet",
+    "10 års ansvar vid installationer"
+  ],
+  "about": {
+    "heading": "Rörläggare i Göteborg",
+    "text": [
+      "Brunnsbo Rör AB är en lokal rörläggare i Göteborg med 15 års branscherfarenhet. Företaget hjälper till med allt från akuta jourproblem till entreprenader och VVS-installationer.",
+      "Enligt egen uppgift ingår garanti och 10 års ansvarstagande vid installationer."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. typ av problem eller arbete, adress och när det passar...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJsdmpXsj0T0YR4naMegr20MA",
+  "theme": "navy",
+  "assumed": [
+    "Texterna bygger på brunnsboror.se – omformulerade, bekräfta",
+    "Upptagningsområde (Göteborg, Mölndal, Partille, Kungälv, Härryda)",
+    "Adress: sajten anger Södra Vägen 65, Google anger Ullevigatan 17 – vilken ska visas?",
+    "'Garanti och 10 års ansvarstagande' – bekräfta exakt innebörd",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning och huvudrubrik på startsidan samt strukturerad företagsinformation (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "rörmokare",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-24"
+}

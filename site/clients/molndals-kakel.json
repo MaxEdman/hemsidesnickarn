@@ -1,0 +1,162 @@
+{
+  "slug": "molndals-kakel",
+  "trade": "Plattsättare",
+  "schemaType": "GeneralContractor",
+  "name": "Mölndals Kakel och Marmor",
+  "tagline": "Plattsättning och badrumsrenovering i Mölndal – med egen byggmaterialbutik",
+  "intro": "Mölndals Kakel och Marmor AB utför plattsättning och badrumsrenoveringar med utbildad och auktoriserad personal. I samma byggnad finns butiken Rockstile.",
+  "phone": "070-434 04 29",
+  "email": "info@molndalskakel.se",
+  
+  "address": {
+    "street": "Södra Ågatan 10",
+    "postcode": "431 35",
+    "city": "Mölndal"
+  },
+  "serviceArea": [
+    "Mölndal",
+    "Göteborg",
+    "Kungsbacka",
+    "Partille",
+    "Härryda"
+  ],
+  "services": [
+    {
+      "title": "Plattsättning",
+      "text": "Kakel och klinker på golv och vägg i badrum, kök och entré.",
+      "icon": "tile",
+      "details": {
+        "summary": "Mölndals Kakel och Marmor utför plattsättning av kakel och klinker i Mölndal med omnejd. Arbetet görs av utbildad och auktoriserad personal.",
+        "includes": [
+          "Kontroll av underlag",
+          "Planering av läggmönster",
+          "Plattsättning av golv och vägg",
+          "Fogning",
+          "Slutstädning"
+        ],
+        "priceFactors": [
+          "Yta som ska läggas",
+          "Typ och format på kakel eller klinker",
+          "Underlagets skick",
+          "Svårighetsgrad (mönster, diagonallagt, små format)"
+        ],
+        "good": [
+          "Stora format kräver ett mycket plant underlag.",
+          "Valet av fog påverkar både utseende och underhåll."
+        ]
+      }
+    },
+    {
+      "title": "Badrumsrenovering",
+      "text": "Nytt badrum från rivning till färdigt – med tätskikt och plattsättning.",
+      "icon": "drop",
+      "details": {
+        "summary": "Mölndals Kakel och Marmor renoverar badrum i Mölndal med omnejd. Ett nytt badrum börjar med rivning och tätskikt och avslutas med plattsättning och fogning.",
+        "includes": [
+          "Rivning och bortforsling",
+          "Tätskikt i våtzon",
+          "Plattsättning av golv och väggar",
+          "Fogning och silikonering",
+          "Genomgång vid färdigt arbete"
+        ],
+        "priceFactors": [
+          "Badrummets storlek",
+          "Val av material",
+          "Behov av ledningsarbeten eller nytt golvbrunn",
+          "Skick på befintligt underlag"
+        ],
+        "good": [
+          "Tätskiktet är den viktigaste delen av ett badrum – be om dokumentation."
+        ],
+        "faq": [
+          {
+            "q": "Hur lång tid tar en badrumsrenovering?",
+            "a": "Ett vanligt badrum tar ofta ett par veckor beroende på omfattning och torktider. Företaget ger en tidsuppskattning i offerten."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Kök & hall",
+      "text": "Kakel och klinker i kök, hall och andra ytor i hemmet.",
+      "icon": "house",
+      "details": {
+        "summary": "Mölndals Kakel och Marmor lägger kakel och klinker även i kök, hallar och andra ytor i Mölndal med omnejd. En snygg och lättskött yta ger ett trivsamt kök.",
+        "includes": [
+          "Plan och mätning",
+          "Val av plattor",
+          "Plattsättning av stänkskydd eller golv",
+          "Fogning och avslut"
+        ],
+        "priceFactors": [
+          "Yta",
+          "Plattornas format och mönster",
+          "Behov av att jämna ut underlaget"
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Marmor & natursten",
+      "text": "Arbeten i marmor och andra naturmaterial.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Mölndals Kakel och Marmor arbetar även med marmor i Mölndal med omnejd, enligt företagets namn och verksamhet. Natursten kräver särskild omsorg vid läggning och underhåll.",
+        "includes": [
+          "Rådgivning om materialval",
+          "Läggning av marmor eller annan natursten",
+          "Impregnering efter behov",
+          "Skötselråd"
+        ],
+        "priceFactors": [
+          "Typ av sten",
+          "Yta",
+          "Hur ytan ska behandlas"
+        ],
+        "good": [
+          "Marmor är känsligt för syror – t.ex. citron och vinäger kan ge fläckar.",
+          "Impregnering ger ett extra skydd men kräver underhåll."
+        ]
+      }
+    }
+  ],
+  "usps": [
+    "Utbildad och auktoriserad personal",
+    "Egen butik (Rockstile) i samma byggnad",
+    "Kostnadsfri offert"
+  ],
+  "about": {
+    "heading": "Plattsättare i Mölndal",
+    "text": [
+      "Mölndals Kakel och Marmor AB utför plattsättning och badrumsrenoveringar i Mölndal med omnejd. Personalen är enligt egen uppgift utbildad och auktoriserad.",
+      "I samma byggnad som huvudkontoret finns butiken Rockstile, som säljer byggmaterial av samma typ som företaget själva använder."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. typ av arbete (badrum, kök, kakel...), ungefärlig yta och önskad tidpunkt...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ0eFSXP_mT0YRBb-Ui7ztUXA",
+  "theme": "terracotta",
+  "assumed": [
+    "Texterna bygger på molndalskakel.se – omformulerade, bekräfta",
+    "Upptagningsområde (Mölndal, Göteborg, Kungsbacka, Partille, Härryda)",
+    "Vilken auktorisation personalen har – bekräfta",
+    "Om marmor/natursten ingår som tjänst – bekräfta",
+    "Antal år i branschen – inget angivet",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning och huvudrubrik på startsidan samt strukturerad företagsinformation (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "plattsättare",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-24"
+}

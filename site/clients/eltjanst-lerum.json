@@ -1,0 +1,157 @@
+{
+  "slug": "eltjanst-lerum",
+  "trade": "Elektriker",
+  "schemaType": "Electrician",
+  "name": "Eltjänst i Lerum",
+  "tagline": "Elinstallationer, laddboxar och smarta hem i Lerum, Göteborg och Alingsås",
+  "intro": "Eltjänst i Lerum AB erbjuder professionella elinstallationer, tele- och nätverkslösningar för privatpersoner och företag i Lerum, Göteborg och Alingsås.",
+  "phone": "0302-211 61",
+  "email": "info@eltjanstilerum.se",
+  "address": {
+    "street": "Sillestorps Industriväg 12",
+    "postcode": "443 61",
+    "city": "Stenkullen"
+  },
+  "serviceArea": [
+    "Lerum",
+    "Stenkullen",
+    "Göteborg",
+    "Alingsås",
+    "Partille"
+  ],
+  "services": [
+    {
+      "title": "Elinstallationer",
+      "text": "Nyinstallation, ombyggnad och service av el i hem och lokaler.",
+      "icon": "bolt",
+      "details": {
+        "summary": "Eltjänst i Lerum utför elinstallationer i Lerum, Göteborg och Alingsås – från nybyggnation till renovering och servicearbeten. Installationerna görs för både privatpersoner och företag.",
+        "includes": [
+          "Planering och offert",
+          "Installation av ny el eller ombyggnad",
+          "Byte av elcentral vid behov",
+          "Felsökning och service",
+          "Egenkontroll och dokumentation"
+        ],
+        "priceFactors": [
+          "Byggnadens storlek",
+          "Om det är nyinstallation eller ombyggnad",
+          "Antal uttag, grupper och armaturer",
+          "Behov av ny elcentral"
+        ],
+        "good": [
+          "Elarbeten ska utföras av ett företag med rätt behörighet och registrering."
+        ],
+        "faq": [
+          {
+            "q": "Behöver jag byta elcentral?",
+            "a": "Det beror på ålder, skick och hur mycket el ni behöver. En elektriker kan bedöma det vid ett besök."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Laddbox",
+      "text": "Installation av laddbox för elbil hemma eller på företaget.",
+      "icon": "bolt",
+      "details": {
+        "summary": "Eltjänst i Lerum installerar laddboxar för elbil i Lerum, Göteborg och Alingsås. En fast laddbox är säkrare och snabbare än att ladda från ett vanligt uttag.",
+        "includes": [
+          "Genomgång av elsystemet och effektbehov",
+          "Val av laddbox",
+          "Montering och inkoppling",
+          "Test och genomgång"
+        ],
+        "priceFactors": [
+          "Avstånd mellan elcentral och laddplats",
+          "Behov av uppgradering av elcentral eller huvudsäkring",
+          "Typ av laddbox",
+          "Antal laddpunkter"
+        ],
+        "good": [
+          "Be om offert som inkluderar ev. behov av större säkring.",
+          "Lastbalansering kan hjälpa om flera ska ladda samtidigt."
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Tele & nätverk",
+      "text": "Nätverk, data och teleinstallationer för hem och företag.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Eltjänst i Lerum utför tele- och nätverksinstallationer i Lerum, Göteborg och Alingsås. Ett väl framdraget nätverk ger stabil uppkoppling i hela fastigheten.",
+        "includes": [
+          "Kartläggning av behov",
+          "Dragning av nätverkskabel",
+          "Uttag och patchning",
+          "Test av installation"
+        ],
+        "priceFactors": [
+          "Antal uttag",
+          "Fastighetens utformning",
+          "Typ av utrustning"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Smarta hem",
+      "text": "Styrning av belysning, värme och mer – smidigare vardag.",
+      "icon": "house",
+      "details": {
+        "summary": "Eltjänst i Lerum installerar smarta hem-lösningar i Lerum, Göteborg och Alingsås. Med smart styrning kan du styra belysning och annat hemma eller på distans.",
+        "includes": [
+          "Genomgång av önskemål",
+          "Val av system",
+          "Installation och inkoppling",
+          "Uppstart och genomgång"
+        ],
+        "priceFactors": [
+          "Antal enheter som ska styras",
+          "Val av system",
+          "Om elen är gammal och behöver förnyas"
+        ],
+        "rot": true
+      }
+    }
+  ],
+  "usps": [
+    "Privatpersoner och företag",
+    "Laddboxar och smarta hem",
+    "Lerum, Göteborg och Alingsås"
+  ],
+  "about": {
+    "heading": "Elektriker i Lerum",
+    "text": [
+      "Eltjänst i Lerum AB erbjuder elinstallationer, tele- och nätverkslösningar i Lerum, Göteborg och Alingsås. Fokus ligger på kvalitet och kundnöjdhet.",
+      "Företaget hyr även ut lokaler och erbjuder serviceavtal, enligt sin webbplats."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. typ av elarbete (laddbox, installation...), adress och önskad tidpunkt...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJaar6dspXRUYR6DrMrbLf4kc",
+  "theme": "forest",
+  "assumed": [
+    "Texterna bygger på eltjanstilerum.se – omformulerade, bekräfta",
+    "Upptagningsområde (Lerum, Stenkullen, Göteborg, Alingsås, Partille)",
+    "Antal år i branschen och behörigheter – inget angivet",
+    "Vilka tjänster som är ROT-berättigade bekräftas",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt har den generiska sidtiteln \"Hem - Eltjänst i Lerum\", saknar sökbeskrivning och saknar strukturerad företagsinformation (schema.org) om företaget.",
+    "schema": false
+  },
+  "searchTerm": "elektriker",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-24"
+}

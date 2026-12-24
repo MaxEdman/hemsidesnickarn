@@ -106,3 +106,11 @@ date,company,domain,place_id,reason
 2026-12-23,Treson El,tresonel.se,,AB status unverified
 2026-12-23,MR Eltjänst AB,mreltjanst.se,,no honest pitch after re-check (schema present)
 2026-12-23,Westman El AB,westmanel.se,,"not prioritised – 23+ employees, many personal emails"
+2026-12-24,Elcentrum Väst AB,elcentrum.se,ChIJHaftbLjoT0YRFEo1yEAm9dU,"no honest pitch after re-check (schema.org Organization markup present)"
+2026-12-24,Ställets Rörläggeri AB,stalletsror.se,ChIJA7RQpg9hRUYR58EO2JvfEWY,"no honest pitch after re-check (schema + h1 present)"
+2026-12-24,Gevab Group AB,gevabgroup.se,ChIJhxsIUuHyT0YRkR2QhVGHHJs,"group with several divisions – likely too large"
+2026-12-24,Canmera Comfort AB,canmera.se,ChIJt1hxunf0T0YRnMFF5Vj7lx0,"no honest pitch after re-check (schema present)"
+2026-12-24,Henryssons Bygg AB,henryssonsbygg.se,ChIJ5buI2CHgT0YRjshCensx6q8,"site unreachable on re-check"
+2026-12-24,Ytterby Rör AB,ytterbyror.se,ChIJd4sNK-RgRUYRCPQGLPYo7v4,"site unreachable on re-check"
+2026-12-24,Kungsbacka Byggnads AB,kbabkungsbacka.se,ChIJ-cjI37joT0YRzdkLHpdfRH0,"published emails on different domain than the lead site"
+2026-12-24,Mölndals Bygg Och Finsnickeri AB,molndalbygg.se,ChIJgdYt_u2hWkYRLXmLy8kX4JM,"address Borås / region mismatch – not reviewed"

@@ -1,0 +1,181 @@
+{
+  "slug": "revex",
+  "trade": "Takentreprenör",
+  "schemaType": "RoofingContractor",
+  "name": "Revex",
+  "tagline": "Plåttaksmålning och tätskikt på tak – över 30 års erfarenhet",
+  "intro": "Vi på Revex är specialister på plåttaksmålning och yttre tätskikt med över 30 års yrkesstolthet och över 1,5 miljoner utförda kvadratmeter. Vi har vår bas i Göteborg och arbetar över stora delar av landet.",
+  "phone": "031-27 48 90",
+  "email": "info@revex.se",
+  "address": {
+    "street": "Klangfärgsgatan 16",
+    "postcode": "426 52",
+    "city": "Västra Frölunda"
+  },
+  "serviceArea": [
+    "Västra Frölunda",
+    "Göteborg",
+    "Mölndal",
+    "Partille",
+    "Kungsbacka"
+  ],
+  "services": [
+    {
+      "title": "Rostskyddsmålning av plåttak",
+      "text": "Målning som skyddar plåttaket mot rost och förlänger livslängden.",
+      "icon": "roof",
+      "details": {
+        "summary": "Revex utför rostskyddsmålning av plåttak från Västra Frölunda och i stora delar av landet. Målningen skyddar plåten mot korrosion och förlänger takets livslängd.",
+        "includes": [
+          "Besiktning av taket",
+          "Rengöring och avlägsnande av lös färg och rost",
+          "Rostskyddsbehandling",
+          "Täckmålning",
+          "Slutkontroll"
+        ],
+        "priceFactors": [
+          "Takets yta och lutning",
+          "Rostskadornas omfattning",
+          "Behov av taksäkerhet och ställning",
+          "Vald färg- och målningssystem"
+        ],
+        "good": [
+          "Rost som upptäcks tidigt är billigare att åtgärda än när plåten är genomrostad.",
+          "Plåttak bör ses över regelbundet."
+        ],
+        "faq": [
+          {
+            "q": "Hur ofta behöver ett plåttak målas om?",
+            "a": "Det beror på plåtens skick, läge och tidigare behandling. En besiktning ger besked."
+          }
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Tätskikt på tak",
+      "text": "Yttre tätskikt på tak, terrasser och innergårdar.",
+      "icon": "shield",
+      "details": {
+        "summary": "Revex lägger yttre tätskikt på tak, terrasser och innergårdar i Göteborg med omnejd. Ett tätt tak är en förutsättning för en ekonomiskt välmående fastighet.",
+        "includes": [
+          "Besiktning och planering",
+          "Förberedelse av underlaget",
+          "Applicering av tätskikt",
+          "Detaljer vid brunnar och genomföringar",
+          "Kontroll av färdigt resultat"
+        ],
+        "priceFactors": [
+          "Ytans storlek",
+          "Underlagets skick",
+          "Antal brunnar och genomföringar",
+          "Tillgänglighet och behov av taksäkerhet"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Sedumtak",
+      "text": "Gröna tak som skyddar tätskiktet och fördröjer dagvatten.",
+      "icon": "house",
+      "details": {
+        "summary": "Revex anlägger sedumtak i Göteborg med omnejd. Ett sedumtak skyddar tätskiktet mot sol och väder och fördröjer regnvatten.",
+        "includes": [
+          "Kontroll av takets bärighet",
+          "Tätskikt och rotskydd",
+          "Dränerande skikt",
+          "Sedummatta",
+          "Skötselråd"
+        ],
+        "priceFactors": [
+          "Takets yta",
+          "Takets bärighet",
+          "Underlagets och tätskiktets skick"
+        ],
+        "good": [
+          "Ett vattenmättat sedumtak är tungt – takets bärighet måste kontrolleras först."
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Tak- och fasadtvätt",
+      "text": "Vattenblästring och tvätt av tak och fasader.",
+      "icon": "drop",
+      "details": {
+        "summary": "Revex utför taktvätt, fasadtvätt och vattenblästring i Göteborg med omnejd. Tvätt tar bort smuts, mossa och alger och är ofta ett första steg före målning.",
+        "includes": [
+          "Besiktning av ytan",
+          "Tvätt eller vattenblästring med högt tryck",
+          "Uppsamling och hantering av tvättvatten",
+          "Efterkontroll"
+        ],
+        "priceFactors": [
+          "Ytans storlek",
+          "Hur nedsmutsad ytan är",
+          "Åtkomst och säkerhet"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Taksäkerhet & service",
+      "text": "Taksäkerhetsprodukter och serviceavtal för fastighetsägare.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Revex erbjuder serviceavtal och arbeten med taksäkerhet i Göteborg med omnejd. Regelbunden tillsyn hittar små skador innan de blir läckor.",
+        "includes": [
+          "Besiktning av tak",
+          "Kontroll av taksäkerhetsutrustning",
+          "Mindre åtgärder",
+          "Rapport efter besök"
+        ],
+        "priceFactors": [
+          "Antal tak och storlek",
+          "Frekvens på tillsynen",
+          "Takets typ och tillgänglighet"
+        ],
+        "rot": false
+      }
+    }
+  ],
+  "usps": [
+    "Över 30 års erfarenhet",
+    "Över 1,5 miljoner utförda kvadratmeter",
+    "Arbetar över stora delar av landet"
+  ],
+  "about": {
+    "heading": "Takspecialister med bas i Göteborg",
+    "text": [
+      "Revex är specialister på plåttaksmålning och yttre tätskikt. Företaget har enligt egen uppgift över 30 års yrkesstolthet och över 1,5 miljoner utförda kvadratmeter.",
+      "Basen finns i Göteborg, men Revex arbetar över stora delar av landet."
+    ]
+  },
+  "rot": false,
+  "formHint": "T.ex. typ av tak (plåt, papp), ungefärlig yta och vad ni vill ha gjort...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJo2voCzKNT0YRBPY1iMAfXTU",
+  "theme": "charcoal",
+  "assumed": [
+    "Texterna bygger på revex.se – omformulerade, bekräfta",
+    "Upptagningsområde (Göteborg med omnejd – företaget arbetar i stora delar av landet)",
+    "Grundår – sajten anger 'över 30 år', inget exakt år",
+    "Målgrupp: vi har utgått från fastighetsägare och bostadsrättsföreningar – bekräfta om även villaägare",
+    "Fasad- och taktvätt, taksäkerhet och serviceavtal är hämtade från menyn på sajten",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning och huvudrubrik på startsidan samt strukturerad företagsinformation (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "takläggare",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-24"
+}
