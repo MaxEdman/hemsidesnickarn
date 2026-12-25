@@ -1,0 +1,130 @@
+{
+  "slug": "svea-kakel-bygg",
+  "trade": "Plattsättare",
+  "schemaType": "GeneralContractor",
+  "name": "Svea Kakel & Bygg",
+  "tagline": "Plattsättning och badrumsrenovering i Göteborg",
+  "intro": "Svea Kakel & Bygg AB utför plattsättning, badrumsrenovering och golvspackling i Göteborg med omnejd.",
+  "phone": "073-770 66 00",
+  "email": "info@sveakakelobygg.se",
+  "address": {
+    "street": "Drivhusgatan 13",
+    "postcode": "412 64",
+    "city": "Göteborg"
+  },
+  "serviceArea": [
+    "Göteborg",
+    "Mölndal",
+    "Partille",
+    "Härryda"
+  ],
+  "services": [
+    {
+      "title": "Plattsättning",
+      "text": "Kakel, klinkers, mosaik och natursten.",
+      "icon": "tile",
+      "details": {
+        "summary": "Svea Kakel & Bygg utför plattsättning i Göteborg med omnejd, vid både nyproduktion och renovering av badrum, våtrum, kök och hall. Material som kakel, klinkers, mosaik, glasblock och natursten kan väljas efter önskemål.",
+        "includes": [
+          "Genomgång av underlag och material",
+          "Underarbete och tätskikt i våtrum",
+          "Läggning av kakel eller klinker",
+          "Fogning och slutfinish"
+        ],
+        "priceFactors": [
+          "Ytans storlek",
+          "Typ av material och format",
+          "Skick på underlaget",
+          "Våtrum eller torra utrymmen"
+        ],
+        "good": [
+          "Ett noggrant underarbete är avgörande för ett hållbart resultat.",
+          "Våtrum ska utföras av en firma som följer branschens regler."
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Badrumsrenovering",
+      "text": "Renovering av badrum och våtrum.",
+      "icon": "drop",
+      "details": {
+        "summary": "Svea Kakel & Bygg renoverar badrum och våtrum i Göteborg med omnejd, med konsultation i början så att lösningen passar badrummet. Arbetet kan omfatta både nyproduktion och renovering.",
+        "includes": [
+          "Konsultation och rådgivning",
+          "Rivning",
+          "Tätskikt och plattsättning",
+          "Montering och slutfinish"
+        ],
+        "priceFactors": [
+          "Badrummets storlek",
+          "Val av material",
+          "Behov av rörarbete och elarbete",
+          "Skick på befintligt badrum"
+        ],
+        "good": [
+          "Be om en offert som visar vem som ansvarar för rör och el.",
+          "ROT-avdrag gäller för arbetskostnaden vid renovering av bostad."
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Golvspackling",
+      "text": "Spackling av underlag före plattsättning.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Svea Kakel & Bygg utför golvspackling inför plattsättning i Göteborg med omnejd. Ett plant underlag är grunden för att kakel och klinker ska ligga rätt.",
+        "includes": [
+          "Kontroll av underlaget",
+          "Förbehandling och primer",
+          "Spackling",
+          "Härdning innan plattsättning"
+        ],
+        "priceFactors": [
+          "Ytans storlek",
+          "Underlagets skick",
+          "Spacklingens tjocklek"
+        ]
+      }
+    }
+  ],
+  "usps": [
+    "Över 20 års erfarenhet",
+    "Kakel, klinker och natursten",
+    "Göteborg med omnejd"
+  ],
+  "about": {
+    "heading": "Plattsättare i Göteborg",
+    "text": [
+      "Svea Kakel & Bygg AB utför plattsättning, badrumsrenovering och golvspackling i Göteborg med omnejd. Enligt sin webbplats har företaget över 20 års erfarenhet.",
+      "Företaget samarbetar med auktoriserade snickare, elektriker och rörmokare."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. badrum eller våtrum, storlek och önskad tidpunkt...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJv07Yi7HzT0YR_0fajUQ63Os",
+  "theme": "forest",
+  "assumed": [
+    "Texterna bygger på sveakakelobygg.se – omformulerade, bekräfta",
+    "Upptagningsområde (Göteborg, Mölndal, Partille, Härryda)",
+    "Behörigheter och branschregler – inga angivna",
+    "Vilka tjänster som är ROT-berättigade bekräftas",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning (meta description) och saknar strukturerad företagsinformation (schema.org) om företaget.",
+    "schema": false
+  },
+  "searchTerm": "plattsättare",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-25"
+}

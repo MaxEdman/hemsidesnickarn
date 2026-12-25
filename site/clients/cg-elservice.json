@@ -1,0 +1,150 @@
+{
+  "slug": "cg-elservice",
+  "trade": "Elektriker",
+  "schemaType": "Electrician",
+  "name": "CG Elservice",
+  "tagline": "Elinstallationer i Öjersjö, Partille och Göteborg – sedan 1988",
+  "intro": "CG Elservice AB utför alla slags elinstallationer: nybyggnation, ombyggnation, laddboxar och nätverk.",
+  "phone": "070-620 12 12",
+  "email": "info@cgelservice.se",
+  "address": {
+    "street": "Brasebacken 11",
+    "postcode": "433 50",
+    "city": "Öjersjö"
+  },
+  "serviceArea": [
+    "Öjersjö",
+    "Partille",
+    "Göteborg",
+    "Härryda"
+  ],
+  "services": [
+    {
+      "title": "Nybyggnation",
+      "text": "Elinstallation i nybyggda hus och lokaler.",
+      "icon": "bolt",
+      "details": {
+        "summary": "CG Elservice utför elinstallationer vid nybyggnation i Öjersjö med omnejd. Installationen planeras tillsammans med övriga entreprenörer så att elen kommer på rätt plats.",
+        "includes": [
+          "Genomgång av ritningar",
+          "Planering av uttag och belysning",
+          "Installation",
+          "Egenkontroll och dokumentation"
+        ],
+        "priceFactors": [
+          "Byggnadens storlek",
+          "Antal uttag och armaturer",
+          "Önskade installationer",
+          "Tidplan"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Ombyggnation",
+      "text": "Elinstallation vid ombyggnad och renovering.",
+      "icon": "house",
+      "details": {
+        "summary": "CG Elservice utför elinstallationer vid ombyggnad och renovering i Öjersjö med omnejd. Äldre el kan behöva ses över när ett hus byggs om.",
+        "includes": [
+          "Besök och bedömning",
+          "Planering",
+          "Installation",
+          "Egenkontroll"
+        ],
+        "priceFactors": [
+          "Husets ålder och skick",
+          "Omfattning",
+          "Behov av ny elcentral"
+        ],
+        "good": [
+          "Elarbeten ska utföras av behörig elinstallatör."
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Laddbox",
+      "text": "Installation av laddbox för elbil.",
+      "icon": "bolt",
+      "details": {
+        "summary": "CG Elservice installerar laddboxar för elbil i Öjersjö med omnejd. En fast laddbox är säkrare och snabbare än att ladda från ett vanligt uttag.",
+        "includes": [
+          "Genomgång av elsystemet",
+          "Val av laddbox",
+          "Montering och inkoppling",
+          "Test och genomgång"
+        ],
+        "priceFactors": [
+          "Avstånd mellan elcentral och laddplats",
+          "Behov av större säkring",
+          "Typ av laddbox",
+          "Antal laddpunkter"
+        ],
+        "good": [
+          "Be om en offert som visar om säkringen behöver ändras."
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Nätverk",
+      "text": "Nätverksinstallationer för hem och företag.",
+      "icon": "wrench",
+      "details": {
+        "summary": "CG Elservice utför nätverksinstallationer i Öjersjö med omnejd. Ett fast nätverk ger stabilare uppkoppling än trådlöst.",
+        "includes": [
+          "Kartläggning av behov",
+          "Kabeldragning",
+          "Uttag",
+          "Test"
+        ],
+        "priceFactors": [
+          "Antal uttag",
+          "Fastighetens utformning",
+          "Typ av kabel"
+        ]
+      }
+    }
+  ],
+  "usps": [
+    "Sedan 1988",
+    "Alla slags elinstallationer",
+    "Laddbox och nätverk"
+  ],
+  "about": {
+    "heading": "Elektriker i Öjersjö",
+    "text": [
+      "CG Elservice AB utför enligt sin webbplats elinstallationer sedan 1988: nybyggnation, ombyggnation, laddboxar och nätverk.",
+      "Hör av er för offert."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. typ av elarbete, adress och önskad tidpunkt...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJJ_0KgC_3T0YR6dlnWyJgFR8",
+  "theme": "terracotta",
+  "assumed": [
+    "Texterna bygger på cgelservice.se – omformulerade, bekräfta",
+    "Upptagningsområde (Öjersjö, Partille, Göteborg, Härryda) – sajten anger inget",
+    "Behörigheter – inga angivna",
+    "Vilka tjänster som är ROT-berättigade bekräftas",
+    "Adress: sajten anger Brasebacken 11, Öjersjö; Google anger Västanvindsgatan 4C, Göteborg – bekräfta",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning (meta description) och saknar strukturerad företagsinformation (schema.org) om företaget.",
+    "schema": false
+  },
+  "searchTerm": "elektriker",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-25",
+  "founded": 1988
+}

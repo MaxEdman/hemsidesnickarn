@@ -1,0 +1,170 @@
+{
+  "slug": "elcompagniet",
+  "trade": "Elektriker",
+  "schemaType": "Electrician",
+  "name": "Elcompagniet",
+  "tagline": "Elinstallationer från villan till arenan i Göteborg",
+  "intro": "Elcompagniet AB utför elinstallationer, jourservice och data- och kommunikationsnät i Göteborg med omnejd – sedan 2008.",
+  "phone": "031-762 25 40",
+  "email": "info@elcompagniet.se",
+  "address": {
+    "street": "Gustav Werners gata 8A",
+    "postcode": "421 32",
+    "city": "Västra Frölunda"
+  },
+  "serviceArea": [
+    "Västra Frölunda",
+    "Göteborg",
+    "Mölndal",
+    "Partille"
+  ],
+  "services": [
+    {
+      "title": "Entreprenader",
+      "text": "Kompletta elentreprenader för bostäder, lokaler och anläggningar.",
+      "icon": "bolt",
+      "details": {
+        "summary": "Elcompagniet utför kompletta elentreprenader för bostäder, lokaler och specialanläggningar i Göteborg med omnejd. Företaget tar hand om hela kedjan från kalkyl och projektering till driftsättning.",
+        "includes": [
+          "Kalkyl och offert",
+          "Projektering",
+          "Installation",
+          "Driftsättning",
+          "Dokumentation och egenkontroll"
+        ],
+        "priceFactors": [
+          "Projektets storlek",
+          "Krav på installationer",
+          "Tidplan",
+          "Material och utrustning"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Serviceutryckningar",
+      "text": "Jourservice vid akuta elfel.",
+      "icon": "bolt",
+      "details": {
+        "summary": "Elcompagniet rycker ut vid akuta elfel i Göteborg med omnejd. Enligt sin webbplats finns jourservice året runt.",
+        "includes": [
+          "Felsökning",
+          "Reparation",
+          "Återställning av elen",
+          "Rekommendation om fortsatta åtgärder"
+        ],
+        "priceFactors": [
+          "Typ av fel",
+          "Tid på dygnet",
+          "Material som behövs"
+        ],
+        "good": [
+          "Bryt strömmen till den drabbade gruppen om det är säkert och ring därefter elektrikern."
+        ]
+      }
+    },
+    {
+      "title": "ROT-renoveringar",
+      "text": "Elinstallationer vid renovering av bostad.",
+      "icon": "house",
+      "details": {
+        "summary": "Elcompagniet utför elinstallationer vid renoveringar i Göteborg med omnejd. Vid en renovering kan elen behöva uppdateras så att den uppfyller dagens krav.",
+        "includes": [
+          "Genomgång av renoveringen",
+          "Planering av uttag och belysning",
+          "Installation",
+          "Egenkontroll"
+        ],
+        "priceFactors": [
+          "Renoveringens omfattning",
+          "Antal uttag och armaturer",
+          "Behov av ny elcentral"
+        ],
+        "good": [
+          "Elarbetet ska göras av behörig elinstallatör.",
+          "ROT-avdrag gäller för arbetskostnaden vid renovering av bostad."
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Data & kommunikationsnätverk",
+      "text": "Struktur-, fiber- och kopparkabel för företag och fastigheter.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Elcompagniet installerar data- och kommunikationsnät med fiber och kopparkabel för företag och fastigheter i Göteborg med omnejd.",
+        "includes": [
+          "Kartläggning av behov",
+          "Kabeldragning",
+          "Uttag och patchning",
+          "Test av installationen"
+        ],
+        "priceFactors": [
+          "Antal uttag",
+          "Byggnadens utformning",
+          "Typ av kabel"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Elprojektering",
+      "text": "Från idé till färdig elinstallation.",
+      "icon": "bolt",
+      "details": {
+        "summary": "Elcompagniet projekterar elinstallationer i Göteborg med omnejd, från idé till färdig lösning. God projektering ger en installation som är säker, funktionell och kostnadseffektiv.",
+        "includes": [
+          "Behovsanalys",
+          "Ritningar och underlag",
+          "Val av material",
+          "Samordning med övriga entreprenörer"
+        ],
+        "priceFactors": [
+          "Projektets storlek",
+          "Komplexitet",
+          "Krav från beställaren"
+        ],
+        "rot": false
+      }
+    }
+  ],
+  "usps": [
+    "Sedan 2008",
+    "Jourservice",
+    "Privat, företag och arenor"
+  ],
+  "about": {
+    "heading": "Elektriker i Göteborg",
+    "text": [
+      "Elcompagniet AB har enligt sin webbplats sedan 2008 utfört elinstallationer i Göteborg med omnejd, för kunder från privatpersoner och bostadsrättsföreningar till stora arenor.",
+      "Företaget erbjuder el, data, tele och belysning under samma tak."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. typ av elarbete, adress och önskad tidpunkt...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJH9-6BfLyT0YRwxuZNtPSMMQ",
+  "theme": "charcoal",
+  "assumed": [
+    "Texterna bygger på elcompagniet.se – omformulerade, bekräfta",
+    "Upptagningsområde (Västra Frölunda, Göteborg, Mölndal, Partille)",
+    "Behörigheter och certifieringar – inga specifika angivna",
+    "Vilka tjänster som är ROT-berättigade bekräftas",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning (meta description) och saknar strukturerad företagsinformation (schema.org) om företaget.",
+    "schema": false
+  },
+  "searchTerm": "elektriker",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-25",
+  "founded": 2008
+}

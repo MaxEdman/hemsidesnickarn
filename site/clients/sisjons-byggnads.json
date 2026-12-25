@@ -1,0 +1,171 @@
+{
+  "slug": "sisjons-byggnads",
+  "trade": "Byggfirma",
+  "schemaType": "GeneralContractor",
+  "name": "Sisjöns Byggnads",
+  "tagline": "Lokalanpassning, renovering och byggservice i Mölndal och Göteborg",
+  "intro": "Sisjöns Byggnads AB är en byggfirma i Mölndal som utför lokalanpassningar, lägenhetsrenoveringar, byggservice och försäkringsskador.",
+  "phone": "031-49 01 40",
+  "email": "mail@sisjonsbygg.se",
+  "address": {
+    "street": "Norra Forsåkersgatan 19",
+    "postcode": "431 63",
+    "city": "Mölndal"
+  },
+  "serviceArea": [
+    "Mölndal",
+    "Göteborg",
+    "Askim",
+    "Partille"
+  ],
+  "services": [
+    {
+      "title": "Lokalanpassning",
+      "text": "Anpassning av kontor och butiker efter era önskemål.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Sisjöns Byggnads anpassar kontor och butiker i Mölndal och Göteborg efter verksamhetens behov. Företaget tar ansvar för hela projektet från planering till färdig lokal.",
+        "includes": [
+          "Genomgång av behov och ritningar",
+          "Planering och tidplan",
+          "Rivning och ombyggnad",
+          "Samordning av el, VVS och ytskikt",
+          "Slutbesiktning och överlämning"
+        ],
+        "priceFactors": [
+          "Lokalens storlek och skick",
+          "Omfattning av ombyggnaden",
+          "Krav på installationer",
+          "Tidplan och tillgänglighet"
+        ],
+        "good": [
+          "Planera tidigt – ombyggnad i pågående verksamhet kräver särskild planering."
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Lägenhetsrenovering",
+      "text": "Modernisering och ombyggnad av lägenheter och vindar.",
+      "icon": "house",
+      "details": {
+        "summary": "Sisjöns Byggnads moderniserar, standardhöjer och bygger om lägenheter i Mölndal och Göteborg, bland annat vindar till bostäder. Arbetet anpassas efter fastighetens förutsättningar.",
+        "includes": [
+          "Platsbesök och kalkyl",
+          "Rivning och stomarbeten",
+          "Installationer och ytskikt",
+          "Besiktning och överlämning"
+        ],
+        "priceFactors": [
+          "Lägenhetens storlek",
+          "Omfattning och standardnivå",
+          "Skick på stomme och installationer",
+          "Tillstånd och krav från bostadsrättsförening"
+        ],
+        "good": [
+          "Bostadsrättsföreningens regler och eventuella bygglov påverkar tidplanen."
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Byggservice & underhåll",
+      "text": "Löpande service och underhåll av fastigheter.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Sisjöns Byggnads utför byggservice och underhåll åt fastighetsägare i Mölndal och Göteborg. Löpande underhåll hjälper en byggnad att behålla sitt värde.",
+        "includes": [
+          "Besiktning och underhållsbehov",
+          "Mindre reparationer och åtgärder",
+          "Planerat underhåll",
+          "Akuta åtgärder vid behov"
+        ],
+        "priceFactors": [
+          "Fastighetens storlek och skick",
+          "Typ av åtgärd",
+          "Omfattning över tid"
+        ]
+      }
+    },
+    {
+      "title": "Byggnadsvård",
+      "text": "Underhåll av äldre fastigheter med respekt för karaktären.",
+      "icon": "shield",
+      "details": {
+        "summary": "Sisjöns Byggnads arbetar med byggnadsvård i Mölndal och Göteborg, där äldre fastigheters karaktär bevaras vid underhåll. Material och metoder anpassas efter byggnaden.",
+        "includes": [
+          "Bedömning av byggnadens skick",
+          "Val av material och metoder",
+          "Renovering och underhåll",
+          "Dokumentation"
+        ],
+        "priceFactors": [
+          "Byggnadens ålder och skick",
+          "Krav på material",
+          "Omfattning"
+        ]
+      }
+    },
+    {
+      "title": "Försäkringsskador",
+      "text": "Reparation efter brand, vattenskada eller inbrott.",
+      "icon": "drop",
+      "details": {
+        "summary": "Sisjöns Byggnads reparerar skador efter brand, vattenläckage och inbrott i Mölndal och Göteborg. Företaget hjälper till med återställningen efter att försäkringsärendet är i gång.",
+        "includes": [
+          "Besiktning av skadan",
+          "Kalkyl till försäkringsbolaget",
+          "Sanering och reparation",
+          "Återställning och slutkontroll"
+        ],
+        "priceFactors": [
+          "Skadans omfattning",
+          "Typ av skada",
+          "Försäkringsbolagets villkor"
+        ],
+        "good": [
+          "Kontakta alltid ert försäkringsbolag först och spara dokumentation av skadan."
+        ]
+      }
+    }
+  ],
+  "usps": [
+    "Komplett byggservice",
+    "Lokaler, bostäder och fastigheter",
+    "Mölndal och Göteborg"
+  ],
+  "about": {
+    "heading": "Byggfirma i Mölndal",
+    "text": [
+      "Sisjöns Byggnads AB är en byggfirma i Mölndal som tar totalansvar för lokalanpassningar, lägenhetsrenoveringar, byggservice och reparationer efter försäkringsskador.",
+      "Företaget beskriver sig själva som \"en riktig byggmästare\" på sin webbplats."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. typ av projekt (lokal, lägenhet, skada), adress och önskad tidpunkt...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ97GdbJjzT0YR0PoQLayY8_o",
+  "theme": "navy",
+  "assumed": [
+    "Texterna bygger på sisjonsbygg.se – omformulerade, bekräfta",
+    "Upptagningsområde (Mölndal, Göteborg, Askim, Partille)",
+    "Antal år i branschen och behörigheter – inget angivet",
+    "Vilka tjänster som är ROT-berättigade (privat vs företag) bekräftas",
+    "Att företaget även utför badrumsrenovering (finns i sajtens meny) – bekräfta",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning (meta description) och saknar strukturerad företagsinformation (schema.org) om företaget.",
+    "schema": false
+  },
+  "searchTerm": "byggfirma",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-25"
+}

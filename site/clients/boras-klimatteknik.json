@@ -1,0 +1,138 @@
+{
+  "slug": "boras-klimatteknik",
+  "trade": "Värmepumpar & ventilation",
+  "schemaType": "HVACBusiness",
+  "name": "Borås Klimatteknik",
+  "tagline": "Värmepumpar, ventilation och service i Borås",
+  "intro": "Borås Klimatteknik AB installerar och servar värmepumpar och arbetar med ventilation i Borås med omnejd.",
+  "phone": "0707-78 11 04",
+  "email": "kontakt@bktab.se",
+  "address": {
+    "street": "Norrby Långgata 18",
+    "postcode": "504 35",
+    "city": "Borås"
+  },
+  "serviceArea": [
+    "Borås",
+    "Norrby",
+    "Viskafors",
+    "Sjömarken",
+    "Fristad"
+  ],
+  "services": [
+    {
+      "title": "Värmepumpar",
+      "text": "Installation av luft- och frånluftsvärmepumpar från flera märken.",
+      "icon": "house",
+      "details": {
+        "summary": "Borås Klimatteknik installerar värmepumpar i Borås med omnejd, bland annat luft/luft och frånluftsvärmepumpar. En värmepump kan sänka energikostnaden och ge både värme och kyla beroende på modell.",
+        "includes": [
+          "Hembesök och genomgång av behov",
+          "Förslag på värmepump som passar huset",
+          "Installation och inkoppling",
+          "Uppstart och genomgång",
+          "Dokumentation av installationen"
+        ],
+        "priceFactors": [
+          "Typ av värmepump",
+          "Avstånd mellan inne- och utedel",
+          "Husets storlek och skick",
+          "Behov av extra elarbete"
+        ],
+        "good": [
+          "Be om en offert som visar vad som ingår i standardinstallationen.",
+          "Elinkoppling kan behöva göras separat av behörig elektriker."
+        ],
+        "faq": [
+          {
+            "q": "Vilka värmepumpar installerar Borås Klimatteknik?",
+            "a": "Enligt sin webbplats installerar och servar Borås Klimatteknik värmepumpar från bland andra Mitsubishi Electric, Bosch, Nibe, CTC och Innova."
+          }
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Ventilation",
+      "text": "Ventilation för bostäder och lokaler.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Borås Klimatteknik arbetar med ventilation i Borås med omnejd. God ventilation ger bättre luft inomhus och minskar risken för fukt och mögel.",
+        "includes": [
+          "Genomgång av nuvarande ventilation",
+          "Förslag på lösning",
+          "Installation eller ombyggnad",
+          "Injustering och test"
+        ],
+        "priceFactors": [
+          "Byggnadens storlek",
+          "Typ av ventilationssystem",
+          "Hur åtkomliga kanalerna är",
+          "Om det är bostad eller lokal"
+        ]
+      }
+    },
+    {
+      "title": "Service",
+      "text": "Service och felsökning på värmepumpar.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Borås Klimatteknik servar, felsöker och reparerar värmepumpar i Borås med omnejd. Regelbunden service hjälper värmepumpen att hålla längre och arbeta effektivt.",
+        "includes": [
+          "Kontroll av värmepumpens funktion",
+          "Rengöring av filter och enheter",
+          "Felsökning vid driftstörning",
+          "Reparation vid behov"
+        ],
+        "priceFactors": [
+          "Märke och modell",
+          "Värmepumpens ålder",
+          "Typ av fel",
+          "Avstånd till kunden"
+        ],
+        "good": [
+          "Notera märke och modell när ni hör av er – det snabbar upp felsökningen."
+        ]
+      }
+    }
+  ],
+  "usps": [
+    "Värmepumpar från flera märken",
+    "Ventilation och service",
+    "Borås med omnejd"
+  ],
+  "about": {
+    "heading": "Värmepumpar i Borås",
+    "text": [
+      "Borås Klimatteknik AB installerar och servar värmepumpar och arbetar med ventilation i Borås med omnejd. Företaget är partner till flera värmepumpstillverkare, enligt sin webbplats.",
+      "Hör av er för ett hembesök och en offert."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. typ av värmepump, ort och om ni vill ha installation eller service...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJGRhIRk2nWkYRXWnfUL4sYqo",
+  "theme": "slate",
+  "assumed": [
+    "Texterna bygger på bktab.se – omformulerade, bekräfta",
+    "Upptagningsområde (Borås och närliggande orter)",
+    "Antal år i branschen och behörigheter – inget angivet",
+    "Vilka tjänster som är ROT-berättigade bekräftas",
+    "Att ventilation är en tjänst ni utför (framgår av sajtens meny) – bekräfta omfattning",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning (meta description) och saknar strukturerad företagsinformation (schema.org) om företaget.",
+    "schema": false
+  },
+  "searchTerm": "värmepump",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2026-12-25"
+}
