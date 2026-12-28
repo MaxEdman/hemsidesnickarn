@@ -1,0 +1,124 @@
+{
+  "slug": "ruddalens-maleri",
+  "trade": "Målare",
+  "schemaType": "HousePainter",
+  "name": "Ruddalens Måleri AB",
+  "tagline": "Målare i Göteborg – personlig service och rent arbetsställe",
+  "intro": "Ruddalens Måleri utför in- och utvändigt måleri i Göteborg, med noggrant förarbete och dammfri slipning.",
+  "phone": "073-651 13 03",
+  "email": "mikael@ruddalensmaleri.se",
+  "address": {
+    "street": "Barytongatan 30",
+    "postcode": "421 38",
+    "city": "Västra Frölunda"
+  },
+  "serviceArea": [
+    "Göteborg"
+  ],
+  "services": [
+    {
+      "title": "Invändig målning",
+      "text": "Väggar, tak och tapetsering.",
+      "icon": "roller",
+      "details": {
+        "summary": "Ruddalens Måleri utför invändig målning i Göteborg, från snabb uppfräschning till kraftigare underarbete. Gedigen förberedelse avgör hur slutresultatet håller.",
+        "includes": [
+          "Bedömning av underlaget",
+          "Skrapning och spackling",
+          "Slipning med dammsugare",
+          "Målning eller tapetsering"
+        ],
+        "priceFactors": [
+          "Ytans storlek",
+          "Underlagets skick",
+          "Antal strykningar",
+          "Tapetsering eller målning"
+        ],
+        "good": [
+          "Gamla putsväggar kan kräva mer underarbete än släta väggar."
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Utvändig målning",
+      "text": "Fasader och utvändigt trä.",
+      "icon": "brush",
+      "details": {
+        "summary": "Ruddalens Måleri målar fasader och annat utvändigt i Göteborg. Regelbunden målning skyddar träet mot väder och minskar underhållskostnaden.",
+        "includes": [
+          "Besiktning av fasaden",
+          "Tvätt och skrapning",
+          "Grundning och målning",
+          "Ställning eller lift vid behov"
+        ],
+        "priceFactors": [
+          "Fasadens yta och höjd",
+          "Skick på befintlig målning",
+          "Ställning eller lift",
+          "Färgsystem"
+        ],
+        "good": [
+          "Att vänta för länge mellan målningsintervallerna kan skada träet och ge dyrare underhåll."
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Parkettslipning & golvläggning",
+      "text": "Slipning och läggning av golv.",
+      "icon": "wallpaper",
+      "details": {
+        "summary": "Ruddalens Måleri utför parkettslipning och golvläggning i Göteborg.",
+        "includes": [
+          "Besök och bedömning av golvet",
+          "Slipning",
+          "Ytbehandling eller läggning"
+        ],
+        "priceFactors": [
+          "Golvets yta",
+          "Golvets skick",
+          "Typ av ytbehandling"
+        ],
+        "rot": true
+      }
+    }
+  ],
+  "usps": [
+    "Personlig service",
+    "Dammfri slipning",
+    "Rent och snyggt på arbetsplatsen"
+  ],
+  "about": {
+    "heading": "Målerifirma i Göteborg",
+    "text": [
+      "Ruddalens Måleri AB är en lokal målarfirma i Göteborg som utför invändigt och utvändigt måleri.",
+      "Företaget uppger att byggdammsugare används vid slipning och att man håller rent och snyggt på arbetsplatsen."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. inne eller ute, ungefärlig yta och önskad tidpunkt...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJweZkFt3zT0YRmccG2sY4alk",
+  "theme": "slate",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "assumed": [
+    "Texterna bygger på ruddalensmaleri.se – omformulerade, bekräfta",
+    "Upptagningsområde (Göteborg)",
+    "Organisationsnummer och grundår saknas – lägg till",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning (meta description) på startsidan och strukturerad företagsinformation (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "målare",
+  "updated": "2026-12-28"
+}

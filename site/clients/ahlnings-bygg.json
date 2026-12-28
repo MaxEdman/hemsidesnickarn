@@ -1,0 +1,141 @@
+{
+  "slug": "ahlnings-bygg",
+  "trade": "Byggfirma",
+  "schemaType": "GeneralContractor",
+  "name": "Ahlnings Byggtjänst AB",
+  "tagline": "Totalentreprenad och snickeri i Alingsås sedan 1982",
+  "intro": "Ahlnings Byggtjänst är ett byggföretag med totalentreprenad i Alingsås. Från mindre renoveringar till om- och tillbyggnad och nya husdrömmar.",
+  "phone": "0322-30 30 80",
+  "email": "thomas@ahlnings.se",
+  "founded": 1982,
+  "address": {
+    "street": "Traversgatan 6",
+    "postcode": "441 38",
+    "city": "Alingsås"
+  },
+  "serviceArea": [
+    "Alingsås"
+  ],
+  "services": [
+    {
+      "title": "Totalentreprenad",
+      "text": "Totalansvar för ditt byggprojekt.",
+      "icon": "shield",
+      "details": {
+        "summary": "Ahlnings Byggtjänst tar totalansvar för byggprojekt i Alingsås tillsammans med ett nätverk av underentreprenörer. Du har en kontaktperson genom hela projektet.",
+        "includes": [
+          "Genomgång av projektet",
+          "Kalkyl och tidplan",
+          "Samordning av alla yrken",
+          "Slutbesiktning"
+        ],
+        "priceFactors": [
+          "Projektets storlek",
+          "Antal yrkesgrupper",
+          "Materialval",
+          "Tidplan"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Nybyggnation & lösvirkeshus",
+      "text": "Hus från idé till inflyttning, även huspaket.",
+      "icon": "house",
+      "details": {
+        "summary": "Ahlnings Byggtjänst bygger nytt i Alingsås med omnejd, bland annat lösvirkeshus och huspaket, villor och fritidshus.",
+        "includes": [
+          "Planering och ritningsunderlag",
+          "Grund och stomme",
+          "Tak, fasad och inredning",
+          "Slutbesiktning"
+        ],
+        "priceFactors": [
+          "Husets storlek och utförande",
+          "Tomtens förutsättningar",
+          "Materialval",
+          "Hur mycket kunden utför själv"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Renovering, om- och tillbyggnad",
+      "text": "Renoveringar, köksmontage, badrum och tillbyggnader.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Ahlnings Byggtjänst utför renoveringar, ombyggnationer och tillbyggnader, till exempel kök, badrum och fönsterbyten, i Alingsås.",
+        "includes": [
+          "Besök och genomgång",
+          "Rivning och underarbete",
+          "Byggarbete",
+          "Slutstädning"
+        ],
+        "priceFactors": [
+          "Ytans storlek",
+          "Omfattning av rivning",
+          "Materialval",
+          "Behov av andra yrken"
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Finsnickeri",
+      "text": "Snickeriarbeten med bred kompetens.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Ahlnings Byggtjänst utför finsnickeri, och snickare med bred kompetens finns för både små och stora uppdrag i Alingsås.",
+        "includes": [
+          "Uppmätning",
+          "Tillverkning eller anpassning",
+          "Montering"
+        ],
+        "priceFactors": [
+          "Arbetets omfattning",
+          "Material och ytbehandling",
+          "Detaljnivå"
+        ],
+        "rot": true
+      }
+    }
+  ],
+  "usps": [
+    "Grundat 1982",
+    "Cirka 20 medarbetare",
+    "Privatpersoner och företag"
+  ],
+  "about": {
+    "heading": "Byggföretag i Alingsås sedan 1982",
+    "text": [
+      "Ahlnings Byggtjänst AB grundades 1982 av Nisse Ahlning tillsammans med brodern Anders Ahlning i Hällnäs Långared. I dag drivs företaget av Thomas Ahlning, Daniel Wiktorsson och Björn Niklasson.",
+      "Företaget har cirka 20 medarbetare, kontor i Alingsås och lager i Hällnäs, samt ett nätverk av underentreprenörer."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. typ av projekt, ungefärlig yta och önskad start...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJAQAA0IdSRUYRM1TwwbVonm4",
+  "theme": "forest",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "assumed": [
+    "Texterna bygger på ahlnings.se – omformulerade, bekräfta",
+    "Upptagningsområde (Alingsås)",
+    "Organisationsnummer saknas – lägg till",
+    "E-post: thomas@ visas – finns en gemensam adress (info@)?",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning (meta description) på startsidan och strukturerad företagsinformation (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "byggfirma",
+  "updated": "2026-12-28"
+}

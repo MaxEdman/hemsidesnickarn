@@ -1,0 +1,125 @@
+{
+  "slug": "solidor",
+  "trade": "Snickare",
+  "schemaType": "GeneralContractor",
+  "name": "Solidor AB",
+  "tagline": "Dörrar, trappor och specialinredning från Sollebrunn",
+  "intro": "Solidor tillverkar dörrar, trappor och specialinredningar till offentliga miljöer och privatpersoner. Från uppmätning till produktion och slutmontering.",
+  "phone": "0322-432 80",
+  "email": "snickeri@solidor.se",
+  "address": {
+    "street": "Rännevägen 21",
+    "postcode": "441 75",
+    "city": "Sollebrunn"
+  },
+  "serviceArea": [
+    "Sollebrunn",
+    "Alingsås"
+  ],
+  "services": [
+    {
+      "title": "Fönster & dörrar",
+      "text": "Ytterdörrar, innerdörrar och hotelldörrar.",
+      "icon": "house",
+      "details": {
+        "summary": "Solidor tillverkar dörrar i trä, bland annat ytterdörrar, innerdörrar och hotelldörrar, från uppmätning till slutmontering. Sollebrunn är hemmabas.",
+        "includes": [
+          "Uppmätning på plats",
+          "Tillverkning i snickeriet",
+          "Leverans och montering",
+          "Samordning med arkitekt och kund"
+        ],
+        "priceFactors": [
+          "Dörrtyp och storlek",
+          "Material och ytbehandling",
+          "Beslag och ljudkrav",
+          "Antal dörrar"
+        ],
+        "good": [
+          "Dörrar i offentliga miljöer har ofta krav på ljud, brand och slitage – ta upp det tidigt."
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Inredning",
+      "text": "Specialinredning till butiker, hotell och restauranger.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Solidor bygger specialinredning till butiker, hotell och restauranger, ofta i nära samarbete med arkitekten.",
+        "includes": [
+          "Genomgång av ritningar",
+          "Uppmätning",
+          "Tillverkning",
+          "Montering"
+        ],
+        "priceFactors": [
+          "Inredningens omfattning",
+          "Materialval",
+          "Detaljnivå",
+          "Tidplan"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Trappor",
+      "text": "Trappor för villor och offentliga miljöer.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Solidor tillverkar trappor i trä efter mått, för både villor och offentliga miljöer.",
+        "includes": [
+          "Uppmätning",
+          "Ritning och materialval",
+          "Tillverkning",
+          "Montering"
+        ],
+        "priceFactors": [
+          "Trappans typ och höjd",
+          "Träslag och ytbehandling",
+          "Räcke och detaljer",
+          "Hur åtkomligt monteringsstället är"
+        ],
+        "rot": true
+      }
+    }
+  ],
+  "usps": [
+    "Över 50 år av träförädling",
+    "Dörrar, trappor och inredning",
+    "Referenser från hotell och restauranger"
+  ],
+  "about": {
+    "heading": "Snickeri i Sollebrunn",
+    "text": [
+      "Solidor AB tillverkar dörrar, trappor och specialinredningar till offentliga miljöer och privatpersoner.",
+      "På sin sajt uppger Solidor att de i över 50 år förädlat trä och byggt upp en omfattande referensportfölj."
+    ]
+  },
+  "rot": false,
+  "formHint": "T.ex. vad du vill ha tillverkat, mått och önskad tidpunkt...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJLebB8nw1RUYRWBkPNPc1X4Q",
+  "theme": "charcoal",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "assumed": [
+    "Texterna bygger på solidor.se – omformulerade, bekräfta",
+    "Upptagningsområde (Sollebrunn/Alingsås) – verksamheten är riksomfattande",
+    "Organisationsnummer och grundår saknas – lägg till",
+    "Om ROT ska visas (mest uppdrag mot företag)",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt har en tom sökbeskrivning (meta description) på startsidan och saknar strukturerad företagsinformation (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "snickare",
+  "updated": "2026-12-28"
+}

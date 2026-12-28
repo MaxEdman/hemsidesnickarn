@@ -1,0 +1,119 @@
+{
+  "slug": "byggkonsulterna-boras",
+  "trade": "Byggfirma",
+  "schemaType": "GeneralContractor",
+  "name": "Byggkonsulterna i Borås AB",
+  "tagline": "Ny-, om- och tillbyggnad i Borås",
+  "intro": "Byggkonsulterna är ett flexibelt byggföretag som levererar ny-, om- och tillbyggnad samt konsultation och bemanning, för privatpersoner och fastighetsägare.",
+  "phone": "033-12 61 26",
+  "email": "kontakt@bygg-konsulterna.se",
+  "address": {
+    "street": "Strömslundsgatan 3",
+    "postcode": "507 62",
+    "city": "Borås"
+  },
+  "serviceArea": [
+    "Borås"
+  ],
+  "services": [
+    {
+      "title": "Byggnation",
+      "text": "Ny-, om- och tillbyggnad.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Byggkonsulterna i Borås utför nybyggnation, ombyggnation och tillbyggnad för privatpersoner och fastighetsägare. Företaget kan även ta uppdrag utanför regionen.",
+        "includes": [
+          "Genomgång av projektet",
+          "Kalkyl och tidplan",
+          "Byggarbete",
+          "Samordning av underentreprenörer"
+        ],
+        "priceFactors": [
+          "Projektets storlek",
+          "Materialval",
+          "Markförhållanden",
+          "Behov av underentreprenörer"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Renovering",
+      "text": "Totalentreprenad vid renovering, från fönsterbyte till kök.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Byggkonsulterna erbjuder totalentreprenad vid renovering i Borås, så att du slipper samordna hantverkarna själv.",
+        "includes": [
+          "Planering",
+          "Rivning och underarbete",
+          "Byggarbete",
+          "Slutbesiktning"
+        ],
+        "priceFactors": [
+          "Ytans storlek",
+          "Standard och materialval",
+          "Omfattning av stomarbete",
+          "Samordning av olika yrken"
+        ],
+        "rot": true
+      }
+    },
+    {
+      "title": "Konsultation & bemanning",
+      "text": "Byggkompetens när ditt företag behöver förstärkning.",
+      "icon": "shield",
+      "details": {
+        "summary": "Byggkonsulterna hjälper byggföretag med konsultation och bemanning när det är ont om personal.",
+        "includes": [
+          "Behovsgenomgång",
+          "Matchning av kompetens",
+          "Uppstart på plats"
+        ],
+        "priceFactors": [
+          "Antal personer",
+          "Kompetens som behövs",
+          "Uppdragets längd"
+        ],
+        "rot": false
+      }
+    }
+  ],
+  "usps": [
+    "Flexibelt byggföretag i Borås",
+    "Helhetslösningar tillsammans med partnerföretag",
+    "Konsultation och bemanning"
+  ],
+  "about": {
+    "heading": "Byggföretag i Borås",
+    "text": [
+      "Byggkonsulterna i Borås AB är ett byggföretag som levererar ny-, om- och tillbyggnad samt konsultation och bemanning.",
+      "De samarbetar med partnerföretag för att kunna erbjuda helhetslösningar."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. typ av projekt, ungefärlig yta och önskad start...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJhUjO3J8KUEYRUm4ggrdFAng",
+  "theme": "navy",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "assumed": [
+    "Texterna bygger på bygg-konsulterna.se – omformulerade, bekräfta",
+    "Upptagningsområde (Borås)",
+    "Organisationsnummer och grundår saknas – lägg till",
+    "E-post: kontakt@ visas",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning (meta description) på startsidan och strukturerad företagsinformation (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "byggfirma",
+  "updated": "2026-12-28"
+}

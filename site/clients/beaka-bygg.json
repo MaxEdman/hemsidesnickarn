@@ -1,0 +1,158 @@
+{
+  "slug": "beaka-bygg",
+  "trade": "Byggfirma",
+  "schemaType": "RoofingContractor",
+  "name": "Beaka Bygg AB",
+  "tagline": "Takarbeten, läckagesökning och renovering i Borås",
+  "intro": "Beaka Bygg hjälper dig med allt från takomläggning och läckage till renovering och altanbygge. Du får en kostnadsfri offert efter besiktning.",
+  "phone": "076-304 79 76",
+  "email": "info@beakabygg.se",
+  "address": {
+    "street": "Bergkantsgatan 3",
+    "postcode": "506 49",
+    "city": "Borås"
+  },
+  "serviceArea": [
+    "Borås"
+  ],
+  "services": [
+    {
+      "title": "Takarbeten",
+      "text": "Besiktning, reparation och byte av tak.",
+      "icon": "roof",
+      "details": {
+        "summary": "Beaka Bygg utför takarbeten i Borås, från besiktning och reparation till utbyte av skadade takmaterial. Ett tak som får uppmärksamhet i tid håller längre och minskar risken för fuktskador.",
+        "includes": [
+          "Besiktning av taket",
+          "Utbyte av skadat takmaterial",
+          "Läckagesökning",
+          "Förbättring av takets isolering",
+          "Plan för reparation"
+        ],
+        "priceFactors": [
+          "Takets storlek och lutning",
+          "Valt takmaterial",
+          "Skick på underlag och isolering",
+          "Åtkomst och ställning"
+        ],
+        "good": [
+          "Ett tak bör ses över regelbundet och efter kraftiga stormar."
+        ],
+        "faq": [
+          {
+            "q": "Hur lång tid tar en takomläggning?",
+            "a": "Beaka Bygg uppger på sin sajt att en takomläggning vanligtvis tar 5–10 arbetsdagar, beroende på takets storlek, skick och vädret."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Läckage",
+      "text": "Inspektion och åtgärd av läckage i tak, fasad och VVS.",
+      "icon": "drop",
+      "details": {
+        "summary": "Beaka Bygg lokaliserar och åtgärdar läckage i tak, fasader och VVS-installationer i Borås. Tidig åtgärd minskar risken för fuktskador.",
+        "includes": [
+          "Inspektion för att hitta källan",
+          "Åtgärd av tak-, fasad- eller VVS-läckage",
+          "Bedömning av fuktskador",
+          "Förslag på hållbar åtgärd"
+        ],
+        "priceFactors": [
+          "Läckagets orsak och läge",
+          "Skador som redan uppstått",
+          "Åtkomst",
+          "Behov av följdarbeten"
+        ],
+        "good": [
+          "Fläckar, mögellukt och bubblande färg kan vara tecken på fukt."
+        ]
+      }
+    },
+    {
+      "title": "Renovering",
+      "text": "Kök, badrum och hela bostäder.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Beaka Bygg renoverar kök, badrum och hela bostäder i Borås. Arbetet planeras så att både funktion och utseende blir som du vill.",
+        "includes": [
+          "Genomgång av önskemål",
+          "Rivning och underarbete",
+          "Byggarbete och montering",
+          "Slutbesiktning tillsammans med dig"
+        ],
+        "priceFactors": [
+          "Ytans storlek",
+          "Materialval och standard",
+          "Behov av rivning och stomarbete",
+          "Omfattning av el- och VVS-arbete"
+        ],
+        "good": [
+          "Ett bra underarbete är avgörande för slutresultatet."
+        ]
+      }
+    },
+    {
+      "title": "Altanbygge",
+      "text": "Altaner och uteplatser efter dina önskemål.",
+      "icon": "house",
+      "details": {
+        "summary": "Beaka Bygg bygger altaner anpassade efter husets stil, från liten uteplats till stor terrass i Borås.",
+        "includes": [
+          "Planering och måttagning",
+          "Grund och bärande konstruktion",
+          "Trall och räcke",
+          "Trappa vid behov"
+        ],
+        "priceFactors": [
+          "Altanens storlek och höjd",
+          "Trämaterial",
+          "Markförhållanden",
+          "Räcke, trappa och tillval"
+        ],
+        "good": [
+          "Kontrollera tidigt om bygglov eller bygganmälan behövs."
+        ],
+        "rot": true
+      }
+    }
+  ],
+  "usps": [
+    "Gratis offert efter besiktning",
+    "Tak, läckage, renovering och altan",
+    "ROT-avdrag på arbetskostnaden"
+  ],
+  "about": {
+    "heading": "Byggfirma i Borås",
+    "text": [
+      "Beaka Bygg AB är ett byggföretag i Borås som arbetar med tak, läckage, renovering och altanbyggen.",
+      "Företaget beskriver sig som en byggpartner som vill skapa trygghet för kunden genom tydlig kommunikation och ärlig dialog."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. typ av jobb, ungefärlig yta och när du vill att det ska vara klart...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJFSdtK4OhWkYRQ8dzUlK0zPQ",
+  "theme": "terracotta",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "assumed": [
+    "Texterna bygger på beakabygg.se – omformulerade, bekräfta",
+    "Upptagningsområde (Borås)",
+    "Grundår och organisationsnummer saknas – lägg till",
+    "Typ av byggfirma: tak är huvudtjänst",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning (meta description) på startsidan och strukturerad företagsinformation (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "byggfirma",
+  "updated": "2026-12-28"
+}
