@@ -1,0 +1,177 @@
+{
+  "slug": "sparrmans-bygger",
+  "trade": "Byggfirma",
+  "schemaType": "GeneralContractor",
+  "name": "Sparrmans Bygger AB",
+  "tagline": "Byggfirma i Onsala och Kungsbacka sedan 1986 – nybyggnation, renovering och antikvariska arbeten",
+  "intro": "Vi utför nybyggnationer, om- och tillbyggnader, renoveringar och återskapande av gamla hus. Vi bygger miljöanpassat och har särskilt satsat på renovering av äldre och kulturhistoriskt värdefulla byggnader.",
+  "phone": "0707-221187",
+  "email": "info@sparrmans.se",
+  "founded": 1986,
+  "address": {
+    "street": "Varlabergsvägen 17",
+    "postcode": "434 39",
+    "city": "Kungsbacka"
+  },
+  "serviceArea": [
+    "Kungsbacka",
+    "Onsala",
+    "Vallda",
+    "Lerkil",
+    "Göteborg"
+  ],
+  "services": [
+    {
+      "title": "Renoveringar och ombyggnationer",
+      "text": "Renovering, om- och tillbyggnad av villor och andra byggnader.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Sparrmans Bygger utför renoveringar, om- och tillbyggnader i Kungsbacka och Onsala med omnejd. En lyckad ombyggnad börjar med en tydlig plan för vad som ska göras, i vilken ordning och vad som behöver bygglov eller anmälan.",
+        "includes": [
+          "Genomgång och planering på plats",
+          "Rivning och förberedelser",
+          "Stomme, väggar och isolering",
+          "Ytskikt och snickerier",
+          "Slutstädning och överlämning"
+        ],
+        "priceFactors": [
+          "Arbetets omfattning",
+          "Byggnadens skick och ålder",
+          "Val av material",
+          "Behov av bygglov eller anmälan"
+        ],
+        "good": [
+          "Äldre hus kan dölja fukt- eller rötskador – en grundlig besiktning innan arbetet börjar sparar pengar."
+        ]
+      }
+    },
+    {
+      "title": "Nybyggnation",
+      "text": "Villor i lösvirke, stall och ridhus.",
+      "icon": "house",
+      "details": {
+        "summary": "Sparrmans Bygger bygger nya hus i Kungsbacka och Onsala med omnejd, bland annat villor i lösvirke samt stall och ridhus. Företaget använder väl beprövade material och bygger bland annat med cellulosaisolering.",
+        "includes": [
+          "Planering och handlingar",
+          "Grundläggning",
+          "Stomme i lösvirke",
+          "Isolering med cellulosaisolering",
+          "Tak, fasad och invändigt färdigställande"
+        ],
+        "priceFactors": [
+          "Husets storlek och utformning",
+          "Markförhållanden och grundläggning",
+          "Valda material och standard",
+          "Tidplan"
+        ],
+        "good": [
+          "Nybyggnad kräver bygglov och en kontrollansvarig."
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Antikvariska renoveringar",
+      "text": "Restaurering av gamla och K-märkta byggnader.",
+      "icon": "tile",
+      "details": {
+        "summary": "Sparrmans Bygger utför antikvariska renoveringar i Kungsbacka och Onsala med omnejd, bland annat i K-märkta byggnader. Äldre hus kräver material och metoder som passar husets ålder och ursprungliga konstruktion.",
+        "includes": [
+          "Besiktning och dokumentation av byggnaden",
+          "Planering i samråd med beställare och antikvarie",
+          "Reparation med traditionella material och metoder",
+          "Återskapande av detaljer",
+          "Slutkontroll"
+        ],
+        "priceFactors": [
+          "Byggnadens skick",
+          "Krav från antikvarisk bedömning",
+          "Tillgång till traditionella material",
+          "Detaljrikedom i arbetet"
+        ],
+        "good": [
+          "Gamla hus mår ofta bäst av diffusionsöppna material som släpper ut fukt."
+        ]
+      }
+    },
+    {
+      "title": "Huskontroll och kontrollansvarig",
+      "text": "Huskontroll vid köp och kontrollansvarig vid bygglovspliktiga projekt.",
+      "icon": "shield",
+      "details": {
+        "summary": "Sparrmans Bygger erbjuder huskontroll och kontrollansvarig i Kungsbacka och Onsala med omnejd. En kontrollansvarig säkerställer att ett byggprojekt följer bygglov och byggregler.",
+        "includes": [
+          "Genomgång av byggnaden eller projektet",
+          "Kontrollplan vid byggprojekt",
+          "Besök på plats under bygget",
+          "Dokumentation och slutintyg"
+        ],
+        "priceFactors": [
+          "Byggnadens eller projektets storlek",
+          "Antal besök",
+          "Krav från kommunen"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Altaner, bryggor och staket",
+      "text": "Uteplatser, altaner, bryggor och staket i trä.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Sparrmans Bygger bygger altaner, bryggor och staket i Kungsbacka och Onsala med omnejd. Utomhusträ utsätts för väder och fukt, så materialval och konstruktion avgör hur länge det håller.",
+        "includes": [
+          "Planering och måttagning",
+          "Markarbete och bärande konstruktion",
+          "Trädäck eller staket i valt material",
+          "Montering av räcken och trappor",
+          "Avslutande behandling"
+        ],
+        "priceFactors": [
+          "Storlek och form",
+          "Val av trä eller annat material",
+          "Markförhållanden",
+          "Behov av bygglov eller anmälan"
+        ]
+      }
+    }
+  ],
+  "usps": [
+    "Sedan 1986",
+    "Cellulosaisolering och miljöanpassat byggande",
+    "Särskild erfarenhet av gamla och K-märkta hus"
+  ],
+  "about": {
+    "heading": "Byggfirma i Kungsbacka och Onsala sedan 1986",
+    "text": [
+      "Företaget startades 1986 av Lennart Nätt och Bengt-Åke Sparrman. I dag är vi fem medarbetare med yrkesbevis inom bygg och målning, och även kunskap om smide.",
+      "Vi menar att allt byggande ska ses som en långsiktig investering, och har därför satsat särskilt på renovering av äldre och kulturhistoriskt värdefulla byggnader."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. typ av projekt, ort och när du vill att jobbet startar...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJnR8PmMjoT0YRYEpBf0q-1Rw",
+  "theme": "charcoal",
+  "assumed": [
+    "Texterna bygger på sparrmans.se – omformulerade, bekräfta",
+    "Upptagningsområde (Kungsbacka, Onsala, Vallda, Lerkil, Göteborg)",
+    "Telefon: sajten visar flera nummer (0707-221187, 0300-44 05 90, 0300-56 69 95) – vilket ska visas?",
+    "Ny hemsidas separata sidor för Projekt, Samarbetspartners och Frågor & svar kan tas med",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar en sökbeskrivning (meta description) på startsidan och strukturerad företagsinformation (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "byggfirma",
+  "updated": "2026-12-29",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  }
+}

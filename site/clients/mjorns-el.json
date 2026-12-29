@@ -1,0 +1,160 @@
+{
+  "slug": "mjorns-el",
+  "trade": "Elektriker",
+  "schemaType": "Electrician",
+  "name": "Mjörns Elektriska AB",
+  "tagline": "Elektriker i Floda och Lerum sedan 1995 – installation, elbilsladdare och solceller",
+  "intro": "Mjörns Elektriska jobbar med det mesta inom elinstallation: nyproduktion, renovering och service av butiker, fastigheter och kontor, samt solceller, batterier, elbilsladdare och smarta hem.",
+  "phone": "072-548 11 66",
+  "email": "info@mjornsel.se",
+  "founded": 1995,
+  "address": {
+    "street": "Frödings Allé 4",
+    "postcode": "443 31",
+    "city": "Lerum"
+  },
+  "serviceArea": [
+    "Lerum",
+    "Floda",
+    "Partille",
+    "Alingsås",
+    "Göteborg"
+  ],
+  "services": [
+    {
+      "title": "Elinstallation",
+      "text": "Elinstallation vid nyproduktion, renovering och service.",
+      "icon": "bolt",
+      "details": {
+        "summary": "Mjörns Elektriska utför elinstallationer vid nyproduktion, renovering och service i Lerum med omnejd, för butiker, fastigheter, kontor och bostäder. All elinstallation ska utföras av behörig elinstallatör och dokumenteras.",
+        "includes": [
+          "Planering och genomgång av behov",
+          "Installation av eldragning och uttag",
+          "Byte av elcentral vid behov",
+          "Felsökning och service",
+          "Kontroll och dokumentation"
+        ],
+        "priceFactors": [
+          "Arbetets omfattning",
+          "Befintliga installationers skick",
+          "Val av material",
+          "Åtkomst och typ av lokal"
+        ],
+        "good": [
+          "Gamla elanläggningar bör ses över vid renovering."
+        ]
+      }
+    },
+    {
+      "title": "Elbilsladdare",
+      "text": "Installation av laddstation för elbil hemma eller på företaget.",
+      "icon": "bolt",
+      "details": {
+        "summary": "Mjörns Elektriska installerar laddstationer för elbil i Lerum med omnejd, hemma eller på företaget. En laddbox belastar elsystemet under lång tid, så säkringar och kablage behöver bedömas innan installationen.",
+        "includes": [
+          "Genomgång av elanläggning och säkringar",
+          "Rådgivning om val av laddbox",
+          "Montering av laddbox",
+          "Kablage och säkring",
+          "Funktionskontroll och dokumentation"
+        ],
+        "priceFactors": [
+          "Avstånd mellan elcentral och laddplats",
+          "Elcentralens kapacitet",
+          "Val av laddbox",
+          "Behov av grävning eller ny kabel"
+        ],
+        "faq": [
+          {
+            "q": "Behöver jag en behörig elektriker för att installera en laddbox?",
+            "a": "Ja, en laddbox ska installeras av behörig elinstallatör."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Solceller och batterier",
+      "text": "Solceller på stora och små tak, med batterilösningar.",
+      "icon": "house",
+      "details": {
+        "summary": "Mjörns Elektriska installerar solceller på både stora och små tak i Lerum med omnejd, och erbjuder även batterilösningar. Ett batteri gör att man kan använda mer av sin egen solel när solen inte skiner.",
+        "includes": [
+          "Genomgång av takets förutsättningar",
+          "Dimensionering av anläggning",
+          "Montering av paneler och växelriktare",
+          "Elinstallation och anslutning",
+          "Driftsättning och genomgång"
+        ],
+        "priceFactors": [
+          "Takets storlek, lutning och väderstreck",
+          "Anläggningens storlek",
+          "Om batteri ingår",
+          "Befintlig elanläggning"
+        ],
+        "good": [
+          "Takets riktning och skuggning påverkar hur mycket el en anläggning ger."
+        ]
+      }
+    },
+    {
+      "title": "Smarta hem och teknik",
+      "text": "Smarta hem, nätverk och WiFi, kameraövervakning och kösystem.",
+      "icon": "shield",
+      "details": {
+        "summary": "Mjörns Elektriska installerar teknik i hem och lokaler i Lerum med omnejd, till exempel smarta hem, nätverk och WiFi, kameraövervakning och kösystem. Tekniken bygger på en stabil elinstallation och bra nätverk.",
+        "includes": [
+          "Genomgång av behov",
+          "Dragning av kablar och nätverk",
+          "Installation av utrustning",
+          "Konfiguration",
+          "Genomgång av användning"
+        ],
+        "priceFactors": [
+          "Antal enheter och utrymmen",
+          "Typ av utrustning",
+          "Befintlig kabeldragning",
+          "Behov av programmering"
+        ]
+      }
+    }
+  ],
+  "usps": [
+    "Sedan 1995",
+    "Tio service-elektriker",
+    "Solceller, batterier och elbilsladdare"
+  ],
+  "about": {
+    "heading": "Elektriker i Floda sedan 1995",
+    "text": [
+      "Mjörns Elektriska i Floda grundades 1995. Nuvarande ägare Albin Krol har arbetat i företaget sedan 2015 och är sedan 2019 ensam ägare.",
+      "I dag har vi tio service-elektriker och arbetar från kontoret i Floda utanför Göteborg. Vi installerar även solceller, elbilsladdare och batterilösningar."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. typ av elarbete, plats och när jobbet ska göras...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ7z0QlQ74T0YRXUi1yorRUN8",
+  "theme": "slate",
+  "assumed": [
+    "Texterna bygger på mjornsel.se – omformulerade, bekräfta",
+    "Upptagningsområde (Lerum, Floda, Partille, Alingsås, Göteborg) – sajten anger även arbeten i hela Sverige",
+    "Adress: Google anger Frödings Allé 4, Lerum, sajten nämner kontor i Floda – vilken ska visas?",
+    "Telefon: 0725-48 11 66 enligt sajten",
+    "Tjänsterna nätverk/kamera/kösystem hör delvis till systerföretaget M-E Koncept – bekräfta",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar en sökbeskrivning (meta description) på startsidan och strukturerad företagsinformation (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "elektriker",
+  "updated": "2026-12-29",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  }
+}

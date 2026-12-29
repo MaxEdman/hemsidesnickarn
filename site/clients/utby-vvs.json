@@ -1,0 +1,167 @@
+{
+  "slug": "utby-vvs",
+  "trade": "VVS",
+  "schemaType": "Plumber",
+  "name": "Utby VVS AB",
+  "tagline": "Rörläggare i Lerum med mångårig erfarenhet inom VVS",
+  "intro": "Utby VVS utför alla typer av VVS-installationer för företag, bostadsrättsföreningar och privatpersoner i Lerum, Göteborg med omnejd.",
+  "phone": "072-351 16 80",
+  "email": "info@utbyvvs.se",
+  "address": {
+    "street": "Skafsåsvägen 16",
+    "postcode": "443 31",
+    "city": "Lerum"
+  },
+  "serviceArea": [
+    "Lerum",
+    "Floda",
+    "Partille",
+    "Mölnlycke",
+    "Göteborg"
+  ],
+  "services": [
+    {
+      "title": "Service och reparationer",
+      "text": "Servicearbeten, blandarbyten, ventilbyten och inkoppling av vitvaror.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Utby VVS utför servicearbeten och reparationer på vatten och avlopp i Lerum med omnejd, till exempel byte av blandare och ventiler samt inkoppling av disk- och tvättmaskiner. Små läckor och dropp bör åtgärdas tidigt eftersom de kan ge fuktskador.",
+        "includes": [
+          "Felsökning av läckor och driftproblem",
+          "Byte av blandare och ventiler",
+          "Inkoppling av diskmaskin och tvättmaskin",
+          "Mindre reparationer av rör",
+          "Kontroll efter arbetet"
+        ],
+        "priceFactors": [
+          "Typ av arbete",
+          "Åtkomst till rören",
+          "Material och delar som behövs",
+          "Om akut utryckning krävs"
+        ],
+        "good": [
+          "Vet du var huvudkranen sitter kan du stänga av vattnet snabbt vid en läcka."
+        ],
+        "faq": [
+          {
+            "q": "Kan jag koppla in en diskmaskin själv?",
+            "a": "Det går ofta, men fel inkoppling kan ge läckage. Försäkringsbolag ställer ibland krav på att vattenanslutningar utförs av behörig installatör."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Värme och varmvatten",
+      "text": "Värmepumpar, varmvattenberedare, golvvärme, radiatorer och värmekonvertering.",
+      "icon": "drop",
+      "details": {
+        "summary": "Utby VVS installerar och byter värmepumpar, varmvattenberedare, golvvärme och radiatorer i Lerum med omnejd. Utby VVS utför även värmekonvertering och installation av värmeväxlare.",
+        "includes": [
+          "Genomgång av värmebehov och befintligt system",
+          "Installation av värmepump eller beredare",
+          "Montering av radiatorer och golvvärme",
+          "Värmekonvertering",
+          "Driftsättning och injustering"
+        ],
+        "priceFactors": [
+          "Husets storlek och värmebehov",
+          "Val av system och utrustning",
+          "Befintliga rör och installation",
+          "Arbetets omfattning"
+        ],
+        "good": [
+          "Ett gammalt system kan ofta förbättras genom injustering innan man byter ut hela anläggningen."
+        ],
+        "faq": [
+          {
+            "q": "Vad är värmekonvertering?",
+            "a": "Det innebär att man byter ut hur ett hus värms, till exempel från direktverkande el eller olja till ett vattenburet system med värmepump."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Avlopp och stambyten",
+      "text": "Avlopp, stambyten och provtryckning.",
+      "icon": "pipe",
+      "details": {
+        "summary": "Utby VVS utför avloppsarbeten och stambyten i Lerum med omnejd, för bostadsrättsföreningar, fastighetsägare och villaägare. Stambyte är ett omfattande arbete som kräver god planering, särskilt i flerbostadshus.",
+        "includes": [
+          "Besiktning av befintliga stammar",
+          "Planering av arbetet",
+          "Byte av stammar och avloppsledningar",
+          "Provtryckning",
+          "Återställning och slutkontroll"
+        ],
+        "priceFactors": [
+          "Byggnadens storlek och antal lägenheter",
+          "Stammarnas skick och åtkomst",
+          "Behov av följdarbeten",
+          "Tidplan"
+        ]
+      }
+    },
+    {
+      "title": "Badrumsrenovering och entreprenad",
+      "text": "Badrumsrenovering, nybyggnation, poolinstallation och entreprenadarbeten.",
+      "icon": "house",
+      "details": {
+        "summary": "Utby VVS hjälper till med badrumsrenovering, VVS i nybyggnation, poolinstallation och entreprenadarbeten i Lerum med omnejd. VVS-arbetet i ett badrum är en central del av renoveringen och behöver samordnas med övriga hantverkare.",
+        "includes": [
+          "Planering och samordning",
+          "Rivning av gamla rör och installationer",
+          "Nya rör för vatten och avlopp",
+          "Montering av sanitetsporslin och blandare",
+          "Provtryckning"
+        ],
+        "priceFactors": [
+          "Badrummets storlek",
+          "Antal installationer",
+          "Om golvvärme ingår",
+          "Behov av andra hantverkare"
+        ],
+        "good": [
+          "Läs gällande branschregler för våtrum innan du börjar planera ett nytt badrum."
+        ]
+      }
+    }
+  ],
+  "usps": [
+    "Mångårig erfarenhet inom VVS",
+    "För företag, bostadsrättsföreningar och privatpersoner",
+    "Verksamma i Lerum, Göteborg och omnejd"
+  ],
+  "about": {
+    "heading": "Rörläggare i Lerum",
+    "text": [
+      "Utby VVS består av Martin Karlsson, rörläggare med mångårig erfarenhet inom VVS. Firman är verksam i Göteborg med omnejd och utför alla typer av VVS-installationer.",
+      "Vi har bland annat arbetat i Floda, Lerum, Partille, Sävedalen, Mölnlycke, Landvetter, Kållered, Lindome, Särö, Mölndal, Kungsbacka och Göteborg."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. vad som behöver göras, var det finns och hur akut det är...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJjVNamQj4T0YRJtnIac-mag0",
+  "theme": "terracotta",
+  "assumed": [
+    "Texterna bygger på utbyvvs.se – omformulerade, bekräfta",
+    "Upptagningsområde (Lerum, Floda, Partille, Mölnlycke, Göteborg)",
+    "Grundår och certifieringar (t.ex. Säker Vatten) är okända – lägg till om de finns",
+    "Galleri med egna bilder kan läggas till",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar en sökbeskrivning (meta description) på startsidan och strukturerad företagsinformation (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "rörmokare",
+  "updated": "2026-12-29",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  }
+}

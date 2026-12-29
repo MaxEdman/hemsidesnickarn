@@ -1,0 +1,169 @@
+{
+  "slug": "tuve-maleri",
+  "trade": "Målare",
+  "schemaType": "HousePainter",
+  "name": "Tuve Måleri AB",
+  "tagline": "Målare i Göteborg med över 40 års erfarenhet och ISO-certifierat arbetssätt",
+  "intro": "Vi utför invändig och utvändig målning, tapetsering och våtrumsmålning åt kommuner, byggbolag, fastighetsbolag och företag i Göteborg med kranskommuner. I enstaka fall tar vi även uppdrag för privatpersoner.",
+  "phone": "070-592 31 77",
+  "email": "tuve-maleri@telia.com",
+  "founded": 1990,
+  "address": {
+    "street": "Hildedalsgatan 16",
+    "postcode": "417 05",
+    "city": "Göteborg"
+  },
+  "serviceArea": [
+    "Göteborg",
+    "Mölndal",
+    "Partille",
+    "Kungälv",
+    "Härryda"
+  ],
+  "services": [
+    {
+      "title": "Målning invändigt och utvändigt",
+      "text": "Målning av väggar, tak, fasader och snickerier för fastigheter och företag.",
+      "icon": "brush",
+      "details": {
+        "summary": "Tuve Måleri utför invändig och utvändig målning i Göteborg med omnejd, främst åt kommuner, byggbolag och fastighetsbolag. Ett bra målningsresultat avgörs till stor del av förarbetet: tvätt, spackling, slipning och rätt grundfärg.",
+        "includes": [
+          "Besiktning och planering av ytor",
+          "Skyddstäckning av golv, fönster och inredning",
+          "Tvätt, skrapning, spackling och slipning",
+          "Grundmålning och täckmålning",
+          "Städning och slutbesiktning"
+        ],
+        "priceFactors": [
+          "Ytans storlek och skick",
+          "Invändigt eller utvändigt arbete",
+          "Behov av ställning eller arbetsplattform",
+          "Vald färg och kvalitet på färgen"
+        ],
+        "good": [
+          "Utvändig målning görs bäst under torra perioder med måttlig temperatur.",
+          "Ytor med flagnande färg behöver oftast skrapas och grundas innan ny färg läggs på."
+        ],
+        "faq": [
+          {
+            "q": "När behöver en fasad målas om?",
+            "a": "En tumregel är att se över fasaden vart 8–15:e år, men det beror på material, väderstreck och tidigare behandling. Flagnande eller kritande färg är tecken på att det är dags."
+          }
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Tapetsering",
+      "text": "Tapetsering av väggar i bostäder, kontor och allmänna utrymmen.",
+      "icon": "wallpaper",
+      "details": {
+        "summary": "Tuve Måleri tapetserar väggar i Göteborg med omnejd, både i bostäder och i kontor och allmänna lokaler. Underlaget måste vara jämnt och rent för att tapeten ska sitta fint och hålla länge.",
+        "includes": [
+          "Genomgång av vägg och underlag",
+          "Spackling och slipning av ojämnheter",
+          "Grundning vid behov",
+          "Uppsättning av tapet med passning av mönster",
+          "Avtäckning och städning"
+        ],
+        "priceFactors": [
+          "Väggarnas yta och höjd",
+          "Tapetens typ och mönsterpassning",
+          "Underlagets skick",
+          "Om gammal tapet ska tas bort först"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Våtrumsmålning",
+      "text": "Målning av badrum och andra våtrum enligt branschens regler.",
+      "icon": "drop",
+      "details": {
+        "summary": "Tuve Måleri målar våtrum i Göteborg med omnejd och är certifierade inom våtrum enligt MVK. Våtrumsmålning ställer krav på rätt system och rätt hantering av underlaget så att ytan blir tålig mot fukt.",
+        "includes": [
+          "Kontroll av underlag och fuktbelastning",
+          "Rengöring och förbehandling",
+          "Grundning med system för våtrum",
+          "Målning i flera skikt",
+          "Dokumentation vid behov"
+        ],
+        "priceFactors": [
+          "Rummets yta",
+          "Underlagets skick",
+          "Om tidigare ytskikt ska avlägsnas",
+          "Krav på dokumentation från beställaren"
+        ],
+        "good": [
+          "Våtrum bör målas med färgsystem som är avsedda för fuktiga miljöer."
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Specialmåleri",
+      "text": "Epoximålning, microcement, marmorering, ådring och färgborttagning med infravärme.",
+      "icon": "roller",
+      "details": {
+        "summary": "Tuve Måleri utför specialmåleri i Göteborg med omnejd, till exempel epoximålning, microcement, marmorering, ådring och färgborttagning med infravärme. Det är arbeten som kräver särskild kunskap om material och teknik.",
+        "includes": [
+          "Rådgivning om val av teknik och material",
+          "Förberedelse av underlaget",
+          "Utförande med rätt verktyg och system",
+          "Skyddande ytbehandling",
+          "Slutkontroll"
+        ],
+        "priceFactors": [
+          "Vald teknik och material",
+          "Yta och komplexitet",
+          "Underlagets skick",
+          "Åtkomst och arbetsmiljö"
+        ],
+        "rot": false
+      }
+    }
+  ],
+  "usps": [
+    "Över 40 års erfarenhet",
+    "Cirka 20 medarbetare",
+    "ISO 9001, 14001 och 45001 sedan 2012"
+  ],
+  "about": {
+    "heading": "Målare i Göteborg sedan 1990",
+    "text": [
+      "Tuve Måleri startades 1990 av tre målare med olika bakgrund inom yrket, och drivs än i dag av grundarna. Vi har vuxit och är i dag cirka 20 medarbetare.",
+      "Vi arbetar främst i Göteborg och kranskommunerna, mest åt kommuner, byggbolag, företag och fastighetsbolag. Medarbetarna är utbildade i bland annat ställningsbyggnation, arbetsplattformar och heta arbeten."
+    ]
+  },
+  "rot": false,
+  "formHint": "T.ex. vad som ska målas, ungefärlig yta och när jobbet ska göras...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJAa1wJrf0T0YR_WGAKJ_VtDI",
+  "theme": "forest",
+  "certifications": [
+    "Certifierade enligt ISO 9001, ISO 14001 och ISO 45001 sedan 2012",
+    "Våtrumscertifierade enligt MVK"
+  ],
+  "assumed": [
+    "Texterna bygger på tuvemaleri.nu – omformulerade, bekräfta",
+    "Upptagningsområde (Göteborg, Mölndal, Partille, Kungälv, Härryda)",
+    "Tjänsterna är B2B-inriktade – ROT-avdrag visas därför inte",
+    "Våtrumscertifiering: sajten anger MVK – bekräfta exakt benämning",
+    "Bilder från referensobjekt kan läggas till",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar en sökbeskrivning (meta description) på startsidan och strukturerad företagsinformation (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "målare",
+  "updated": "2026-12-29",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  }
+}

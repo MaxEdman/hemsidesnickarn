@@ -1,0 +1,160 @@
+{
+  "slug": "swe-elit",
+  "trade": "Elektriker",
+  "schemaType": "Electrician",
+  "name": "SWE Elit EL & IT AB",
+  "tagline": "Elkonsult och elfirma i Stenungsund – projektering, installation och teknisk granskning",
+  "intro": "SWE Elit är ett konsultföretag inom elteknik med erfarenhet från entreprenader, industri och komplexa byggprojekt. Vi hjälper entreprenörer, byggföretag, fastighetsägare och privatkunder med el, från projektering till installation.",
+  "phone": "076-045 42 50",
+  "email": "swe-elit@sweelit.se",
+  "address": {
+    "street": "Säbyvägen 5",
+    "postcode": "471 93",
+    "city": "Kållekärr"
+  },
+  "serviceArea": [
+    "Stenungsund",
+    "Tjörn",
+    "Kungälv",
+    "Orust",
+    "Göteborg"
+  ],
+  "services": [
+    {
+      "title": "Elprojektering",
+      "text": "Projektering och projektstöd inom el för byggprojekt.",
+      "icon": "bolt",
+      "details": {
+        "summary": "SWE Elit EL & IT SWE Elit EL & IT AB hjälper byggprojekt i Stenungsund med omnejd med elprojektering och tekniskt projektstöd. God projektering tidigt i ett projekt minskar risken för ändringar och dyra överraskningar under byggtiden.",
+        "includes": [
+          "Genomgång av förutsättningar och förfrågningsunderlag",
+          "Detaljprojektering av elsystem",
+          "Projekteringsstöd till entreprenörer och byggherrar",
+          "Dokumentation av lösningar",
+          "Rådgivning i val av lösningar"
+        ],
+        "priceFactors": [
+          "Projektets storlek och komplexitet",
+          "Hur långt projekteringen har kommit",
+          "Hur mycket dokumentation som krävs",
+          "Tidplan"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Teknisk granskning och kontroll",
+      "text": "Granskning, kontroll och kvalitetssäkring av elarbeten.",
+      "icon": "shield",
+      "details": {
+        "summary": "SWE Elit EL & IT SWE Elit EL & IT AB utför teknisk granskning och kontroll av elarbeten i Stenungsund med omnejd. En oberoende granskning hjälper beställaren att säkerställa att installationen följer handlingar och regler.",
+        "includes": [
+          "Granskning av ritningar och handlingar",
+          "Kontroll av utförda installationer",
+          "Kvalitetssäkring och dokumentation",
+          "Rapportering av avvikelser",
+          "Rådgivning om åtgärder"
+        ],
+        "priceFactors": [
+          "Projektets omfattning",
+          "Antal kontrolltillfällen",
+          "Krav på dokumentation",
+          "Åtkomst till anläggningen"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Mängdning och kalkylering",
+      "text": "Mängdning, kalkyl och anbudsstöd vid upphandling.",
+      "icon": "wrench",
+      "details": {
+        "summary": "SWE Elit EL & IT SWE Elit EL & IT AB hjälper entreprenörer med mängdning, kalkylering och anbudsstöd inom el. Ett genomarbetat underlag gör det lättare att lämna ett anbud som håller hela vägen.",
+        "includes": [
+          "Mängdning från ritningar",
+          "Kalkylering av material och arbetstid",
+          "Rådgivning kring förfrågningsunderlag",
+          "Anbudsstöd vid upphandling"
+        ],
+        "priceFactors": [
+          "Underlagets omfattning och kvalitet",
+          "Antal handlingar som ska gås igenom",
+          "Tid till anbudsdag"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Elinstallation",
+      "text": "Installation av el, elcentraler, laddbox och data/fiber för hem och företag.",
+      "icon": "house",
+      "details": {
+        "summary": "SWE Elit EL & IT SWE Elit EL & IT AB utför elinstallationer för privatkunder och företag i Stenungsund med omnejd. Det kan gälla dragning av el inomhus och utomhus, byte av elcentral, laddning för elbil eller installation av data- och fiberkablar.",
+        "includes": [
+          "Dragning av el inomhus och utomhus",
+          "Byte av elcentral",
+          "Installation av billaddare",
+          "Kraft- och data/fiberkablar",
+          "Kontroll och dokumentation av installationen"
+        ],
+        "priceFactors": [
+          "Installationens omfattning",
+          "Elcentralens och befintlig anläggnings skick",
+          "Avstånd och dragning av kablar",
+          "Val av material och utrustning"
+        ],
+        "good": [
+          "Elinstallationer ska utföras av behörig elinstallatör."
+        ],
+        "faq": [
+          {
+            "q": "Behöver jag byta elcentral när jag installerar en laddbox?",
+            "a": "Inte alltid, men en laddbox drar mycket effekt över lång tid. En elinstallatör bedömer om befintlig central och huvudsäkring räcker."
+          }
+        ]
+      }
+    }
+  ],
+  "usps": [
+    "Över 20 års erfarenhet av elinstallation och tekniska projekt",
+    "Auktoriserad elfirma",
+    "Personlig kontakt genom hela projektet"
+  ],
+  "about": {
+    "heading": "Elkonsult och elfirma i Stenungsund",
+    "text": [
+      "SWE Elit kombinerar praktisk erfarenhet från entreprenader och industri med teknisk kompetens. Vi arbetar rådgivande, lyhört och med tydlig kommunikation.",
+      "Vi arbetar med plattformar som El-vis, Dalux, DIALux, EasyEL, BIM 360, Fieldwire och CADdirekt."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. typ av projekt eller installation, plats och när jobbet ska göras...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJmSKTyVl5RUYRbnghcKI2veM",
+  "theme": "navy",
+  "certifications": [
+    "Auktoriserad elfirma (enligt sajten)"
+  ],
+  "assumed": [
+    "Texterna bygger på sweelit.se – omformulerade, bekräfta",
+    "Upptagningsområde (Stenungsund, Tjörn, Kungälv, Orust, Göteborg)",
+    "Ort: Kållekärr (Stenungsunds kommun) enligt adress",
+    "Företagets inriktning är mest konsult/B2B – ROT gäller bara privata installationer",
+    "Auktorisation: sajten anger auktoriserad elfirma – bekräfta",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar en sökbeskrivning (meta description) på startsidan och strukturerad företagsinformation (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "elektriker",
+  "updated": "2026-12-29",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  }
+}
