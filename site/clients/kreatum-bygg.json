@@ -1,0 +1,165 @@
+{
+  "slug": "kreatum-bygg",
+  "trade": "Byggfirma",
+  "schemaType": "GeneralContractor",
+  "name": "Kreatum Bygg AB",
+  "tagline": "Bygg och snickeri i Kungsbacka",
+  "intro": "Kreatum Bygg och Snickeri är ett byggföretag i Kungsbacka som utför klassisk byggnadsverksamhet inom trä, stora som små jobb.",
+  "phone": "073-744 32 24",
+  "email": "info@kreatumbygg.se",
+  "address": {
+    "street": "Lundegrens gata 21A",
+    "postcode": "434 33",
+    "city": "Kungsbacka"
+  },
+  "serviceArea": [
+    "Kungsbacka",
+    "Göteborg",
+    "Mölndal"
+  ],
+  "services": [
+    {
+      "title": "Utvändig fasad",
+      "text": "Panel, fönsterbyten, ytterdörrar och tilläggsisolering.",
+      "icon": "house",
+      "details": {
+        "summary": "Kreatum Bygg utför fasadarbeten i Kungsbacka, till exempel panelbyte, fönsterbyten och ytterdörrsbyten. Vid fasadbyte kan det vara läge att samtidigt tilläggsisolera.",
+        "includes": [
+          "Panelbyte",
+          "Fönsterbyten",
+          "Ytterdörrsbyten",
+          "Tilläggsisolering",
+          "Avslut och målning vid behov"
+        ],
+        "priceFactors": [
+          "Fasadens storlek",
+          "Val av panel och material",
+          "Hur mycket som är skadat",
+          "Behov av ställning"
+        ],
+        "good": [
+          "Tilläggsisolering kan sänka värmekostnaderna – fråga om det när fasaden ändå ska åtgärdas."
+        ]
+      }
+    },
+    {
+      "title": "Altan och staket",
+      "text": "Uteplats och staket anpassade efter din idé.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Kreatum Bygg bygger altaner och staket i Kungsbacka utifrån kundens idé. En altan av trä håller längre med rätt grund och ventilation.",
+        "includes": [
+          "Planering och måttagning",
+          "Grund och stomme",
+          "Trall och räcken",
+          "Staket och grindar"
+        ],
+        "priceFactors": [
+          "Altanens storlek",
+          "Val av trä och material",
+          "Markförhållanden",
+          "Om bygglov krävs"
+        ]
+      }
+    },
+    {
+      "title": "Kök",
+      "text": "Köksrenovering från start till mål.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Kreatum Bygg hjälper till med köksrenovering i Kungsbacka hela vägen från start till mål. Kunden delar sina idéer och företaget bygger köket utifrån dem.",
+        "includes": [
+          "Planering",
+          "Rivning",
+          "Montering",
+          "Anpassningar i snickeri",
+          "Slutarbeten"
+        ],
+        "priceFactors": [
+          "Köksets storlek",
+          "Standard",
+          "Om el och VVS ska flyttas"
+        ]
+      }
+    },
+    {
+      "title": "Badrum",
+      "text": "Planering och förberedelse inför badrumsrenovering.",
+      "icon": "drop",
+      "details": {
+        "summary": "Kreatum Bygg hjälper till med planering och förberedelser inför badrumsrenovering i Kungsbacka. Företaget underlättar för övriga yrkesgrupper så att slutresultatet blir så bra som möjligt.",
+        "includes": [
+          "Planering",
+          "Rivning",
+          "Förberedande byggarbete",
+          "Samordning med övriga yrkesgrupper"
+        ],
+        "priceFactors": [
+          "Badrummets storlek",
+          "Skick på underlaget",
+          "Hur mycket som ska ändras"
+        ],
+        "good": [
+          "Våtrum har särskilda branschregler – kontrollera att alla hantverkare följer dem."
+        ]
+      }
+    },
+    {
+      "title": "Snickeri inne och ute",
+      "text": "Platsbyggda möbler, bokhyllor och utemöbler.",
+      "icon": "brush",
+      "details": {
+        "summary": "Kreatum Bygg tillverkar snickerier för både inomhus- och utomhusbruk i Kungsbacka, till exempel platsbyggda möbler, inbyggda bokhyllor och utemöbler. Skräddarsydda lösningar utnyttjar utrymmet bättre.",
+        "includes": [
+          "Måttagning",
+          "Tillverkning efter önskemål",
+          "Montering",
+          "Platsbyggda lösningar"
+        ],
+        "priceFactors": [
+          "Storlek och komplexitet",
+          "Material",
+          "Tillverkningstid"
+        ]
+      }
+    }
+  ],
+  "usps": [
+    "Klassisk byggnadsverksamhet inom trä",
+    "Personligt samarbete",
+    "ROT-avdrag hanteras av företaget"
+  ],
+  "about": {
+    "heading": "Byggföretag i Kungsbacka",
+    "text": [
+      "Kreatum Bygg och Snickeri är ett byggföretag i Kungsbacka med bred kompetens inom ombyggnation, renovering, tillbyggnad och finsnickeri.",
+      "De lägger vikt vid noggrannhet, kreativitet och ett personligt samarbete."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. vad som ska byggas, var och när...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJk48nQhPpT0YRQPLRr2TkqUU",
+  "theme": "terracotta",
+  "assumed": [
+    "Texterna bygger på kreatumbygg.se – omformulerade, bekräfta",
+    "Upptagningsområde (Göteborg, Mölndal)",
+    "Grundår och certifieringar är okända",
+    "Bilder från utförda arbeten kan läggas till",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar en sökbeskrivning (meta description) på startsidan och strukturerad företagsinformation (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "snickare",
+  "updated": "2026-12-30",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "slug": "lillys-bygg",
+  "trade": "Byggfirma",
+  "schemaType": "GeneralContractor",
+  "name": "Lillys Bygg Service AB",
+  "tagline": "Snickare och byggfirma i Göteborgsområdet",
+  "intro": "Lillys Bygg Service tar hand om kök, altaner, totalrenoveringar, nybyggen och snickeri för privatpersoner i Göteborg med omnejd.",
+  "phone": "079-074 49 50",
+  "email": "lillys.byggservice@gmail.com",
+  "address": {
+    "street": "Svarvstensvägen 45",
+    "postcode": "425 42",
+    "city": "Hisings Kärra"
+  },
+  "serviceArea": [
+    "Hisings Kärra",
+    "Göteborg",
+    "Kungälv",
+    "Partille"
+  ],
+  "services": [
+    {
+      "title": "Köksrenovering",
+      "text": "Planering, anpassning och montering av kök.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Lillys Bygg Service hjälper till med köksrenovering på Hisingen och i Göteborg med omnejd. I ett kök hänger mått, material och funktion tätt ihop, så en tydlig plan i början sparar tid.",
+        "includes": [
+          "Genomgång av mått, material och funktion",
+          "Anpassning och snickeri",
+          "Montering av skåp och bänkskivor",
+          "Finish och slutkontroll"
+        ],
+        "priceFactors": [
+          "Köksets storlek",
+          "Standard på skåp och vitvaror",
+          "Om el och VVS ska flyttas",
+          "Skick på väggar och golv"
+        ]
+      }
+    },
+    {
+      "title": "Altanbygge",
+      "text": "Uteplatser och altaner byggda för svenska väderförhållanden.",
+      "icon": "house",
+      "details": {
+        "summary": "Lillys Bygg Service bygger altaner och uteplatser i Göteborg med omnejd, anpassade efter svenskt väder. En altan behöver bra grund och ventilation under trallen för att hålla länge.",
+        "includes": [
+          "Planering och måttagning",
+          "Grundläggning och stomme",
+          "Trall och räcke",
+          "Trappa och avslut"
+        ],
+        "priceFactors": [
+          "Altanens storlek",
+          "Val av trall och material",
+          "Markförhållanden",
+          "Om bygglov eller anmälan krävs"
+        ],
+        "good": [
+          "Altaner över en viss höjd kan kräva bygglov – kontrollera med kommunen."
+        ]
+      }
+    },
+    {
+      "title": "Totalrenovering",
+      "text": "Samlad hjälp när flera delar av hemmet ska renoveras.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Lillys Bygg Service genomför totalrenoveringar i Göteborg med omnejd, där flera delar av hemmet renoveras i samma projekt. Ordning på tidplan och samordning är det som gör störst skillnad.",
+        "includes": [
+          "Genomgång av vision, budget och behov",
+          "Plan för arbetsgång och tider",
+          "Rivning och uppbyggnad",
+          "Samordning av hantverkare",
+          "Överlämning"
+        ],
+        "priceFactors": [
+          "Hur stor yta som berörs",
+          "Hur många rum och funktioner",
+          "Material och standard",
+          "Tidplan"
+        ]
+      }
+    },
+    {
+      "title": "Nybygge",
+      "text": "Struktur, rådgivning och hantverk från idé till färdigt resultat.",
+      "icon": "roof",
+      "details": {
+        "summary": "Lillys Bygg Service hjälper till vid nybyggen i Göteborg med omnejd, med råd och byggarbete från idé till färdigt resultat. Företaget kan även hjälpa till med ritningsunderlag och vägledning kring bygglov.",
+        "includes": [
+          "Genomgång av idé och budget",
+          "Ritningsunderlag",
+          "Vägledning kring bygglov",
+          "Byggarbete",
+          "Slutbesiktning"
+        ],
+        "priceFactors": [
+          "Byggnadens storlek",
+          "Tomt och grundförhållanden",
+          "Val av material",
+          "Tidplan"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Snickeri",
+      "text": "Anpassade lösningar för detaljer, förvaring och konstruktioner.",
+      "icon": "brush",
+      "details": {
+        "summary": "Lillys Bygg Service utför snickeri i Göteborg med omnejd, till exempel anpassad förvaring och mindre konstruktioner. Platsbyggd snickerivara kan utnyttja små utrymmen bättre än färdiga möbler.",
+        "includes": [
+          "Måttagning på plats",
+          "Tillverkning och anpassning",
+          "Montering",
+          "Finish"
+        ],
+        "priceFactors": [
+          "Storlek och komplexitet",
+          "Material",
+          "Tid för tillverkning"
+        ]
+      }
+    }
+  ],
+  "usps": [
+    "Svar på offertförfrågan vanligtvis inom 24 timmar",
+    "Ansvarsförsäkring",
+    "Hjälp med ritningsunderlag och bygglovsvägledning"
+  ],
+  "about": {
+    "heading": "Byggfirma på Hisingen",
+    "text": [
+      "Lillys Bygg Service AB är en byggfirma som hjälper privatpersoner med små och stora byggprojekt, med fokus på noggrannhet och tydlig kommunikation.",
+      "Du beskriver vision, budget och behov, så tar företaget fram nästa steg."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. vad som ska byggas, var och när...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJvy9MB1L1T0YRBRgRdBa9G_8",
+  "theme": "slate",
+  "assumed": [
+    "Texterna bygger på lillysbygg.se – omformulerade, bekräfta",
+    "Upptagningsområde (Göteborg, Kungälv, Partille)",
+    "Grundår och certifieringar är okända",
+    "Galleri med egna bilder kan läggas till",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar en sökbeskrivning (meta description) på startsidan och strukturerad företagsinformation (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "snickare",
+  "updated": "2026-12-30",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  }
+}

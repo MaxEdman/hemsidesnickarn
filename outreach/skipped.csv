@@ -127,3 +127,10 @@ date,company,domain,place_id,reason
 2026-12-28,Solverket alfa,solverket.se,,"AB status unverified"
 2026-12-29,Borås Murningsarbeten AB,bm-ab.se,ChIJcRTsW_8JUEYRXsO4u1Ai0DQ,"large company (14+ staff addresses on site) – not a fit"
 2026-12-29,Fjärås Bygg AB,fjarasbygg.se,ChIJt7cruIXoT0YRrAw49GmyRYc,"property management company (lokaluthyrning) – no honest hantverkare pitch"
+2026-12-30,Ale Betongborrning AB,alebetongborrning.se,ChIJuT-Oz8BfRUYRpgA_c2ZVUWQ,no honest pitch after re-check (meta description and schema present)
+2026-12-30,Rör & Sanitet i Kinna AB,rorsanitet.se,ChIJdTWUI4AQUEYRX6-nnMOfhvk,no honest pitch after re-check (meta description present)
+2026-12-30,Feiff Bygg Ab,feiffbygg.se,,site unreachable on re-check – cannot verify
+2026-12-30,Excellent El Installation i Göteborg AB,excellentel.com,ChIJAQAAQO3yT0YRK0rPjppUxIo,no honest pitch after re-check (subsites have meta description and schema)
+2026-12-30,Markus Måleri i Alingsås AB,markusmaleri.se,,no honest pitch after re-check (meta description present)
+2026-12-30,Protan Entreprenad AB Alingsås,protanentreprenad.se,,large company / meta description present
+2026-12-30,VVS Teknik i Borås AB,vvsteknik-boras.se,,no honest pitch after re-check (meta description present)

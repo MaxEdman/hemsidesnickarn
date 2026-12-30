@@ -1,0 +1,143 @@
+{
+  "slug": "nyberg-karlsons-el",
+  "trade": "Elektriker",
+  "schemaType": "Electrician",
+  "name": "Nyberg & Karlsons Elektriska AB",
+  "tagline": "Elinstallationer i Göteborgsområdet sedan 1910",
+  "intro": "Nyberg & Karlsons Elektriska utför elinstallationer i Göteborgsområdet, främst servicearbeten åt industri, fastighetsförvaltning och butiker.",
+  "phone": "031-80 13 50",
+  "email": "mail@nykael.se",
+  "address": {
+    "street": "Norra Ågatan 10",
+    "postcode": "416 64",
+    "city": "Göteborg"
+  },
+  "serviceArea": [
+    "Göteborg"
+  ],
+  "services": [
+    {
+      "title": "Servicearbeten",
+      "text": "Service och underhåll av elanläggningar.",
+      "icon": "bolt",
+      "details": {
+        "summary": "Nyberg & Karlsons Elektriska utför servicearbeten på elanläggningar i Göteborg, främst åt industri, fastighetsförvaltning och butiker. Regelbunden service minskar risken för driftstopp.",
+        "includes": [
+          "Felsökning",
+          "Reparationer",
+          "Byte av komponenter",
+          "Löpande service",
+          "Dokumentation"
+        ],
+        "priceFactors": [
+          "Anläggningens storlek och ålder",
+          "Åtkomst",
+          "Om felet är akut",
+          "Behov av delar"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Industri och fastigheter",
+      "text": "Elinstallationer åt industri och fastighetsförvaltare.",
+      "icon": "house",
+      "details": {
+        "summary": "Nyberg & Karlsons Elektriska arbetar med elinstallationer åt industri och fastighetsförvaltare i Göteborg. Företaget har en stor kundkrets inom dessa områden.",
+        "includes": [
+          "Installationer i lokaler",
+          "Underhåll åt fastighetsägare",
+          "Anpassningar vid hyresgästbyten",
+          "Belysning",
+          "Egenkontroll"
+        ],
+        "priceFactors": [
+          "Lokalernas storlek",
+          "Typ av verksamhet",
+          "Om arbetet sker under drift",
+          "Tidplan"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Butiker",
+      "text": "Elinstallationer och service i butikslokaler.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Nyberg & Karlsons Elektriska utför elinstallationer och service i butikslokaler i Göteborg. I butiker är det ofta viktigt att arbetet planeras så att verksamheten störs så lite som möjligt.",
+        "includes": [
+          "Belysning och uttag",
+          "Service och felsökning",
+          "Anpassning vid ombyggnad",
+          "Planering utanför öppettid vid behov"
+        ],
+        "priceFactors": [
+          "Lokalens storlek",
+          "Behov av arbete utanför öppettid",
+          "Material"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Nyproduktion och ombyggnad",
+      "text": "Elinstallationer vid nybyggnation och ombyggnad.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Nyberg & Karlsons Elektriska utför även en del elinstallationer vid nyproduktion och ombyggnader i Göteborg. Elplaneringen bör göras tidigt i ett byggprojekt.",
+        "includes": [
+          "Samråd om elplanering",
+          "Installation",
+          "Ombyggnad av befintlig anläggning",
+          "Egenkontroll och dokumentation"
+        ],
+        "priceFactors": [
+          "Projektets storlek",
+          "Tidplan",
+          "Installationens omfattning"
+        ],
+        "rot": false
+      }
+    }
+  ],
+  "usps": [
+    "Startat 1910",
+    "Kunder inom industri, fastighetsförvaltning och butiker",
+    "Verksamma i Göteborgsområdet"
+  ],
+  "about": {
+    "heading": "Elfirma i Göteborg sedan 1910",
+    "text": [
+      "Nyberg & Karlsons Elektriska AB startades 1910 och har sedan dess utfört elinstallationer i Göteborgsområdet.",
+      "Verksamheten består huvudsakligen av servicearbeten åt en stor kundkrets inom industri, fastighetsförvaltning och butiker, men också nyproduktion och ombyggnader."
+    ]
+  },
+  "rot": false,
+  "formHint": "T.ex. vad som behöver göras, var det finns och hur akut det är...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJOQEUGYD0T0YRjKgiEZZYxu8",
+  "theme": "charcoal",
+  "assumed": [
+    "Texterna bygger på nykael.se – omformulerade, bekräfta",
+    "Tjänsteindelningen är vår egen sammanfattning av verksamheten",
+    "Certifieringar är okända – lägg till om de finns",
+    "Bilder och referenser kan läggas till",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar en sökbeskrivning (meta description) på startsidan och strukturerad företagsinformation (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "elektriker",
+  "updated": "2026-12-30",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "founded": 1910
+}

@@ -1,0 +1,160 @@
+{
+  "slug": "bragner-bygg",
+  "trade": "Byggfirma",
+  "schemaType": "GeneralContractor",
+  "name": "Bragner Bygg AB",
+  "tagline": "Snickare och byggfirma i Kungälv, Stenungsund och på Tjörn",
+  "intro": "Bragner Bygg är ett familjeföretag av bröderna Henrik och Niklas Bragner som utför allt från små renoveringar till nybyggda hus i Kungälv med omnejd.",
+  "phone": "070-996 97 10",
+  "email": "bragnerbygg@gmail.com",
+  "address": {
+    "street": "Hedsvägen 9",
+    "postcode": "442 60",
+    "city": "Kode"
+  },
+  "serviceArea": [
+    "Kungälv",
+    "Kode",
+    "Stenungsund",
+    "Tjörn",
+    "Orust"
+  ],
+  "services": [
+    {
+      "title": "Snickeri och renovering",
+      "text": "Små och stora renoveringar, ombyggnad och tillbyggnad.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Bragner Bygg utför snickeri och renoveringar i Kungälv med omnejd, från mindre ändringar till större ombyggnader. Företaget grundades 2018 av en utbildad möbelsnickare.",
+        "includes": [
+          "Genomgång av önskemål på plats",
+          "Planering av arbetet",
+          "Snickeriarbeten och ombyggnad",
+          "Tillbyggnad vid behov",
+          "Städning och överlämning"
+        ],
+        "priceFactors": [
+          "Projektets storlek",
+          "Val av material",
+          "Hur mycket som behöver rivas eller förstärkas",
+          "Tidplan"
+        ],
+        "good": [
+          "Bygglov eller anmälan kan krävas vid tillbyggnad – fråga kommunen i god tid."
+        ]
+      }
+    },
+    {
+      "title": "Köksrenovering",
+      "text": "Köksbyten och anpassningar från planering till färdigt kök.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Bragner Bygg hjälper till med köksrenovering i Kungälv med omnejd. Köket är ett rum där planeringen och samordningen mellan olika hantverkare påverkar slutresultatet mycket.",
+        "includes": [
+          "Planering av layout och måttagning",
+          "Rivning av gammalt kök",
+          "Montering av skåp och bänkskivor",
+          "Anpassning av väggar och golv",
+          "Samordning med el och VVS"
+        ],
+        "priceFactors": [
+          "Köksets storlek",
+          "Standard på skåp och vitvaror",
+          "Om el och VVS ska flyttas",
+          "Skick på väggar och golv"
+        ],
+        "faq": [
+          {
+            "q": "Går det att få ROT-avdrag på köksrenovering?",
+            "a": "Ofta ja, för arbetskostnaden vid renovering av bostad som du äger. Bragner Bygg går igenom vad som gäller i ditt fall."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Takbyte",
+      "text": "Takbyte och uppfräschning av tak, carport och sarger.",
+      "icon": "roof",
+      "details": {
+        "summary": "Bragner Bygg utför takbyten i Kungälv med omnejd, både på bostadshus och på mindre byggnader som carportar. Ett takbyte är ett arbete som bör planeras efter väder och årstid.",
+        "includes": [
+          "Besiktning av befintligt tak",
+          "Rivning av gammal takbeläggning",
+          "Kontroll av underlag och takstolar",
+          "Läggning av ny takbeläggning",
+          "Plåtdetaljer och avslut"
+        ],
+        "priceFactors": [
+          "Takets storlek och form",
+          "Valt takmaterial",
+          "Skick på underlaget",
+          "Behov av ställning"
+        ],
+        "good": [
+          "Fukt eller ljusinsläpp på vinden kan vara tecken på att taket behöver ses över."
+        ]
+      }
+    },
+    {
+      "title": "Husbyggen och nybyggnation",
+      "text": "Samarbete med arkitekter och hustillverkare vid nybyggen.",
+      "icon": "house",
+      "details": {
+        "summary": "Bragner Bygg utför byggarbeten på nybyggda hus i Kungälv, Stenungsund, Tjörn och Orust i samarbete med arkitekter och hustillverkare. Hustillverkarens leverans och byggfirmans arbete behöver planeras tillsammans.",
+        "includes": [
+          "Samordning med arkitekt och hustillverkare",
+          "Husresning",
+          "Tak, fönster och fasad",
+          "Inredning av övervåning",
+          "Altaner och trall"
+        ],
+        "priceFactors": [
+          "Husets storlek och modell",
+          "Tomtens förutsättningar",
+          "Hur mycket hustillverkaren levererar",
+          "Tidplan"
+        ],
+        "rot": false
+      }
+    }
+  ],
+  "usps": [
+    "Familjeföretag sedan 2018",
+    "Utbildad möbelsnickare i företaget",
+    "Samarbete med arkitekter och hustillverkare"
+  ],
+  "about": {
+    "heading": "Byggfirma i Kode och Kungälv",
+    "text": [
+      "Bragner Bygg grundades 2018 av Henrik Bragner, möbelsnickare utbildad vid Tullängsskolan i Örebro. I dag drivs företaget av bröderna Henrik och Niklas Bragner.",
+      "De arbetar med både små renoveringar och nyproduktion, bland annat i Kungälv, Stenungsund, Tjörn, Orust och Hovås."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. vad som ska byggas eller renoveras, var och när...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ_3MNLTplRUYRWp3SbOHbP5o",
+  "theme": "forest",
+  "assumed": [
+    "Texterna bygger på bragnerbygg.se – omformulerade, bekräfta",
+    "Upptagningsområde",
+    "Certifieringar och försäkringar är okända – lägg till om de finns",
+    "Galleri med egna bilder kan läggas till",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar en sökbeskrivning (meta description) på startsidan och strukturerad företagsinformation (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "snickare",
+  "updated": "2026-12-30",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "founded": 2018
+}

@@ -1,0 +1,165 @@
+{
+  "slug": "mb-el",
+  "trade": "Elektriker",
+  "schemaType": "Electrician",
+  "name": "MB-EL Tele Data AB",
+  "tagline": "Elektriker i Frillesås och Kungsbacka sedan 2007",
+  "intro": "MB-EL Tele Data utför el-, tele- och datainstallationer för privatpersoner och företag i Kungsbacka kommun och längs västkusten.",
+  "phone": "070-712 41 40",
+  "email": "info@mb-el.se",
+  "address": {
+    "street": "Fornminnesvägen 10",
+    "postcode": "439 62",
+    "city": "Frillesås"
+  },
+  "serviceArea": [
+    "Frillesås",
+    "Kungsbacka",
+    "Varberg",
+    "Göteborg"
+  ],
+  "services": [
+    {
+      "title": "El och elinstallation",
+      "text": "Alla typer av elinstallationer för privat och företag.",
+      "icon": "bolt",
+      "details": {
+        "summary": "MB-EL Tele Data utför elinstallationer i Frillesås och Kungsbacka kommun, för både privatpersoner och företag. Elarbeten ska utföras av behörig elinstallatör för att vara säkra.",
+        "includes": [
+          "Nyinstallation och ombyggnad",
+          "Felsökning och service",
+          "Svagström och starkström",
+          "Gruppcentraler",
+          "Egenkontroll och dokumentation"
+        ],
+        "priceFactors": [
+          "Anläggningens storlek",
+          "Hur mycket befintlig installation som kan återanvändas",
+          "Åtkomst",
+          "Om jobbet är akut"
+        ],
+        "good": [
+          "Elarbeten får inte göras av vem som helst – anlita ett företag med behörighet."
+        ]
+      }
+    },
+    {
+      "title": "Laddstolpar",
+      "text": "Hjälp att välja och installera laddare för elbil.",
+      "icon": "bolt",
+      "details": {
+        "summary": "MB-EL Tele Data hjälper till att välja och installera laddstolpar för elbil i Kungsbacka kommun. Rätt laddare beror på bilen, elcentralen och hur den ska användas.",
+        "includes": [
+          "Genomgång av behov",
+          "Kontroll av elcentral och kapacitet",
+          "Installation av laddare",
+          "Driftsättning och instruktion"
+        ],
+        "priceFactors": [
+          "Typ av laddare",
+          "Avstånd till elcentralen",
+          "Behov av uppgradering av elanläggningen",
+          "Antal laddpunkter"
+        ]
+      }
+    },
+    {
+      "title": "Solkraft",
+      "text": "Helhetslösning med solpaneler, växelriktare och montering.",
+      "icon": "bolt",
+      "details": {
+        "summary": "MB-EL Tele Data erbjuder solkraftlösningar i Kungsbacka kommun med solpaneler, växelriktare, monteringssystem och kablar. Hur mycket el en anläggning ger beror på takets läge och lutning.",
+        "includes": [
+          "Genomgång av behov och tak",
+          "Solpaneler och växelriktare",
+          "Monteringssystem",
+          "Elinstallation och anslutning"
+        ],
+        "priceFactors": [
+          "Anläggningens storlek",
+          "Takets läge och typ",
+          "Elanslutning",
+          "Val av utrustning"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Nätverk och fiber",
+      "text": "Datakabel i alla typer av fastigheter, samt fiberdragning.",
+      "icon": "wrench",
+      "details": {
+        "summary": "MB-EL Tele Data drar datakabel i alla typer av fastigheter i Kungsbacka kommun. Fiberdragning och svetsning av fiber görs tillsammans med en partner.",
+        "includes": [
+          "Dragning av datakabel",
+          "Uttag och kontakter",
+          "Fiberdragning med partner",
+          "Test av anslutningen"
+        ],
+        "priceFactors": [
+          "Antal uttag",
+          "Kabelvägar i fastigheten",
+          "Typ av fastighet"
+        ]
+      }
+    },
+    {
+      "title": "Bygg och renovering",
+      "text": "Hjälp med renovering från start till färdigställt projekt.",
+      "icon": "hammer",
+      "details": {
+        "summary": "MB-EL Tele Data hjälper även till med renoveringar från start till färdigställt projekt i Kungsbacka kommun. Projekten planeras så att tidplanen hålls.",
+        "includes": [
+          "Planering av projektet",
+          "Samordning av arbetet",
+          "Utförande",
+          "Färdigställande"
+        ],
+        "priceFactors": [
+          "Projektets omfattning",
+          "Material",
+          "Tidplan"
+        ]
+      }
+    }
+  ],
+  "usps": [
+    "Verksamma sedan 2007",
+    "Sex anställda",
+    "Behörighet för el, tele och data"
+  ],
+  "about": {
+    "heading": "Elektriker i Frillesås",
+    "text": [
+      "MB-EL Tele Data AB startades våren 2007 och har haft en stabil kundbas sedan dess. I dag är de sex anställda.",
+      "Företaget är baserat i Kungsbacka kommun men täcker stora delar av västkusten."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. vad som behöver göras, var och hur akut det är...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJGwvQXVLZT0YRP3bIg4EPVOc",
+  "theme": "navy",
+  "assumed": [
+    "Texterna bygger på mb-el.se – omformulerade, bekräfta",
+    "Upptagningsområde (Varberg, Göteborg)",
+    "Certifieringar är okända – lägg till om de finns",
+    "Referenser och bilder kan läggas till",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar en sökbeskrivning (meta description) på startsidan och strukturerad företagsinformation (schema.org).",
+    "schema": false
+  },
+  "searchTerm": "elektriker",
+  "updated": "2026-12-30",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "founded": 2007
+}
