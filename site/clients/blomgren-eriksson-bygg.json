@@ -1,0 +1,190 @@
+{
+  "slug": "blomgren-eriksson-bygg",
+  "trade": "Byggfirma",
+  "schemaType": "GeneralContractor",
+  "name": "Blomgren & Eriksson Byggnads AB",
+  "tagline": "Totalentreprenad och ombyggnation i Kungsbacka sedan 1993",
+  "intro": "Vi är ett byggföretag som vänder sig till både företag, entreprenörer och privatpersoner och kan ta totalansvar för hela byggprocessen.",
+  "phone": "0300-131 88",
+  "email": "kontakta@bebygg.se",
+  "founded": 1993,
+  "address": {
+    "street": "Energigatan 4",
+    "postcode": "434 37",
+    "city": "Kungsbacka"
+  },
+  "serviceArea": [
+    "Kungsbacka",
+    "Göteborg",
+    "Mölndal",
+    "Varberg"
+  ],
+  "services": [
+    {
+      "title": "Totalentreprenad",
+      "text": "Totalansvar för hela byggprocessen.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Blomgren & Eriksson Byggnads tar totalansvar för byggprojekt åt privata och kommersiella fastighetsägare i Kungsbacka med omnejd. Vid totalentreprenad har kunden en enda part att vända sig till.",
+        "includes": [
+          "Planering och tidplan",
+          "Upphandling av underleverantörer",
+          "Byggledning",
+          "Kvalitetskontroll",
+          "Slutbesiktning"
+        ],
+        "priceFactors": [
+          "Projektets omfattning",
+          "Tillstånd och bygglov",
+          "Material och standard",
+          "Tidplan"
+        ],
+        "good": [
+          "Bygglov kan behövas vid större ändringar."
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Ombyggnation och tillbyggnation",
+      "text": "Om- och tillbyggnader av villor och fastigheter.",
+      "icon": "house",
+      "details": {
+        "summary": "Blomgren & Eriksson Byggnads utför om- och tillbyggnader av villor och fastigheter i Kungsbacka med omnejd. Tidig planering minskar risken för överraskningar under bygget.",
+        "includes": [
+          "Genomgång och planering",
+          "Rivning",
+          "Stomme och grundarbeten",
+          "Invändigt och utvändigt",
+          "Samordning av installationer"
+        ],
+        "priceFactors": [
+          "Storlek på tillbyggnaden",
+          "Grundläggning",
+          "Standard på ytskikt",
+          "Tillstånd"
+        ]
+      }
+    },
+    {
+      "title": "Badrumsrenovering",
+      "text": "Renovering av badrum.",
+      "icon": "drop",
+      "details": {
+        "summary": "Blomgren & Eriksson Byggnads renoverar badrum i Kungsbacka med omnejd. Ett badrum måste ha ett korrekt tätskikt för att undvika fuktskador.",
+        "includes": [
+          "Rivning",
+          "Tätskikt",
+          "Kakel och klinker",
+          "Samordning av el och rör",
+          "Slutbesiktning"
+        ],
+        "priceFactors": [
+          "Badrummets storlek",
+          "Skick på underlag",
+          "Val av material",
+          "Behov av ny golvbrunn"
+        ],
+        "good": [
+          "Våtrum bör utföras av företag med kunskap om branschreglerna."
+        ]
+      }
+    },
+    {
+      "title": "Lokal- och kontorsanpassning",
+      "text": "Anpassning av lokaler efter verksamhetens behov.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Blomgren & Eriksson Byggnads anpassar lokaler och kontor i Kungsbacka med omnejd efter verksamhetens behov. En väl planerad ombyggnad kan göras med minimal störning.",
+        "includes": [
+          "Behovsanalys",
+          "Ny planlösning",
+          "Väggar, tak och golv",
+          "Anpassning av installationer"
+        ],
+        "priceFactors": [
+          "Lokalens yta",
+          "Antal rum",
+          "Krav på ljud och brand"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Reparationer och fastighetsservice",
+      "text": "Underhåll och service för fastigheter.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Blomgren & Eriksson Byggnads utför reparationer, underhåll och fastighetsservice åt fastighetsägare i Kungsbacka med omnejd. Regelbundet underhåll är oftast billigare än akuta reparationer.",
+        "includes": [
+          "Felsökning och besiktning",
+          "Reparation av skador",
+          "Löpande underhåll",
+          "Serviceavtal"
+        ],
+        "priceFactors": [
+          "Typ av skada",
+          "Fastighetens storlek",
+          "Avtal eller enstaka uppdrag"
+        ]
+      }
+    },
+    {
+      "title": "Bullerdämpning",
+      "text": "Bullerdämpande åtgärder på bostäder nära flygplatser.",
+      "icon": "shield",
+      "details": {
+        "summary": "Blomgren & Eriksson Byggnads utför bullerdämpning på bostäder, bland annat i områden kring flygplatser, i Kungsbacka med omnejd. Åtgärderna riktas mot fönster, dörrar och ventilation.",
+        "includes": [
+          "Bedömning av bullernivå",
+          "Fönster och dörrar",
+          "Åtgärder i ventilation",
+          "Slutkontroll"
+        ],
+        "priceFactors": [
+          "Antal fönster och dörrar",
+          "Husets konstruktion",
+          "Krav från ev. bidrag"
+        ],
+        "rot": false
+      }
+    }
+  ],
+  "usps": [
+    "Sedan 1993",
+    "Totalansvar för hela bygget",
+    "ID06- och FR2000-certifierade"
+  ],
+  "about": {
+    "heading": "Byggfirma i Kungsbacka sedan 1993",
+    "text": [
+      "Blomgren & Eriksson Byggnads startades 1993 av Anders Blomgren och Ulf Eriksson.",
+      "Företaget vänder sig till både företag, entreprenörer och privatpersoner och anlitar noga utvalda underleverantörer."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. typ av projekt, plats och önskad tidsplan...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJYX_yVMToT0YRlHv3FMdEClU",
+  "theme": "slate",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "assumed": [
+    "Texterna bygger på bebygg.se – omformulerade, bekräfta",
+    "Upptagningsområde (Kungsbacka, Göteborg, Mölndal, Varberg)",
+    "Antal anställda anges som 18 respektive 20 på sajten – vilket stämmer?",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning och strukturerad företagsinformation, så Google och AI-tjänster får svårare att förstå vad ni gör.",
+    "schema": false
+  },
+  "searchTerm": "byggfirma",
+  "updated": "2026-12-31"
+}

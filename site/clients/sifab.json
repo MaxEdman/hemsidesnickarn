@@ -1,0 +1,131 @@
+{
+  "slug": "sifab",
+  "trade": "Markentreprenör",
+  "schemaType": "GeneralContractor",
+  "name": "Stenungsunds Industri- och Fastighetsservice AB",
+  "tagline": "Mark och anläggning, svets och smide samt rivning och sanering",
+  "intro": "Vi hjälper dig med delar av eller hela projektet – från markarbeten och smide till rivning och sanering, med egen verkstad och maskinpark.",
+  "phone": "0303-838 09",
+  "email": "info@sifab.nu",
+  "address": {
+    "street": "Brålandsvägen 15A",
+    "postcode": "444 60",
+    "city": "Stora Höga"
+  },
+  "serviceArea": [
+    "Stenungsund",
+    "Kungälv",
+    "Tjörn",
+    "Orust"
+  ],
+  "services": [
+    {
+      "title": "Mark och anläggning",
+      "text": "Allt från trädgårdsarbeten till större anläggningsarbeten.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Stenungsunds Industri- och Fastighetsservice utför mark- och anläggningsarbeten i Stenungsund med omnejd, från mindre trädgårdsarbeten till större anläggningsprojekt. Rätt dränering och markuppbyggnad påverkar hur länge en yta håller.",
+        "includes": [
+          "Schaktning",
+          "Dränering",
+          "Markförberedelse",
+          "Fyllning och packning",
+          "Återställning"
+        ],
+        "priceFactors": [
+          "Ytans storlek",
+          "Markförhållanden",
+          "Behov av bortforsling",
+          "Maskintid"
+        ],
+        "good": [
+          "Kontrollera ledningar i marken innan grävning påbörjas."
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Svets och smide",
+      "text": "Från skiss till färdig produkt.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Stenungsunds Industri- och Fastighetsservice tillverkar och reparerar stålkonstruktioner som staket och räcken i egen verkstad i Stenungsund med omnejd. Egen verkstad gör att arbetet kan göras från skiss till montering.",
+        "includes": [
+          "Skiss och mått",
+          "Tillverkning i verkstad",
+          "Ytbehandling",
+          "Montering på plats"
+        ],
+        "priceFactors": [
+          "Konstruktionens storlek",
+          "Material",
+          "Ytbehandling",
+          "Montering"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Rivning och sanering",
+      "text": "Hela processen från rivningslov till deponi.",
+      "icon": "shield",
+      "details": {
+        "summary": "Stenungsunds Industri- och Fastighetsservice utför rivning och sanering i Stenungsund med omnejd, från ansökan om rivningslov till deponi av rivningsavfallet. Farligt avfall som asbest och förorenad jord kräver särskild hantering.",
+        "includes": [
+          "Ansökan om rivningslov",
+          "Rivning",
+          "Sanering",
+          "Sortering av avfall",
+          "Transport till deponi"
+        ],
+        "priceFactors": [
+          "Byggnadens storlek",
+          "Förekomst av farligt avfall",
+          "Tillgänglighet",
+          "Avfallsmängd"
+        ],
+        "good": [
+          "Vissa rivningar kräver lov eller anmälan till kommunen."
+        ],
+        "rot": false
+      }
+    }
+  ],
+  "usps": [
+    "Egen verkstad och maskinpark",
+    "Hela processen under ett tak",
+    "Lokalt i Stenungsund"
+  ],
+  "about": {
+    "heading": "Entreprenör i Stenungsund",
+    "text": [
+      "Stenungsunds Industri- och Fastighetsservice AB samlar markarbeten, smide och rivning under ett tak.",
+      "Företaget har erfarenhet av att hantera avfall, även sådant som klassas som farligt avfall."
+    ]
+  },
+  "rot": false,
+  "formHint": "T.ex. typ av projekt, plats och när det ska utföras...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJW-v865pvRUYR5zHfi7XUiHQ",
+  "theme": "terracotta",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "assumed": [
+    "Texterna bygger på sifab.nu – omformulerade, bekräfta",
+    "Upptagningsområde (Stenungsund, Kungälv, Tjörn, Orust)",
+    "Ska bolaget kallas Sifab eller hela namnet?",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt har en generisk sidtitel (\"Ännu en WordPress-webbplats\") och saknar sökbeskrivning och strukturerad företagsinformation.",
+    "schema": false
+  },
+  "searchTerm": "markentreprenör",
+  "updated": "2026-12-31"
+}

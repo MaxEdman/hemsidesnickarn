@@ -1,0 +1,151 @@
+{
+  "slug": "elfdahls-snickeri",
+  "trade": "Snickare",
+  "schemaType": "GeneralContractor",
+  "name": "Elfdahls Snickeri AB",
+  "tagline": "Möbler, kök och inredning från vår verkstad i Kungälv",
+  "intro": "Elfdahls är ett mångsidigt snickeri som tillverkar inredning och möbler, tio minuter från Göteborg – från ritning och tillverkning till leverans och montering.",
+  "phone": "070-992 93 98",
+  "email": "urban@elfdahl.se",
+  "founded": 2006,
+  "address": {
+    "street": "Svarvaregatan 23",
+    "postcode": "442 34",
+    "city": "Kungälv"
+  },
+  "serviceArea": [
+    "Kungälv",
+    "Göteborg",
+    "Ale",
+    "Stenungsund"
+  ],
+  "services": [
+    {
+      "title": "Möbler och hyllor",
+      "text": "Platsbyggda möbler för privatpersoner och samarbetspartners.",
+      "icon": "hammer",
+      "details": {
+        "summary": "Elfdahls Snickeri tillverkar platsbyggda möbler och hyllor i Kungälv med omnejd, på uppdrag av samarbetspartners och direkt åt kunder. Platsbyggt gör att varje centimeter utnyttjas.",
+        "includes": [
+          "Mätning på plats",
+          "Ritning",
+          "Tillverkning i verkstad",
+          "Leverans",
+          "Montering"
+        ],
+        "priceFactors": [
+          "Mått och material",
+          "Antal detaljer",
+          "Ytbehandling",
+          "Monteringens svårighet"
+        ],
+        "good": [
+          "Platsbyggt passar särskilt bra i rum med snedtak eller nischer."
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Butiks- och kontorsinredning",
+      "text": "Totala inredningslösningar för allmänna utrymmen.",
+      "icon": "house",
+      "details": {
+        "summary": "Elfdahls Snickeri tillverkar och monterar butiks- och kontorsinredning i Kungälv med omnejd. En genomtänkt inredning skapar bättre arbetsflöde och ett tydligare intryck.",
+        "includes": [
+          "Behovsgenomgång",
+          "Ritning och 3D-underlag",
+          "Tillverkning",
+          "Leverans och montering",
+          "Samordning med övriga entreprenörer"
+        ],
+        "priceFactors": [
+          "Lokalens storlek",
+          "Material och ytskikt",
+          "Antal enheter",
+          "Tidplan"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Kök och garderober",
+      "text": "Flexibel köks- och garderobsserie.",
+      "icon": "tile",
+      "details": {
+        "summary": "Elfdahls Snickeri erbjuder kök och garderober i Kungälv med omnejd, anpassade i utseende och storlek. En väl planerad garderob ger mer förvaring på samma yta.",
+        "includes": [
+          "Planering efter rummet",
+          "Val av stommar, luckor och beslag",
+          "Leverans",
+          "Montering"
+        ],
+        "priceFactors": [
+          "Rummets mått",
+          "Luckor och beslag",
+          "Inredning i garderoben",
+          "Behov av anpassningar"
+        ],
+        "good": [
+          "Mät upp rummet och notera eluttag och rör innan planeringen."
+        ]
+      }
+    },
+    {
+      "title": "3D-ritningar",
+      "text": "Ritningar och underlag i 3D.",
+      "icon": "wallpaper",
+      "details": {
+        "summary": "Elfdahls Snickeri tar fram ritningar och underlag i 3D för inredningsprojekt i Kungälv med omnejd. Med 3D går det att se resultatet innan något tillverkas.",
+        "includes": [
+          "Ritning efter era önskemål",
+          "3D-visning",
+          "Underlag för tillverkning",
+          "Justering av förslag"
+        ],
+        "priceFactors": [
+          "Projektets storlek",
+          "Antal förslag",
+          "Detaljnivå"
+        ],
+        "rot": false
+      }
+    }
+  ],
+  "usps": [
+    "Sedan 2006",
+    "Tio minuter från Göteborg",
+    "Ritning, tillverkning och montering"
+  ],
+  "about": {
+    "heading": "Snickeri i Kungälv sedan 2006",
+    "text": [
+      "Elfdahls har sedan 2006 tillverkat inredning och möbler i egen verkstad i Kungälv.",
+      "Teamet har arbetat med allt från platsbyggda möbler åt privatpersoner till större butiks- och kontorsprojekt."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. vad ni vill ha tillverkat, mått och önskad leveranstid...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ9_ifGK5gRUYRwGG8goviP1Q",
+  "theme": "forest",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "assumed": [
+    "Texterna bygger på elfdahl.se – omformulerade, bekräfta",
+    "Upptagningsområde (Kungälv, Göteborg, Ale, Stenungsund)",
+    "Vilket telefonnummer och vilken e-post ska visas?",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning och strukturerad företagsinformation, så Google och AI-tjänster får svårare att förstå vad ni gör.",
+    "schema": false
+  },
+  "searchTerm": "snickare",
+  "updated": "2026-12-31"
+}

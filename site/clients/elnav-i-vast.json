@@ -1,0 +1,188 @@
+{
+  "slug": "elnav-i-vast",
+  "trade": "Elektriker",
+  "schemaType": "Electrician",
+  "name": "Elnav i Väst AB",
+  "tagline": "Elinstallationer i Kungälv – för både privatpersoner och företag",
+  "intro": "Vi utför el-, nätverks- och styrinstallationer åt privatpersoner och företag, från nyinstallation och ombyggnad till reparation och underhåll.",
+  "phone": "0709-98 35 79",
+  "email": "daniel.schader@elnav.se",
+  "address": {
+    "street": "Dumpergatan 12",
+    "postcode": "442 40",
+    "city": "Kungälv"
+  },
+  "serviceArea": [
+    "Kungälv",
+    "Ale",
+    "Kungsbacka",
+    "Göteborg"
+  ],
+  "services": [
+    {
+      "title": "Allmänna elinstallationer",
+      "text": "Nyinstallation, ombyggnad och service för hem och företag.",
+      "icon": "bolt",
+      "details": {
+        "summary": "Elnav i Väst utför nyinstallation, ombyggnad och service av elinstallationer åt privatpersoner och företag i Kungälv med omnejd. Elarbeten får bara utföras av elinstallatörer med behörighet.",
+        "includes": [
+          "Felsökning och reparation",
+          "Nyinstallation i villor och lokaler",
+          "Byte av elcentral",
+          "Ombyggnad vid renovering",
+          "Dokumentation och egenkontroll"
+        ],
+        "priceFactors": [
+          "Byggnadens storlek och ålder",
+          "Om ledningar måste dras om",
+          "Elcentralens skick",
+          "Åtkomst och väggmaterial"
+        ],
+        "good": [
+          "Gamla anläggningar kan sakna jordfelsbrytare – be en elinstallatör kontrollera."
+        ]
+      }
+    },
+    {
+      "title": "Belysning",
+      "text": "Smarta styrsystem och energisnål belysning.",
+      "icon": "bolt",
+      "details": {
+        "summary": "Elnav i Väst installerar belysning och styrsystem i Kungälv med omnejd. Ny LED-belysning och styrning efter behov kan sänka energiförbrukningen.",
+        "includes": [
+          "Genomgång av nuvarande belysning",
+          "LED-armaturer",
+          "Närvaro- och dagsljusstyrning",
+          "Dimring och scenstyrning"
+        ],
+        "priceFactors": [
+          "Antal armaturer",
+          "Typ av styrning",
+          "Takhöjd och åtkomst"
+        ],
+        "good": [
+          "LED drar betydligt mindre ström än äldre ljuskällor."
+        ]
+      }
+    },
+    {
+      "title": "Styr- och reglerteknik",
+      "text": "Reglering av värme, kyla och ventilation.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Elnav i Väst installerar och servar styr- och reglerutrustning för värme, kyla och ventilation i Kungälv med omnejd. Bra reglering ger jämnare inomhusklimat och lägre energiförbrukning.",
+        "includes": [
+          "Nyinstallation av styrsystem",
+          "Service av befintliga anläggningar",
+          "Inkoppling mot givare och ställdon",
+          "Funktionstest"
+        ],
+        "priceFactors": [
+          "Anläggningens storlek",
+          "Antal givare och ställdon",
+          "Befintlig utrustning"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Apparatskåp",
+      "text": "Apparatskåp och scheman anpassade efter behov.",
+      "icon": "shield",
+      "details": {
+        "summary": "Elnav i Väst levererar apparatskåp med tillhörande scheman till kunder i Kungälv med omnejd. Ett apparatskåp samlar styrning och säkringar för en anläggning på ett ställe.",
+        "includes": [
+          "Kopplingsscheman",
+          "Tillverkning av skåp",
+          "Ombyggnad på plats",
+          "Dokumentation"
+        ],
+        "priceFactors": [
+          "Skåpets storlek",
+          "Antal funktioner",
+          "Om befintligt skåp kan byggas om"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Nätverksinstallationer",
+      "text": "Interna datanät för fastigheter och kontor.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Elnav i Väst installerar interna datanät i fastigheter och kontor i Kungälv med omnejd. Ett fast nätverk ger stabilare uppkoppling än enbart wifi.",
+        "includes": [
+          "Kabeldragning",
+          "Datauttag",
+          "Nätverksskåp",
+          "Mätning och dokumentation"
+        ],
+        "priceFactors": [
+          "Antal uttag",
+          "Kabelvägar",
+          "Typ av kabel"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Billaddare",
+      "text": "Laddboxar hemma och på arbetsplatsen.",
+      "icon": "bolt",
+      "details": {
+        "summary": "Elnav i Väst installerar laddboxar för elbil i hem och på arbetsplatser i Kungälv med omnejd. Laddbox ger säkrare och snabbare laddning än vanligt vägguttag.",
+        "includes": [
+          "Kontroll av elcentralens kapacitet",
+          "Montering av laddbox",
+          "Dragning av kabel",
+          "Igångsättning och instruktion"
+        ],
+        "priceFactors": [
+          "Avstånd mellan elcentral och laddplats",
+          "Elcentralens kapacitet",
+          "Laddboxens effekt"
+        ],
+        "good": [
+          "Boendeföreningar behöver ofta godkänna installation."
+        ]
+      }
+    }
+  ],
+  "usps": [
+    "Elinstallationer för både privat och företag",
+    "Lokalt i Kungälv",
+    "Styr- och apparatskåp i egen regi"
+  ],
+  "about": {
+    "heading": "Elektriker i Kungälv",
+    "text": [
+      "Elnav i Väst AB utför el-, nätverks- och styrinstallationer åt både privatpersoner och företag i Kungälv med omnejd.",
+      "Företaget har kunden i fokus och arbetar med kvalitets- och miljöledning."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. vad som ska göras, var och när...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJZd7EQWxhRUYRALMB8uDsUgo",
+  "theme": "charcoal",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "assumed": [
+    "Texterna bygger på elnav.se – omformulerade, bekräfta",
+    "Upptagningsområde (Kungälv, Ale, Kungsbacka, Göteborg)",
+    "Bara en kontaktadress (VD) visas – finns en gemensam adress?",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning och strukturerad företagsinformation, så Google och AI-tjänster får svårare att förstå vad ni gör.",
+    "schema": false
+  },
+  "searchTerm": "elektriker",
+  "updated": "2026-12-31"
+}

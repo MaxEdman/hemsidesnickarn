@@ -1,0 +1,181 @@
+{
+  "slug": "eltjanst-svanesund",
+  "trade": "Elektriker",
+  "schemaType": "Electrician",
+  "name": "Eltjänst i Svanesund AB",
+  "tagline": "Elinstallationer i Stenungsund, på Tjörn och Orust",
+  "intro": "Vi är en grupp erfarna elektriker med över 35 års erfarenhet av elinstallationer för privatpersoner och industri.",
+  "phone": "0705-440455",
+  "email": "johan.olin@el-tjanst.com",
+  "address": {
+    "street": "Gärdesvägen 9B",
+    "postcode": "444 31",
+    "city": "Stenungsund"
+  },
+  "serviceArea": [
+    "Stenungsund",
+    "Tjörn",
+    "Orust"
+  ],
+  "services": [
+    {
+      "title": "Elinstallationer i hus och hem",
+      "text": "Från små felsökningar till nybyggnation.",
+      "icon": "bolt",
+      "details": {
+        "summary": "Eltjänst i Svanesund utför elinstallationer i hus och sommarstugor i Stenungsund, på Tjörn och Orust, från felsökning till nybyggnation. Elarbeten ska utföras av behöriga elinstallatörer.",
+        "includes": [
+          "Felsökning",
+          "Nyinstallation",
+          "Byte av elcentral",
+          "Inkoppling av maskiner",
+          "Egenkontroll"
+        ],
+        "priceFactors": [
+          "Husets storlek",
+          "Skick på befintlig el",
+          "Nya ledningar",
+          "Åtkomst"
+        ],
+        "good": [
+          "Sommarstugor kan ha äldre installationer som behöver ses över."
+        ]
+      }
+    },
+    {
+      "title": "Laddpunkter",
+      "text": "Laddbox hemma eller på företaget.",
+      "icon": "bolt",
+      "details": {
+        "summary": "Eltjänst i Svanesund installerar laddboxar för elbil hemma och på företag i Stenungsund, på Tjörn och Orust. Elcentralens kapacitet avgör vilken laddeffekt som går att få.",
+        "includes": [
+          "Kontroll av elcentralen",
+          "Montering av laddbox",
+          "Kabeldragning",
+          "Igångsättning"
+        ],
+        "priceFactors": [
+          "Avstånd till elcentralen",
+          "Laddboxens effekt",
+          "Behov av elcentralsbyte"
+        ]
+      }
+    },
+    {
+      "title": "Modernisering",
+      "text": "Ny elcentral och uppjordning.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Eltjänst i Svanesund moderniserar elanläggningar i Stenungsund, på Tjörn och Orust med bland annat ny elcentral och uppjordning. En äldre anläggning bör uppdateras för att klara dagens behov.",
+        "includes": [
+          "Besiktning av anläggningen",
+          "Ny elcentral",
+          "Uppjordning",
+          "Jordfelsbrytare"
+        ],
+        "priceFactors": [
+          "Byggnadens ålder",
+          "Antal grupper",
+          "Behov av nya ledningar"
+        ]
+      }
+    },
+    {
+      "title": "Nätverk",
+      "text": "Kopparnät och fibernät för hem och industri.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Eltjänst i Svanesund installerar nätverk av koppar och fiber i hem och industri i Stenungsund, på Tjörn och Orust. Ett fast nät ger stabilare uppkoppling.",
+        "includes": [
+          "Dragning av kabel",
+          "Datauttag",
+          "Nätverksskåp",
+          "Dokumentation"
+        ],
+        "priceFactors": [
+          "Antal uttag",
+          "Kabeltyp",
+          "Avstånd"
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Värmegolv",
+      "text": "Värmegolv med garanti.",
+      "icon": "drop",
+      "details": {
+        "summary": "Eltjänst i Svanesund levererar värmegolv i Stenungsund, på Tjörn och Orust. Värmegolv ger jämn värme och kan kompletteras med termostat.",
+        "includes": [
+          "Planering av yta",
+          "Montering",
+          "Inkoppling och termostat",
+          "Test"
+        ],
+        "priceFactors": [
+          "Ytans storlek",
+          "Golvtyp",
+          "Termostat och styrning"
+        ]
+      }
+    },
+    {
+      "title": "Smarta hem",
+      "text": "Smarta styrsystem som Plejd.",
+      "icon": "bolt",
+      "details": {
+        "summary": "Eltjänst i Svanesund installerar smarta styrsystem som Plejd i hem i Stenungsund, på Tjörn och Orust. Smart styrning av belysning ger bekvämlighet och kan minska elanvändningen.",
+        "includes": [
+          "Genomgång av behov",
+          "Installation av styrenheter",
+          "Programmering",
+          "Instruktion"
+        ],
+        "priceFactors": [
+          "Antal enheter",
+          "Befintlig installation",
+          "Önskad funktion"
+        ]
+      }
+    }
+  ],
+  "usps": [
+    "Över 35 års erfarenhet",
+    "Stenungsund, Tjörn och Orust",
+    "Snabb service"
+  ],
+  "about": {
+    "heading": "Elektriker i Stenungsund",
+    "text": [
+      "Eltjänst i Svanesund AB är ett team av erfarna elektriker baserat i Stenungsund som även arbetar på Tjörn och Orust.",
+      "Företaget arbetar med elinstallationer för både privatpersoner och industri."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. vad som ska installeras, var och när...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJF6u9RxhuRUYRo7C3OERPa0c",
+  "theme": "navy",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "assumed": [
+    "Texterna bygger på el-tjanst.com – omformulerade, bekräfta",
+    "Upptagningsområde (Stenungsund, Tjörn, Orust)",
+    "Vilken kontaktadress ska visas – johan.olin@ eller en gemensam?",
+    "Garantiuppgifter för värmegolv finns inte med – bekräfta",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning och strukturerad företagsinformation, så Google och AI-tjänster får svårare att förstå vad ni gör.",
+    "schema": false
+  },
+  "searchTerm": "elektriker",
+  "updated": "2026-12-31",
+  "hours": "Mån–fre 07–16"
+}
