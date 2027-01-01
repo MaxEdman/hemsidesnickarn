@@ -1,0 +1,185 @@
+{
+  "slug": "elektrikerna-savedalen",
+  "trade": "Elektriker",
+  "schemaType": "Electrician",
+  "name": "Elektrikerna i Sävedalen AB",
+  "tagline": "Lokal elinstallatör i Partille och Göteborgsregionen",
+  "intro": "Vi utför alla installationer inom el, data och belysning, både smått och stort, åt privatkunder och företag i Göteborgsregionen.",
+  "phone": "031-19 94 19",
+  "email": "info@elektrikerna-savedalen.se",
+  "address": {
+    "street": "Brodalsvägen 1A",
+    "postcode": "433 38",
+    "city": "Partille"
+  },
+  "serviceArea": [
+    "Partille",
+    "Sävedalen",
+    "Göteborg",
+    "Mölndal",
+    "Härryda"
+  ],
+  "services": [
+    {
+      "title": "Elinstallationer",
+      "text": "Från omdragning i villan till nybyggnation.",
+      "icon": "bolt",
+      "details": {
+        "summary": "Elektrikerna i Sävedalen utför elinstallationer i Partille med omnejd, till exempel omdragning av el i villa, byte av elcentral och extra uttag. Elinstallationer ska utföras av behöriga elinstallatörer.",
+        "includes": [
+          "Felsökning och besiktning av befintlig el",
+          "Byte av elcentral",
+          "Komplettering med extra uttag",
+          "El vid bad- och köksrenovering, inklusive golvvärme",
+          "El vid tillbyggnad och nybyggnation",
+          "Egenkontroll och dokumentation"
+        ],
+        "priceFactors": [
+          "Husets storlek och ålder",
+          "Skick på befintlig el",
+          "Antal uttag och armaturer",
+          "Om väggar eller golv måste öppnas"
+        ],
+        "good": [
+          "Äldre elcentraler kan behöva bytas för att klara dagens elbehov."
+        ],
+        "faq": [
+          {
+            "q": "Behöver jag en behörig elektriker för elarbeten?",
+            "a": "Ja, fasta elinstallationer får bara utföras av företag med behörighet. Elektrikerna i Sävedalen utför installationer för både privatpersoner och företag."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Belysning",
+      "text": "Energieffektiva belysningslösningar för hem och företag.",
+      "icon": "bolt",
+      "details": {
+        "summary": "Elektrikerna i Sävedalen planerar och installerar belysning för hem och företag i Partille med omnejd. Målet är en energieffektiv lösning som fungerar långsiktigt, med bra styrning.",
+        "includes": [
+          "Genomgång av behov och platser",
+          "Förslag på armaturer",
+          "Installation av armaturer och driftdon",
+          "Styrning och dimning",
+          "Genomgång efter installation"
+        ],
+        "priceFactors": [
+          "Antal armaturer",
+          "Vald armaturtillverkare",
+          "Typ av styrning",
+          "Om ny dragning av kabel behövs"
+        ],
+        "good": [
+          "LED-belysning drar mindre el än äldre ljuskällor och håller längre."
+        ]
+      }
+    },
+    {
+      "title": "Smarta hem",
+      "text": "Styr belysningen från mobilen med Plejd.",
+      "icon": "bolt",
+      "details": {
+        "summary": "Elektrikerna i Sävedalen installerar smarta hem-lösningar i Partille med omnejd, framför allt med Plejd. Systemet går att bygga ut i etapper, så du kan börja smått.",
+        "includes": [
+          "Genomgång av vad du vill styra",
+          "Installation av Plejd-produkter",
+          "Inkoppling mot befintliga lampknappar",
+          "Konfiguration i mobilen",
+          "Genomgång så att du kan styra själv"
+        ],
+        "priceFactors": [
+          "Antal lampor och rum",
+          "Om befintlig installation går att bygga vidare på",
+          "Önskade funktioner"
+        ],
+        "good": [
+          "Ett smart hem-system kan byggas ut senare utan att allt behöver göras om."
+        ]
+      }
+    },
+    {
+      "title": "Laddstationer",
+      "text": "Installation av laddbox för elbil.",
+      "icon": "bolt",
+      "details": {
+        "summary": "Elektrikerna i Sävedalen installerar laddstationer för elbil hos privatpersoner och företag i Partille med omnejd, med fabrikat som Garo, Charge Amps och Defa.",
+        "includes": [
+          "Besök och bedömning av elcentral och avstånd",
+          "Val av laddbox",
+          "Installation och säkring",
+          "Inkoppling och test",
+          "Dokumentation"
+        ],
+        "priceFactors": [
+          "Avstånd mellan elcentral och laddplats",
+          "Om elcentralen behöver utökas",
+          "Vald laddbox",
+          "Om grävning krävs"
+        ],
+        "good": [
+          "Grön teknik-avdrag kan gälla för laddbox; se Skatteverket för aktuella regler."
+        ],
+        "rot": false
+      }
+    },
+    {
+      "title": "Datainstallationer",
+      "text": "Extra uttag eller ett helt datanät.",
+      "icon": "bolt",
+      "details": {
+        "summary": "Elektrikerna i Sävedalen utför datainstallationer i Partille med omnejd, från ett extra nätverksuttag till ett helt datanät i bostad eller lokal.",
+        "includes": [
+          "Genomgång av behov",
+          "Kabeldragning",
+          "Montering av uttag",
+          "Uppkoppling och test"
+        ],
+        "priceFactors": [
+          "Antal uttag",
+          "Kabellängd och dragning",
+          "Om väggar måste öppnas"
+        ],
+        "rot": false
+      }
+    }
+  ],
+  "usps": [
+    "Lokal elinstallatör i Partille",
+    "Privatkunder och företag",
+    "El, data, belysning och laddboxar"
+  ],
+  "about": {
+    "heading": "Elektriker i Partille och Sävedalen",
+    "text": [
+      "Elektrikerna i Sävedalen AB är ett lokalt elföretag i Partille som utför elinstallationer över hela Göteborgsregionen.",
+      "Företaget fortbildar sig löpande inom ny teknik och arbetar både med privatkunder och företag."
+    ]
+  },
+  "rot": true,
+  "formHint": "T.ex. vad som ska installeras, var och när...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ6WxE7Pf2T0YRinEEuoqJvE0",
+  "theme": "forest",
+  "assumed": [
+    "Texterna bygger på elektrikerna-savedalen.se – omformulerade, bekräfta",
+    "Upptagningsområde (Partille, Göteborg, Mölndal, Härryda)",
+    "Vilken kontaktadress ska visas – info@ eller personliga?",
+    "Öppettider och certifieringar saknas – bekräfta",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar sökbeskrivning och strukturerad företagsinformation, så Google och AI-tjänster får svårare att förstå vad ni gör.",
+    "schema": false
+  },
+  "searchTerm": "elektriker",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2027-01-01"
+}

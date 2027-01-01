@@ -134,3 +134,15 @@ date,company,domain,place_id,reason
 2026-12-30,Markus Måleri i Alingsås AB,markusmaleri.se,,no honest pitch after re-check (meta description present)
 2026-12-30,Protan Entreprenad AB Alingsås,protanentreprenad.se,,large company / meta description present
 2026-12-30,VVS Teknik i Borås AB,vvsteknik-boras.se,,no honest pitch after re-check (meta description present)
+2027-01-01,Brooks snickeri AB,brookssnickeri.com,ChIJJ3X2n2MLUEYROibJ1U12s4U,no honest pitch after re-check (JSON-LD present; only meta description missing)
+2027-01-01,Kannebäcks Rörläggeri AB,kannebacksror.com,ChIJ44U9Y6_yT0YRh-f_tJ_30CM,site unreachable from agent network - could not re-verify
+2027-01-01,D+ Driftteknik AB,dplus.se,ChIJs7ujv7D0T0YRo2KhU1qnTPI,not a hantverkare (B2B drift/styr-system) 
+2027-01-01,Kinells Måleri,kinells.com,ChIJoVgvCiSNT0YRCTtYcGP69Oo,large company (~50 painters) / AB status unverified
+2027-01-01,Selectric Sverige AB,selectric.se,ChIJySLPgEjpT0YRnurreWfm9P4,site unreachable from agent network - could not re-verify
+2027-01-01,Kakelhuset i Kungsbacka AB,kakelhusetkungsbacka.se,ChIJVVVVFeboT0YRiQTuPEaUVVk,tile retailer not a hantverkare
+2027-01-01,Lite Electric AB,liteel.se,ChIJx4tz5P35T0YRRyoM-QXmsNc,site unreachable from agent network - could not re-verify
+2027-01-01,J&M Måleri Göteborg AB,jmmalerigbg.se,ChIJVWNpW7j5T0YRvph5eEG3jSQ,site blocks scripts (Cloudflare 403) - could not re-verify
+2027-01-01,MölndalsMålar'n AB,molndalsmalarn.se,ChIJXxwkfgXuT0YRZbznzUvMQPA,no honest pitch after re-check (schema present; only meta description missing)
+2027-01-01,Hans Plåt AB,hansplat.se,ChIJswUGYHtvRUYRCby1MQ4H-yo,site unreachable from agent network - could not re-verify
+2027-01-01,Dan Lindberg Bygg AB,danlindbergbygg.se,ChIJY3-OWap5RUYREU1krGKzWfw,no honest pitch after re-check (meta+schema present; only h1 missing)
+2027-01-01,Alf Ericson Elektriska i Lerum AB,ael-lerum.se,ChIJMd_QYrBXRUYRX8v6kKmLIsA,part of Hjo Installation group / 'largest in Lerum' - size unclear; skip when in doubt

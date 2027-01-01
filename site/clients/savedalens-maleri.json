@@ -1,0 +1,204 @@
+{
+  "slug": "savedalens-maleri",
+  "trade": "Målare",
+  "schemaType": "HousePainter",
+  "name": "Sävedalens Måleri & Entreprenad AB",
+  "tagline": "Målare i Sävedalen och Storgöteborg – sedan 1996",
+  "intro": "Måleri med totalentreprenad i modern tappning i Storgöteborg med kranskommuner. Små som stora jobb är lika viktiga för oss.",
+  "phone": "031-26 00 41",
+  "email": "info@savedalensmaleri.se",
+  "address": {
+    "street": "Brattåskärrsvägen 55 B",
+    "postcode": "433 64",
+    "city": "Sävedalen"
+  },
+  "serviceArea": [
+    "Sävedalen",
+    "Partille",
+    "Göteborg",
+    "Mölndal",
+    "Härryda"
+  ],
+  "services": [
+    {
+      "title": "Fasadmålning",
+      "text": "Målning av fasader på hus och fastigheter.",
+      "icon": "brush",
+      "details": {
+        "summary": "Sävedalens Måleri & Entreprenad utför fasadmålning i Sävedalen med omnejd, för privatpersoner, byggföretag och fastighetsägare.",
+        "includes": [
+          "Tvätt och avlägsnande av lös färg",
+          "Skrapning och spackling av skador",
+          "Grundning vid behov",
+          "Målning i två strykningar",
+          "Städning efter arbetet"
+        ],
+        "priceFactors": [
+          "Fasadens yta och höjd",
+          "Underlagets skick",
+          "Behov av ställning",
+          "Valt färgsystem"
+        ],
+        "good": [
+          "Bästa tid för fasadmålning är torr, måttligt varm väderlek."
+        ]
+      }
+    },
+    {
+      "title": "Inomhusmålning",
+      "text": "Väggar, tak och snickerier i bostad och lokal.",
+      "icon": "roller",
+      "details": {
+        "summary": "Sävedalens Måleri & Entreprenad utför inomhusmålning i Sävedalen med omnejd, för privatpersoner, byggföretag och fastighetsägare.",
+        "includes": [
+          "Täckning och skydd av golv och möbler",
+          "Spackling och slipning",
+          "Grundning vid behov",
+          "Målning av tak, väggar och lister",
+          "Efterstädning"
+        ],
+        "priceFactors": [
+          "Antal rum och ytor",
+          "Väggarnas skick",
+          "Antal strykningar",
+          "Valt färgsystem"
+        ]
+      }
+    },
+    {
+      "title": "Tapetsering",
+      "text": "Tapetsering och förarbete.",
+      "icon": "wallpaper",
+      "details": {
+        "summary": "Sävedalens Måleri & Entreprenad utför tapetsering i Sävedalen med omnejd, för privatpersoner, byggföretag och fastighetsägare.",
+        "includes": [
+          "Borttagning av gammal tapet",
+          "Spackling och slipning av underlag",
+          "Tapetsering",
+          "Efterarbete"
+        ],
+        "priceFactors": [
+          "Väggyta",
+          "Tapettyp och mönsterpassning",
+          "Underlagets skick"
+        ]
+      }
+    },
+    {
+      "title": "Plåtmålning",
+      "text": "Målning av plåttak och plåtdetaljer.",
+      "icon": "brush",
+      "details": {
+        "summary": "Sävedalens Måleri & Entreprenad utför plåtmålning i Sävedalen med omnejd, för privatpersoner, byggföretag och fastighetsägare.",
+        "includes": [
+          "Rengöring och avrostning",
+          "Grundning",
+          "Målning med lämplig plåtfärg",
+          "Kontroll av detaljer"
+        ],
+        "priceFactors": [
+          "Ytans storlek",
+          "Plåtens skick",
+          "Åtkomst och säkerhetsutrustning"
+        ]
+      }
+    },
+    {
+      "title": "Köksluckor, dörrar och garderober",
+      "text": "Spaltmålning av köksluckor, innerdörrar och garderober.",
+      "icon": "roller",
+      "details": {
+        "summary": "Sävedalens Måleri & Entreprenad utför målning av köksluckor, innerdörrar och garderober i Sävedalen med omnejd, för privatpersoner, byggföretag och fastighetsägare.",
+        "includes": [
+          "Avlägsnande av beslag",
+          "Slipning och rengöring",
+          "Grundning",
+          "Målning med sprutfinish eller pensel",
+          "Montering av beslag"
+        ],
+        "priceFactors": [
+          "Antal luckor och dörrar",
+          "Nuvarande ytbehandling",
+          "Vald kulör och glans"
+        ]
+      }
+    },
+    {
+      "title": "Golv- och trappmålning",
+      "text": "Slipa och lacka golv samt trappmålning.",
+      "icon": "brush",
+      "details": {
+        "summary": "Sävedalens Måleri & Entreprenad utför golvslipning, lackning och trappmålning i Sävedalen med omnejd, för privatpersoner, byggföretag och fastighetsägare.",
+        "includes": [
+          "Slipning av golv",
+          "Rengöring",
+          "Lackning i flera skikt",
+          "Målning av trappor"
+        ],
+        "priceFactors": [
+          "Golvets yta och skick",
+          "Antal lackskikt",
+          "Trappans utförande"
+        ]
+      }
+    },
+    {
+      "title": "Fönstermålning och renovering",
+      "text": "Målning och renovering av fönster.",
+      "icon": "wrench",
+      "details": {
+        "summary": "Sävedalens Måleri & Entreprenad utför fönstermålning och fönsterrenovering i Sävedalen med omnejd, för privatpersoner, byggföretag och fastighetsägare.",
+        "includes": [
+          "Skrapning och slipning",
+          "Lagning av skador",
+          "Kittning vid behov",
+          "Grundning och målning"
+        ],
+        "priceFactors": [
+          "Antal fönster",
+          "Träets skick",
+          "Behov av kittning och glasning"
+        ]
+      }
+    }
+  ],
+  "usps": [
+    "Målare sedan 1996",
+    "Privat, företag och fastighetsägare",
+    "Egen ROT-ansökan hos Skatteverket"
+  ],
+  "about": {
+    "heading": "Målare i Sävedalen",
+    "text": [
+      "Sävedalens Måleri & Entreprenad AB startade 1996 under namnet Ullevi måleri som enskild firma och arbetar i dag i Storgöteborg med kranskommuner.",
+      "Företaget lyfter fram kvalitet, miljöansvar och goda relationer med kunder, leverantörer och underentreprenörer."
+    ]
+  },
+  "rot": true,
+  "founded": 1996,
+  "formHint": "T.ex. vad som ska målas, ungefärlig yta och önskad tid...",
+  "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJeYx2h6v3T0YR-uAtkXnjt-A",
+  "theme": "slate",
+  "assumed": [
+    "Texterna bygger på savedalensmaleri.se – omformulerade, bekräfta",
+    "Startår 1996 (som Ullevi måleri) – bekräfta att det är rätt att använda",
+    "Upptagningsområde (Sävedalen, Partille, Göteborg, Mölndal, Härryda)",
+    "Underentreprenörer som listas på sajten är inte med",
+    "Tjänstesidornas texter är generella branschtexter skrivna av oss – bekräfta att de stämmer för er"
+  ],
+  "audit": {
+    "website": "ok",
+    "note": "Er nuvarande sajt saknar en ifylld sökbeskrivning och strukturerad företagsinformation, så Google och AI-tjänster får svårare att förstå vad ni gör.",
+    "schema": false
+  },
+  "searchTerm": "målare",
+  "form": {
+    "provider": "none"
+  },
+  "preview": {
+    "enabled": true,
+    "madeBy": "Hemsidesnickarn",
+    "contact": "max@hemsidesnickarn.se eller 073-912 67 87"
+  },
+  "updated": "2027-01-01"
+}
